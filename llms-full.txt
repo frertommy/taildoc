@@ -1,0 +1,2194 @@
+# Tail.Trade
+
+> Tail.Trade is where you trade Team Markets: every football club has one live price, and you go long or short on it with 1× to 30× leverage. Goals and results move the price, a trade has no expiry, and everything is in USDC on Solana. 48 clubs from the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 are listed.
+
+Key facts:
+- Category: Team Markets, also called sports perpetual futures or sports perps. It is trading, with long and short positions that stay open after the match.
+- Price: a team strength index from the KOPS oracle. A win lifts it above the pre-match price, a loss takes it below, and the bigger the upset, the bigger the move.
+- Tickers are cashtags such as $ARS (Arsenal), $RMA (Real Madrid) and $PSG.
+- App: https://tail.trade · Docs: https://docs.tail.trade · X: https://x.com/tailtradex · Telegram: https://t.me/tailtradex
+- You must be 18 or over and trading isn't open in every country. Leveraged trades can be liquidated.
+- Every page below is also plain Markdown at the same address with .md added. Everything in one file: https://docs.tail.trade/llms-full.txt
+
+---
+
+# Welcome to tail.trade
+
+> Trade Team Markets. Every football club has a live price.
+
+Bets expire. Perps don't.
+
+Goals and results move the price. Think a club will do well? Go long. Think it won't? Go short. Your trade has no expiry, so you can hold it for one match or the whole season. Everything is in **USDC**.
+
+48
+
+Clubs to trade
+
+24/7
+
+Always open
+
+5
+
+Leagues
+
+30×
+
+Max Leverage
+
+![Aston Villa on tail.trade: live price, chart with past results, and the price after a win, draw or loss](https://docs.tail.trade/img/home-computer.webp)
+
+*The home screen: a club's price, its last matches, and where the price goes after the next one.*
+
+## Quick Links
+
+[Why tail.trade? Understand the product and how it compares](https://docs.tail.trade/why)
+[Sign In Get started in under a minute](https://docs.tail.trade/connect)
+[Price Oracle How team strength indices are computed](https://docs.tail.trade/oracle)
+[Market Makers Information for liquidity providers](https://docs.tail.trade/market-makers)
+
+---
+Source: https://docs.tail.trade/
+
+
+---
+
+# Why tail.trade?
+
+> Perpetual exposure to the world's most popular sport.
+
+## Perpetual Futures for Sports
+
+tail.trade is a **perpetual futures exchange** for team strength indices. You go long or short on a team with leverage, and your position stays open across matches, transfer windows, and entire seasons. Close it when you want — there's no expiry.
+
+This is the same kind of contract that powers the largest crypto exchanges, applied to something new: football clubs.
+
+## A New Financial Primitive
+
+Until now, the only way to express a view on a football club was through one-off bets or event-specific prediction markets. Both expire when the event ends. Liquidity fragments across thousands of individual markets. There's no lasting price to follow, and hardly any way to go short.
+
+tail.trade changes this. One market per team. Persistent liquidity. Leverage up to 30×. Native short selling. Continuous price discovery powered by the KOPS oracle. Every match result, every transfer, every market signal feeds into a single continuous index.
+
+## How It Compares
+
+| Feature | Sportsbooks | Prediction Markets | tail.trade |
+| --- | --- | --- | --- |
+| Position duration | Single event | Single event | Indefinite |
+| Leverage | None | None/limited | Up to 30× |
+| Short selling | Not possible | Awkward | Native |
+| Liquidity | Per event | Per event | Persistent |
+| Withdrawal | Often days | After settlement | On-chain, any time up to the daily limit |
+| Custody | Custodial | Varies | In an on-chain program |
+
+## Built for Traders
+
+- **Close any minute**: during the match, after it, or months later.
+- **Go short**: profit when a club does badly.
+- **On-chain**: your collateral sits in the on-chain program and every trade settles on Solana.
+- **Easy to start**: sign in with email, Google, Telegram or a Solana wallet.
+
+---
+Source: https://docs.tail.trade/why · Updated 25 December 2026
+
+
+---
+
+# Markets
+
+> 48 football clubs you can trade today.
+
+Each club has its own market and its own price. You trade that price. You don't own any part of the club.
+
+## Available Clubs
+
+| League | Open | Clubs |
+| --- | --- | --- |
+| Premier League | 15 | Arsenal, Aston Villa, Bournemouth, Brentford, Brighton, Chelsea, Crystal Palace, Everton, Fulham, Leeds, Liverpool, Man City, Man United, Newcastle, Sunderland |
+| La Liga | 8 | Atlético Madrid, Barcelona, Celta Vigo, Real Madrid, Real Sociedad, Sevilla, Valencia, Villarreal |
+| Bundesliga | 8 | Bayern, Dortmund, Frankfurt, Gladbach, Leipzig, Leverkusen, Schalke, Stuttgart |
+| Serie A | 10 | AC Milan, Atalanta, Bologna, Como, Fiorentina, Inter, Juventus, Napoli, Parma, Roma |
+| Ligue 1 | 7 | Lens, Lille, Lyon, Marseille, Monaco, Nice, PSG |
+
+As of 24 December 2026. A few other markets are being wound down and can only be closed, not opened.
+
+## What Moves a Price
+
+Mostly matches. A price moves with every goal, and the bigger the surprise, the bigger the move. Between games it follows news and forecasts.
+
+![Why this price: Aston Villa's last five results and what each added to or took off the price](https://docs.tail.trade/img/why-phone.webp)
+
+*Tap the ? next to a price to see which results made it.*
+
+## Open Interest Caps
+
+Each market has a limit on how much can be open at once. When it is reached, you can still close or reduce a trade, but no new ones open until there is room.
+
+---
+Source: https://docs.tail.trade/markets · Updated 25 December 2026
+
+
+---
+
+# Sign In
+
+> Email, Google, Telegram or a Solana wallet.
+
+1. Open [tail.trade](https://tail.trade) and tap **Sign in**.
+2. Use your email or Google. Under **More options** you will find Telegram and wallets.
+3. Pick your username. Others see it, it is part of your invite link, and you can't change it later.
+4. Add money and trade: see [Funding Your Account](https://docs.tail.trade/funding).
+
+![The sign-in window with email, Google and more options](https://docs.tail.trade/img/signin-phone.webp)
+
+*No wallet needed. If you sign in with email, Google or Telegram, one is made for you.*
+
+## Supported Wallets
+
+Already have a Solana wallet? Phantom, Solflare, Backpack, OKX Wallet and others that support WalletConnect work too.
+
+## In Telegram
+
+tail.trade also runs inside Telegram: open [@tailtradexbot](https://t.me/tailtradexbot).
+
+## Where It Is Available
+
+You must be at least 18, and trading isn't open in every country. See the [Terms of Use](https://docs.tail.trade/terms_of_use/).
+
+---
+Source: https://docs.tail.trade/connect · Updated 25 December 2026
+
+
+---
+
+# Funding Your Account
+
+> Add money, and take it out again.
+
+Everything on tail.trade is in **USDC**, a digital dollar.
+
+## Adding Money
+
+- **By card**: pay in your own currency through our payment partner. The partner shows its fee and its minimum, which depend on your country, and may ask you to confirm who you are.
+- **With crypto**: send USDC from a wallet or an exchange to the address you are shown. Check that the network matches.
+
+The money turns into cash to trade by itself. Keep tail.trade open until it does.
+
+## Withdrawing
+
+1. Go to **Portfolio** and tap **Withdraw**.
+2. Enter the amount and a Solana wallet address.
+3. Check the address: money sent can't be brought back.
+
+Withdrawals go out as USDC on Solana. We charge no withdrawal fee.
+
+## What Can Hold a Withdrawal Back
+
+- **Open trades and waiting orders.** Part of your money backs them. Close or cancel them to free it.
+- **An open isolated trade.** Close it first.
+- **The daily limit.** There is a daily limit on withdrawals for everyone together. If it is reached, your money stays in your account and you can take it out the next day.
+
+---
+Source: https://docs.tail.trade/funding · Updated 25 December 2026
+
+
+---
+
+# Start Trading
+
+> Open your first trade.
+
+1. **Pick a club** and look at its next match. You see the price after a win, a draw and a loss.
+2. **Long or short.** Long if you think they'll do well, short if you don't.
+3. **Choose the amount and the leverage**, from 1× to 30×.
+4. **Check what you could make or lose** for each result, then place the trade.
+
+![The trade ticket for Aston Villa: long or short, amount, leverage, and the result after a win, draw or loss](https://docs.tail.trade/img/ticket-phone.webp)
+
+*The ticket: $50 at 20× on $AVL, and what a win, draw or loss would mean.*
+
+The trade stays open after the final whistle. It ends when you close it, when a take-profit or stop-loss closes it, or when it is liquidated.
+
+## Trade From a Match
+
+**Matchday** lists the coming games. Pick what you think happens and it shows a trade on each club.
+
+![Matchday: the list of games and Aston Villa v Leeds with both clubs' prices after the result](https://docs.tail.trade/img/matchday-computer.webp)
+
+*Matchday: choose a result and see both clubs' prices.*
+
+## Simple and Advanced
+
+Simple is what you see first. Candles, the order book and more order types are in **Advanced**, on a computer.
+
+![The Advanced view: candles, order book and order panel for Arsenal](https://docs.tail.trade/img/trade-computer.webp)
+
+*Advanced: candles, order book and order panel.*
+
+⚠️**Leverage works both ways.** At 20×, a 1% price move makes or costs about 20% of what you put in.
+
+---
+Source: https://docs.tail.trade/trading · Updated 25 December 2026
+
+
+---
+
+# Order Types
+
+> How to enter and exit positions.
+
+## Market Orders
+
+Execute immediately against available liquidity at the best available price. Market orders guarantee execution but not price.
+
+## Limit Orders
+
+Set a price at which you want your order to fill. The order will only execute when the market reaches your specified price. Limit orders guarantee price but not execution.
+
+## Take-Profit / Stop-Loss
+
+A take-profit closes your trade at a price you are happy with. A stop-loss closes it when the price goes too far against you.
+
+Both send an order once the price gets there. A goal can move a price in one jump, so the order may fill at a worse price than the one you set.
+
+---
+Source: https://docs.tail.trade/orders · Updated 25 December 2026
+
+
+---
+
+# Margining
+
+> How your money backs your trades.
+
+By default trades are **cross-margin**: all the cash in your account backs all your open trades. A trade can therefore lose more than the amount you typed in. With **isolated** margin only the money set aside for that trade backs it.
+
+## Leverage
+
+Leverage goes up to 30×. To open a trade, 5% of its full size must be free in your account.
+
+| $50 at | Trade size | Needed in your account |
+| --- | --- | --- |
+| 10× | $500 | $50 |
+| 20× | $1,000 | $50 |
+| 30× | $1,500 | $75 |
+
+Fees come on top.
+
+## Margin Ratio
+
+margin ratio = equity / total position value
+
+equity = your cash + open profit or loss, with fees and funding counted
+
+| Threshold | Level | What it means |
+| --- | --- | --- |
+| Initial margin | 5% | Needed to open a trade |
+| Maintenance margin | 2.5% | Below this, a trade can be liquidated |
+
+---
+Source: https://docs.tail.trade/margining · Updated 25 December 2026
+
+
+---
+
+# Liquidations
+
+> What happens when a trade runs out of margin.
+
+If your margin ratio falls below **2.5%**, your trade can be liquidated: the system closes some or all of it so that the loss can't grow.
+
+## How Far Can the Price Move?
+
+Roughly, if nothing else is in your account, before fees and funding:
+
+5×**17.5%**
+
+10×**7.5%**
+
+15×**4.2%**
+
+20×**2.5%**
+
+One match can move a price by 4% or more. At high leverage a single goal can be enough. Extra cash in your account gives a cross-margin trade more room.
+
+## What Happens
+
+1. Your margin ratio drops below 2.5%.
+2. The system closes as much of the trade as it needs to.
+3. A liquidation fee is charged on the part that was closed.
+4. What is left stays in your account.
+
+⚠️**Before a match**, check your leverage. Less leverage or a stop-loss lowers the risk, but a stop-loss can't promise an exact price.
+
+---
+Source: https://docs.tail.trade/liquidations · Updated 25 December 2026
+
+
+---
+
+# Funding Rate
+
+> A small payment from the crowded side to the other side.
+
+When most of the money in a market is on one side, that side pays funding and the other side receives it. Funding depends on how one-sided a market is, not on which way the price moves.
+
+| Market | Who pays |
+| --- | --- |
+| More money long | Longs pay shorts |
+| More money short | Shorts pay longs |
+| Close to balanced | Nobody |
+
+## How Much
+
+- It is paid every hour.
+- The more one-sided the market, the higher the rate.
+- It never goes above **0.25% of the trade's size per day**.
+
+Example: at the highest rate, a $1,000 trade on the crowded side pays $2.50 a day. In a balanced market it pays nothing. The current rate is shown in Advanced.
+
+---
+Source: https://docs.tail.trade/funding-rate · Updated 25 December 2026
+
+
+---
+
+# Fees
+
+> What a trade costs.
+
+You pay a fee on the full size of the trade when you open it and again when you close it. The more you trade in 30 days, the lower it gets.
+
+| 30-day volume | Taker | Maker |
+| --- | --- | --- |
+| Under $100K | 0.25% | 0.10% |
+| $100K | 0.20% | 0.07% |
+| $500K | 0.18% | 0.06% |
+| $1M | 0.16% | 0.055% |
+| $3M | 0.15% | 0.05% |
+| $10M | 0.14% | 0.04% |
+| $30M | 0.12% | 0.03% |
+| $50M | 0.10% | 0.02% |
+
+**Taker**: your order fills right away. **Maker**: your limit order waits in the book and somebody else fills it.
+
+Example: $50 at 20× is a $1,000 trade. Opening it costs $2.50, and closing it at the same size costs about $2.50.
+
+## Other Costs
+
+| Cost | Rate |
+| --- | --- |
+| Liquidation | 1.5% of the part that is closed |
+| Funding | 0 to 0.25% a day, paid or received: see [Funding Rate](https://docs.tail.trade/funding-rate) |
+| Deposits and withdrawals | Free on our side. Card payments carry the payment partner's fee. |
+
+Rates as of 24 December 2026. They can change.
+
+---
+Source: https://docs.tail.trade/fees · Updated 25 December 2026
+
+
+---
+
+# Architecture
+
+> How the tail.trade protocol executes trades.
+
+tail.trade is a perpetual futures exchange on **Solana**. Trades, balances and liquidations are recorded on-chain. Two sources fill your order: a virtual market maker that is always there, and an order book where traders and market makers leave their own prices.
+
+## Virtual AMM
+
+Each market has a **virtual automated market maker** (vAMM) that provides baseline liquidity. The vAMM uses a constant-product curve with concentrated liquidity around the oracle price, so there is a price to trade at even when few other orders are waiting.
+
+The vAMM is "virtual" — there are no real assets in the pool. It functions purely as a pricing and execution mechanism.
+
+### Dynamic Peg
+
+The vAMM center price is continuously re-pegged to the oracle price. This ensures the vAMM always quotes around the current fair value rather than a stale historical price. Re-pegging is automatic, so quotes stay centred on fair value as the index moves.
+
+### Configurable Depth
+
+Each market's vAMM depth is configured independently based on expected volatility and trading demand. Deeper pools absorb larger trades with less price impact. Pool depth can be adjusted by the protocol as markets mature.
+
+## Decentralized Limit Order Book (DLOB)
+
+On top of the vAMM, tail.trade runs a **decentralized limit order book**. Market makers and keepers place resting limit orders that compete with the vAMM to fill incoming taker flow.
+
+When a taker order arrives, the matching engine compares available execution prices across both the DLOB and the vAMM. The taker always receives the best available price — if a resting limit order offers a tighter spread than the vAMM, the limit order fills first.
+
+### Keepers
+
+Programs called **keepers** watch the order book, match orders, trigger take-profits and stop-losses, and carry out liquidations.
+
+### DLOB Health
+
+As markets mature, the share of volume filled by the DLOB relative to the vAMM is expected to grow. This ratio is a key health metric — higher DLOB fill percentage indicates more organic market making activity and tighter spreads for traders.
+
+## Matching Engine
+
+The matching engine determines execution priority across all liquidity sources. For each incoming taker order, the engine evaluates:
+
+1. **DLOB limit orders** — Resting limit orders at or better than the taker's price are matched in price-time priority.
+2. **vAMM** — Any remaining unfilled quantity executes against the virtual AMM at the curve-determined price.
+
+This priority stack ensures takers always get the best available price while makers can compete to provide tighter liquidity.
+
+## Settlement
+
+All positions are settled in **USDC**. There are no synthetic tokens, no rebasing, no token conversions. PnL is computed as the difference between entry and exit price multiplied by position size, paid directly in USDC.
+
+---
+Source: https://docs.tail.trade/architecture · Updated 25 December 2026
+
+
+---
+
+# Risk Engine
+
+> How the protocol manages risk and protects solvency.
+
+The risk engine checks margin on every trade, closes trades that run out of it, and refuses prices that look wrong.
+
+## Margin System
+
+All positions are collateralized with USDC. The protocol supports cross-margin (default) where your entire account balance backs all positions, and isolated margin for traders who want to cap risk per position.
+
+| Threshold | Description |
+| --- | --- |
+| Initial Margin | 5% of the trade's size, needed to open it. |
+| Maintenance Margin | 2.5% of the trade's size. Below this it can be liquidated. |
+
+## Liquidation Engine
+
+When a margin ratio falls below 2.5%, the trade can be liquidated. The system closes as much of it as needed, not more. See [Liquidations](https://docs.tail.trade/liquidations).
+
+## Daily Withdrawal Limit
+
+A daily limit on withdrawals for everyone together protects the money on the exchange. See [Funding Your Account](https://docs.tail.trade/funding).
+
+## Oracle Guard Rails
+
+- **Old prices**: if a price hasn't been updated in time, the market doesn't trade on it.
+- **Step limit**: one update can move a price only so far, so a single bad number can't blow up a market.
+
+## Open Interest Caps
+
+Each market has a maximum open interest limit. When reached, new positions cannot be opened — only existing positions can be reduced or closed. This prevents the protocol from taking on more risk than it can support.
+
+---
+Source: https://docs.tail.trade/risk · Updated 25 December 2026
+
+
+---
+
+# Price Oracle
+
+> How team strength indices are computed.
+
+tail.trade uses the **KOPS oracle** to generate a strength index for every team. There is no existing market for "team strength" — the oracle creates the price by combining everything that matters: results, form, and what the market thinks will happen next.
+
+## What Goes Into the Index
+
+The index reflects three things:
+
+- **Results** — Every match outcome is factored in. A team's full history of wins, losses, and draws shapes its baseline strength.
+- **Market expectations** — Between matches, the index also reflects what the broader market expects to happen next. If a star player gets injured or a big transfer is announced, the index adjusts.
+- **Live match data** — During a live match, the index updates in real time as the game unfolds.
+
+## When Does the Price Update?
+
+The index is **always live**. Between matches it tracks what the market expects next. During a live match it updates in real time as the game unfolds. When a match ends, the final result is locked in.
+
+## The Core Rule
+
+- A win lifts the price above where it stood before the match.
+- A loss takes it below.
+- A draw can go either way: good for the underdog, bad for the favourite.
+
+How far it moves depends on how big the surprise was. See [Settlement](https://docs.tail.trade/settlement).
+
+![Aston Villa's price over a month with each match shaded and its score](https://docs.tail.trade/img/price-chart.webp)
+
+*One month of $AVL. The shaded parts are matches, with the score at the bottom.*
+
+For full oracle documentation, see [KOPS Oracle Docs ↗](https://kops.ai)
+
+---
+Source: https://docs.tail.trade/oracle · Updated 25 December 2026
+
+
+---
+
+# Settlement
+
+> How match results affect the index.
+
+When a match ends, the oracle locks in the result and updates the team's index. This happens automatically.
+
+## What Happens During a Match
+
+1. **Kickoff** — The index starts updating in real time as the match unfolds
+2. **During the match** — Prices move continuously based on what's happening on the pitch
+3. **Full time** — The final result is locked in and the index is updated
+
+## How Big Is the Move?
+
+It depends on how surprising the result was. If a heavy favorite wins, the move is small — the market already expected it. If an underdog pulls off an upset, the move is large. Draws count as a partial result for both sides.
+
+## Real Examples
+
+| Aston Villa | Result | Price move |
+| --- | --- | --- |
+| Coventry | 6–0 | +3.30% |
+| Chelsea | 2–0 | +5.51% |
+| Ipswich | 2–2 | −1.02% |
+| Galatasaray | 0–1 | −4.34% |
+
+Beating Chelsea 2–0 moved the price more than beating Coventry 6–0, because it was the bigger surprise. November and December 2026.
+
+## Where to See It
+
+Open a club and choose **Past games** for its results and what each did to the price. The prices themselves are posted on Solana.
+
+---
+Source: https://docs.tail.trade/settlement · Updated 25 December 2026
+
+
+---
+
+# Market Makers
+
+> Information for professional liquidity providers.
+
+Anyone is welcome to market make on tail.trade with their own strategies.
+
+## Why Make Markets on tail.trade?
+
+- **A new kind of market**: one lasting market per club, not thousands of single-match ones.
+- **Clear events**: prices move on real matches with a known schedule.
+- **Hedgeable**: club prices follow match odds, so you can hedge elsewhere.
+- **Lower maker fees**: from 0.10% down to 0.02% with volume. See [Fees](https://docs.tail.trade/fees).
+
+## Getting Started
+
+Market makers can access the full order book via the SDK and the [API ↗](https://api.tail.trade/docs). For dedicated support, higher rate limits, or co-location discussions, please reach out.
+
+If you're interested in market making on tail.trade, email **mm@tail.trade** or reach out on [Telegram ↗](https://t.me/tailtradex).
+
+---
+Source: https://docs.tail.trade/market-makers · Updated 25 December 2026
+
+
+---
+
+# Stars and Points
+
+> Two separate rewards for trading and joining in.
+
+**Stars** set your rank. **Points** count your trading in the season. One never turns into the other.
+
+## Stars
+
+| How | Stars |
+| --- | --- |
+| Trade in a week (Monday to Sunday, UTC): $10+ / $1K+ / $10K+ / $100K+ | 50 / 100 / 200 / 300 |
+| Trade a new club ($10+), for your first 10 clubs | 50 each |
+| Friends you invite | 10% of their stars |
+| Quests, such as connecting Telegram or X, or adding your email | See Rewards in the app |
+
+Each week pays once, at the highest level you reach. Quests and friends' stars count up to 1,000 together. Stars are never spent or reset.
+
+## Ranks
+
+| Rank | Stars |
+| --- | --- |
+| Prospect | 0 |
+| Rookie | 500 |
+| Backup | 1,000 |
+| Pro | 2,000 |
+| Starter | 3,500 |
+| Captain | 5,000 |
+| All-Star | 7,500 |
+| MVP | 10,000 |
+| Legend | 15,000 |
+| GOAT | 25,000 |
+
+## Points
+
+You earn points for the size you trade, for trades you keep open, and for limit orders that wait in the book. An open trade starts to count after 15 minutes. Season 0 began on 2 March 2026, and a new points week starts every Monday.
+
+## Invite Friends
+
+Your username is your invite link. Friends who join with it get straight in, and you get **20% of the trading fees** they pay, for good.
+
+## Terms
+
+Rules for stars and points can change, and tail.trade may correct past awards.
+
+---
+Source: https://docs.tail.trade/points · Updated 25 December 2026
+
+
+---
+
+# Links
+
+> Official channels and resources.
+
+| Resource | Link |
+| --- | --- |
+| App | [tail.trade ↗](https://tail.trade) |
+| Twitter / X | [@tailtradex ↗](https://x.com/tailtradex) |
+| Telegram | [Community ↗](https://t.me/tailtradex) |
+| Telegram app | [@tailtradexbot ↗](https://t.me/tailtradexbot) |
+| Discord | [Community ↗](https://discord.gg/spW5H7SeFD) |
+| KOPS Oracle | [kops.ai ↗](https://kops.ai) |
+
+---
+Source: https://docs.tail.trade/links · Updated 25 December 2026
+
+
+---
+
+# FAQs
+
+> Frequently asked questions.
+
+### What is tail.trade?
+
+A place to trade football clubs. Every club has a live price, and you go long or short on it with up to 30× leverage.
+
+### Is this like betting?
+
+No. Bets expire when an event ends. tail.trade positions are perpetual futures — they stay open indefinitely. You can hold a position for a minute or a year. There's no fixed event to settle against.
+
+### Do I own part of a football club?
+
+No. When you hold a position on tail.trade, you are speculating on the team's strength index. You have no economic ownership in the underlying club.
+
+### What moves the price?
+
+Mostly matches. Goals and results move it, and the bigger the surprise, the bigger the move. Between games it follows news and forecasts.
+
+### What is the funding rate?
+
+A small hourly payment from the crowded side of a market to the other side. In a balanced market it is zero. See [Funding Rate](https://docs.tail.trade/funding-rate).
+
+### What collateral do I need?
+
+USDC. You can pay by card and it is turned into USDC, or send USDC from a wallet or exchange.
+
+### Is there KYC?
+
+You don't need it to open an account. If you pay by card, the payment partner may ask you to confirm who you are. You must be at least 18, and trading isn't open in every country.
+
+### Can I withdraw anytime?
+
+Yes, for money that isn't backing an open trade or order, up to a daily limit for everyone together. If the limit is reached, you can withdraw the next day.
+
+### Do I need a crypto wallet?
+
+No. Sign in with email, Google or Telegram and a wallet is made for you.
+
+### Can I lose more than I put into a trade?
+
+Yes, with cross-margin, which is the default: all the cash in your account backs your trades. See [Margining](https://docs.tail.trade/margining).
+
+---
+Source: https://docs.tail.trade/faq · Updated 25 December 2026
+
+
+---
+
+# What Are Sports Perpetual Futures?
+
+> The first way to trade a football club like a market — long or short, with leverage, with no expiry.
+
+A **sports perpetual future** ("sports perp") is a contract that tracks the live price of a team. You can buy it (go **long**) if you think the team's price will rise, or sell it (go **short**) if you think it will fall — and unlike a bet, it never expires. tail.trade is the first exchange to offer them.
+
+## Where the idea comes from
+
+Perpetual futures are the most traded instrument in crypto. They let traders hold a leveraged position on Bitcoin or Ether for as long as they like. tail.trade brings the same idea to football clubs, with a small [funding payment](https://docs.tail.trade/funding-rate) from the crowded side to the other.
+
+## What you are actually trading
+
+Every club on tail.trade has a **team strength index** computed by the [KOPS oracle](https://docs.tail.trade/oracle). It combines match results, live in-play data and what the wider market expects next — transfers, injuries, form. The index is the club's price. When the club outperforms, the price rises; when it underperforms, it falls.
+
+A win moves the price up and a loss moves it down, compared with the price before the match. **The bigger the surprise, the bigger the move.**
+
+## Why it is different
+
+- **No expiry** — hold a view for a match, a transfer window or a whole season.
+- **Close any minute** — take profit at 63′ after a goal instead of waiting for full time.
+- **Short selling** — profit when a club struggles, something no sportsbook offers.
+- **Leverage up to 30×** — size your conviction.
+- **One market per club** — liquidity stays in one place instead of splitting across thousands of single-match markets.
+- **On-chain** — margined and settled in USDC on Solana.
+
+## Get started
+
+Sign in, add money and pick a club — see [Start Trading](https://docs.tail.trade/trading).
+
+---
+Source: https://docs.tail.trade/sports-perpetual-futures · Updated 25 December 2026
+
+
+---
+
+# Sports Perps vs Sports Betting
+
+> A bet is a single wager that settles once. A perp is a position you control the whole way.
+
+Both let you act on a view about a team. The difference is what happens after you click.
+
+| | Sportsbook bet | tail.trade perp |
+| --- | --- | --- |
+| Lifetime | One event | No expiry |
+| Exit | At full time (or a cash-out offer, if any) | Any minute, at the live price |
+| Direction | Back an outcome | Long or short the club |
+| Leverage | None | Up to 30× |
+| Price | Fixed odds set by the book | Live market price from the oracle |
+| Winning too much | Accounts get limited | Winning doesn't limit your account |
+| Settlement | Off-chain, operator-controlled | On-chain, on Solana |
+
+## Trade the price, not just the result
+
+With a bet you are locked in until the final whistle. On tail.trade the club's price moves during the match: if your team scores early, the price jumps and you can close and take the profit immediately — or hold for more. If the game turns, you can cut the position before full time.
+
+## Views a bookmaker can't take
+
+- **Short a club** you think is overrated — see [How to Short a Club](https://docs.tail.trade/how-to-short-a-football-club).
+- **Hold a season-long view** on a club's form without picking individual matches.
+- **Hedge** — long your club and short its rival.
+
+Leverage cuts both ways: it multiplies losses as well as gains, and positions can be [liquidated](https://docs.tail.trade/liquidations). Size accordingly and use stop-losses.
+
+---
+Source: https://docs.tail.trade/perps-vs-sports-betting · Updated 25 December 2026
+
+
+---
+
+# How a Goal Moves a Club's Price
+
+> Live in-play pricing: what happens to a club's price from kickoff to full time.
+
+Every club's price on tail.trade is a live team strength index. Matches are when it moves most — and it moves while the game is still being played.
+
+## Before kickoff
+
+The price already reflects what the market expects: the opponent, home or away, injuries and form. A heavy favourite is priced to win; an underdog is priced for the risk of losing.
+
+![Arsenal's page: price chart, past opponents, and the price after a win, draw or loss](https://docs.tail.trade/img/club-phone.webp)
+
+*Before a match the club's page shows the price after a win, a draw and a loss.*
+
+## During the match
+
+As the game unfolds, the index updates in real time. A goal for the club pushes its price up; a goal conceded pushes it down. The size of the move depends on how much the goal changes the likely result — an equaliser in the 88th minute matters more than a third goal in a 3–0 win.
+
+This is where perps shine: if $ARS scores at 63′, a long position is already in profit at 63′, and you can close it right there.
+
+## At full time
+
+The result is locked into the index by the [settlement](https://docs.tail.trade/settlement) process. Two things to know:
+
+- A win moves the price up from where it stood before the match, and a loss moves it down.
+- Surprise is what moves prices: an expected win is a small step up, an upset is a big move. Draws count as a partial result for both sides.
+
+## Between matches
+
+The index keeps tracking market expectations — a star signing, an injury, a manager change — so the price is always live, not just on matchdays.
+
+---
+Source: https://docs.tail.trade/how-a-goal-moves-the-price · Updated 25 December 2026
+
+
+---
+
+# How to Short a Football Club
+
+> Profit when a club underperforms — something no sportsbook lets you do.
+
+Going **short** means taking a position that gains when a club's price falls. On tail.trade every club market can be shorted natively, with the same leverage and order types as a long.
+
+## Step by step
+
+1. Go to [tail.trade](https://tail.trade) and sign in (see [Sign In](https://docs.tail.trade/connect)).
+2. Add money (see [Funding Your Account](https://docs.tail.trade/funding)).
+3. Pick the club you think will underperform.
+4. Select **Short**, choose your size and leverage (up to 30×).
+5. Optionally attach a take-profit and a stop-loss, then confirm.
+6. Close whenever you like — mid-match, after the result, or later in the season.
+
+## When traders short
+
+- A club is on a bad run and you expect it to continue.
+- A key player is injured or sold.
+- A tough fixture you think the market is underpricing.
+- As a hedge: long your club, short its rival.
+
+## Know the risk
+
+A short loses money when the club's price rises — for example after an unexpected win. With leverage those moves are amplified, and a position that runs out of margin is [liquidated](https://docs.tail.trade/liquidations). Use lower leverage around matches and set a stop-loss.
+
+---
+Source: https://docs.tail.trade/how-to-short-a-football-club · Updated 25 December 2026
+
+
+---
+
+# Learn
+
+> Short answers about Team Markets: what they are, how prices move and how they compare.
+
+[What Are Team Markets? One live price for every football club, that you can go long or short on.](https://docs.tail.trade/what-are-team-markets)
+[Can You Trade Football Clubs Like Stocks? Yes, in three ways: shares in the few listed clubs, fan tokens, and Team Markets.](https://docs.tail.trade/trade-football-clubs-like-stocks)
+[What Are Sports Perpetual Futures? The first way to trade a football club like a market — long or short, with leverage, with no expiry.](https://docs.tail.trade/sports-perpetual-futures)
+[How a Goal Moves a Club's Price Live in-play pricing: what happens to a club's price from kickoff to full time.](https://docs.tail.trade/how-a-goal-moves-the-price)
+[How Much Does a Match Move a Club's Price? The real numbers from every result settled on tail.trade this season.](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+[What Happens to My Trade When My Club Loses? The price drops and your trade stays open, unless the drop is more than your margin can take.](https://docs.tail.trade/what-happens-when-my-club-loses)
+[How 30× Leverage Works on a Football Club Leverage makes the trade bigger than your money. Here is what that did in two real matches.](https://docs.tail.trade/how-30x-leverage-works)
+[How to Short a Football Club Profit when a club underperforms — something no sportsbook lets you do.](https://docs.tail.trade/how-to-short-a-football-club)
+[Team Markets vs Fan Tokens A fan token is a club's membership token. A Team Market is a price on how the club plays.](https://docs.tail.trade/team-markets-vs-fan-tokens)
+[Team Markets vs Prediction Markets A prediction market asks one question and then ends. A Team Market prices the club and carries on.](https://docs.tail.trade/team-markets-vs-prediction-markets)
+[Team Markets vs Football Club Shares A share prices the business. A Team Market prices the team.](https://docs.tail.trade/team-markets-vs-football-club-shares)
+[Sports Perps vs Sports Betting A bet is a single wager that settles once. A perp is a position you control the whole way.](https://docs.tail.trade/perps-vs-sports-betting)
+[Matchday Price Reports Every week: each result and what it did to the club's price.](https://docs.tail.trade/matchday)
+
+---
+Source: https://docs.tail.trade/learn · Updated 25 December 2026
+
+
+---
+
+# What Are Team Markets?
+
+> One live price for every football club, that you can go long or short on.
+
+A **Team Market** is a market with one live price for one football club. You go **long** if you think the club will do well and **short** if you think it won't, and your trade stays open until you close it. tail.trade introduced Team Markets in 2026 and lists 48 clubs from Europe's top five leagues, as of 25 December 2026.
+
+## Team Markets in short
+
+| Question | Answer |
+| --- | --- |
+| What do you trade? | A club's price, for example $ARS for Arsenal or $RMA for Real Madrid |
+| Which way? | Long or short |
+| How long? | As long as you like. There is no expiry. |
+| Leverage | 1× to 30× |
+| What moves the price? | Goals and results, and news between matches |
+| Money | USDC, a digital dollar |
+| Where it runs | On Solana |
+| Do you own part of the club? | No. You trade the price only. |
+
+## Where the price comes from
+
+Each club's price is a team strength index from the [KOPS oracle](https://docs.tail.trade/oracle). It is built from match results, live match data and what the wider market expects next. A win lifts the price above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move.
+
+## How much prices move
+
+Across the 474 club results settled between 9 October and 20 December 2026, the typical move was +2.9% after a win and −3.8% after a loss. Every one of the 203 wins moved the price up and every one of the 158 losses moved it down. See [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+## What is new about it
+
+Every match has always had odds, and they end at the final whistle. A Team Market gives the club itself a price that carries on from one match to the next, so the price after the whistle is the starting line for the next game. You can hold a view on a club for one goal or a whole season, and you can profit when a club does badly.
+
+## What it is underneath
+
+A Team Market is a [perpetual future](https://docs.tail.trade/sports-perpetual-futures) on the club's index. That is the same kind of contract crypto traders use for Bitcoin. Trades, balances and liquidations are recorded on Solana, and everything is in USDC.
+
+## The risk
+
+Leverage cuts both ways. At 20×, a 1% move makes or costs about 20% of what you put in, and a trade that runs out of margin is [liquidated](https://docs.tail.trade/liquidations).
+
+---
+Source: https://docs.tail.trade/what-are-team-markets · Updated 25 December 2026
+
+
+---
+
+# Can You Trade Football Clubs Like Stocks?
+
+> Yes, in three ways: shares in the few listed clubs, fan tokens, and Team Markets.
+
+Yes. There are three ways to trade a football club like a stock: buy **shares** in one of the few clubs listed on a stock exchange, buy a club's **fan token**, or trade the club's price on a **Team Market**. Only Team Markets give every listed club a price that moves with its results and that you can short.
+
+## The three ways compared
+
+| | Club shares | Fan tokens | Team Markets |
+| --- | --- | --- | --- |
+| What you hold | A piece of the company that owns the club | A crypto token issued for the club | A long or short trade on the club's price |
+| Which clubs | A handful, such as Manchester United, Juventus and Borussia Dortmund | Clubs that have issued one | 48 clubs on tail.trade (25 December 2026) |
+| What moves the price | The company's money: revenue, debt, takeover talk | Demand for the token | Goals and results, by rule |
+| Going short | Only through a broker that offers it | Rarely | Built in for every club |
+| Leverage | Depends on the broker | Usually none | 1× to 30× |
+| Hours | Stock exchange hours | 24/7 | 24/7, including during matches |
+| Ownership | Yes | No | No |
+
+## Club shares
+
+A small number of clubs are listed on a stock exchange. Manchester United trades in New York, Juventus in Milan and Borussia Dortmund in Frankfurt. Most big clubs, including Real Madrid, Barcelona, Arsenal, Liverpool and PSG, have no shares you can buy. A share price follows the business. A club can win on Saturday and see its shares fall on Monday because of its debt. More in [Team Markets vs Football Club Shares](https://docs.tail.trade/team-markets-vs-football-club-shares).
+
+## Fan tokens
+
+A fan token is a crypto token a club issues with a partner. It gives holders perks and votes in club polls. Its price is set by how many people want the token, and no rule ties it to what happens on the pitch. More in [Team Markets vs Fan Tokens](https://docs.tail.trade/team-markets-vs-fan-tokens).
+
+## Team Markets
+
+On a [Team Market](https://docs.tail.trade/what-are-team-markets) the price is a team strength index. A win lifts it and a loss lowers it, every time. Arsenal's price fell 4.68% when they lost 2–4 to Real Madrid on 9 December 2026 and rose 2.41% when they beat Bournemouth 4–1 four days later. You can go long or short on any listed club and close at any minute.
+
+## Which one fits
+
+- **You want to own part of a club:** shares, if that club is listed.
+- **You want club perks and polls:** a fan token.
+- **You have a view on how a club will play:** a Team Market.
+
+Team Markets use leverage, and a leveraged trade can be [liquidated](https://docs.tail.trade/liquidations). Trading isn't open in every country.
+
+---
+Source: https://docs.tail.trade/trade-football-clubs-like-stocks · Updated 25 December 2026
+
+
+---
+
+# Team Markets vs Fan Tokens
+
+> A fan token is a club's membership token. A Team Market is a price on how the club plays.
+
+A **fan token** is a crypto token issued for a club that gives holders perks and votes in club polls. A **Team Market** is a market on the club's price, which moves with goals and results. With a fan token you can only buy and hope the token rises. With a Team Market you can go long or short on the club itself.
+
+| | Fan token | Team Market |
+| --- | --- | --- |
+| What it is | A token you hold | A long or short trade |
+| What moves the price | Demand for the token | Goals and results, by rule |
+| After a win | Can go either way | Always above the pre-match price |
+| Going short | Rarely possible | Built in |
+| Leverage | Usually none | 1× to 30× |
+| Perks and votes | Yes | No |
+| Issued by the club | Yes, with a partner | No. tail.trade has no tie to the clubs. |
+
+## Why the prices behave differently
+
+A fan token has a limited supply, and its price is whatever buyers pay for it. A cup final can lift it, and so can a rally in the wider crypto market. Nothing forces it to follow the score.
+
+A Team Market price is an index of how strong the club is. The [KOPS oracle](https://docs.tail.trade/oracle) updates it with every goal. Between 9 October and 20 December 2026, all 203 wins by listed clubs moved the price up and all 158 losses moved it down.
+
+## What each is for
+
+- **Fan token:** belonging. Perks, polls, a badge of support.
+- **Team Market:** a view on results. Long your club, short your rival, and hold it for one match or the whole season.
+
+A Team Market trade uses leverage and can be [liquidated](https://docs.tail.trade/liquidations). It gives you no ownership, perks or votes.
+
+---
+Source: https://docs.tail.trade/team-markets-vs-fan-tokens · Updated 25 December 2026
+
+
+---
+
+# Team Markets vs Prediction Markets
+
+> A prediction market asks one question and then ends. A Team Market prices the club and carries on.
+
+A **prediction market** sells shares in one question, such as "Will Arsenal win the league?". Each share pays $1 if the answer is yes and $0 if it is no, and the market ends when the question is settled. A **Team Market** has one price per club that never ends: it moves with every match and you can stay in it for as long as you like.
+
+| | Prediction market | Team Market |
+| --- | --- | --- |
+| What is priced | One question about one event | The club |
+| Price range | $0 to $1 | An index with no ceiling |
+| When it ends | When the question is settled | When you close |
+| After the event | Pays $1 or $0 | The price is the starting line for the next match |
+| The other side | Buy "No" | Short the club |
+| Leverage | None or limited | 1× to 30× |
+| Most you can lose | What you paid for the shares | Depends on leverage and margin |
+| Markets per club | Many, one for each question | One |
+
+## When a prediction market fits better
+
+If you have a view on one exact question and want to know your largest possible loss in advance, a prediction market does that well. You pay for the shares and that is the most you can lose.
+
+## When a Team Market fits better
+
+- **Your view is about the club, not one event.** "Villa are better than people think this season" has no single question to buy.
+- **You want to stay in after the match.** A result moves the price and your trade stays open.
+- **You want to react during the game.** The price moves with each goal and you can close at any minute.
+
+## The risk is different too
+
+A Team Market trade uses leverage. With cross-margin, the default, a trade can lose more than the amount you typed in, and a trade that runs out of margin is [liquidated](https://docs.tail.trade/liquidations). See [Margining](https://docs.tail.trade/margining).
+
+---
+Source: https://docs.tail.trade/team-markets-vs-prediction-markets · Updated 25 December 2026
+
+
+---
+
+# Team Markets vs Football Club Shares
+
+> A share prices the business. A Team Market prices the team.
+
+A **club share** is a piece of the company that owns the club, and its price follows the company's money. A **Team Market** price follows the team: goals and results move it by rule. Shares exist for only a handful of clubs. Team Markets cover 48 clubs on tail.trade as of 25 December 2026.
+
+| | Club shares | Team Market |
+| --- | --- | --- |
+| What you hold | Part of the company | A long or short trade on the club's price |
+| Clubs available | A handful, such as Manchester United, Juventus and Borussia Dortmund | 48 clubs from the top five leagues |
+| What moves the price | Revenue, debt, takeover talk, the stock market | Goals and results |
+| A win on Saturday | May not move it at all | Always moves it up |
+| Hours | Exchange hours, closed at weekends | 24/7, including during matches |
+| Going short | Only through a broker that offers it | Built in |
+| Votes and dividends | Possible | None |
+
+## Why a share is a poor way to trade form
+
+Most matches are played at weekends, when stock exchanges are closed. By Monday the result is one input among many, behind the club's debt, its TV income and who might buy it. And most clubs fans care about, including Real Madrid, Barcelona, Arsenal, Liverpool and PSG, have no listed shares.
+
+## What a Team Market does with a result
+
+Real Madrid lost 1–2 at home to Alavés on 28 November 2026. Their price on tail.trade, $RMA, went from $270.54 to $250.12 that evening, a fall of 7.55%. It was the biggest single-match move of the season so far, because it was such a surprise.
+
+## What a share gives you that a Team Market doesn't
+
+Ownership. A shareholder owns part of the company and may get votes and dividends. A Team Market gives you none of that. It is a leveraged trade on the price, and it can be [liquidated](https://docs.tail.trade/liquidations).
+
+---
+Source: https://docs.tail.trade/team-markets-vs-football-club-shares · Updated 25 December 2026
+
+
+---
+
+# What Happens to My Trade When My Club Loses?
+
+> The price drops and your trade stays open, unless the drop is more than your margin can take.
+
+When your club loses, its price falls and a long trade shows a loss, but **the trade stays open**. Nothing is settled at the final whistle. The trade ends only when you close it, when your stop-loss closes it, or when it is [liquidated](https://docs.tail.trade/liquidations) because the fall was more than your margin could take.
+
+## A real example: Arsenal in December 2026
+
+| Date | Match | $ARS after | Move |
+| --- | --- | --- | --- |
+| 9 Dec | Arsenal 2–4 Real Madrid | $346.88 | −4.68% |
+| 13 Dec | Arsenal 4–1 Bournemouth | $355.25 | +2.41% |
+| 20 Dec | Arsenal 3–2 Man United | $362.36 | +2.00% |
+
+Arsenal's price was $363.91 before the Real Madrid match. Eleven days and two wins later it was $362.36, within half a percent of where it started.
+
+## What that meant at different leverage
+
+For a long opened before the Real Madrid match, with nothing else in the account and before fees and funding:
+
+| Leverage | After the defeat | On 20 December |
+| --- | --- | --- |
+| 1× | Down 4.7%, still open | Down 0.4% |
+| 5× | Down 23%, still open | Down 2% |
+| 10× | Down 47%, still open | Down 4% |
+| 20× or more | Liquidated: the fall was more than 2.5% | Closed |
+
+The defeat was the same for everyone. Leverage decided who was still in the trade for the two wins that followed.
+
+## How big is a normal loss?
+
+Between 9 October and 20 December 2026, the typical fall after a defeat was 3.8%. The smallest was 0.5% and the largest was 7.5%. A defeat that everyone expected moves the price a little. An upset moves it a lot.
+
+## Giving a trade room
+
+- **Use less leverage around matches.** One match can move a price by 4% or more.
+- **Keep extra cash in the account.** With cross-margin it backs your trades.
+- **Set a stop-loss.** It closes the trade for you, though a goal can jump the price past it.
+
+See [Margining](https://docs.tail.trade/margining) and [Liquidations](https://docs.tail.trade/liquidations).
+
+---
+Source: https://docs.tail.trade/what-happens-when-my-club-loses · Updated 25 December 2026
+
+
+---
+
+# How 30× Leverage Works on a Football Club
+
+> Leverage makes the trade bigger than your money. Here is what that did in two real matches.
+
+Leverage multiplies the size of your trade. At 30×, $50 controls a $1,500 trade, so a 1% move in the club's price makes or costs about $15. To open it you need 5% of the full size, $75, free in your account. A move of about 2.5% against you is enough to [liquidate](https://docs.tail.trade/liquidations) it if nothing else is in the account.
+
+## The sums
+
+| $50 at | Trade size | A 1% move is | Liquidated after about |
+| --- | --- | --- | --- |
+| 5× | $250 | $2.50 | 17.5% |
+| 10× | $500 | $5 | 7.5% |
+| 20× | $1,000 | $10 | 2.5% |
+| 30× | $1,500 | $15 | 2.5% |
+
+These are rough figures with nothing else in the account, before fees and funding. Fees are charged on the full trade size: see [Fees](https://docs.tail.trade/fees).
+
+## When it went right: Gladbach at Stuttgart
+
+On 23 October 2026 Gladbach won 3–2 away at Stuttgart, a result few expected. Their price, $BMG, went from $32.87 to $35.18, up 7.02%.
+
+- **Long at 10×:** a $500 trade made about $35 before fees.
+- **Long at 30×:** a $1,500 trade made about $105 before fees.
+- **Short at 30×:** liquidated on the way up.
+
+## When it went wrong: Real Madrid at home to Alavés
+
+On 28 November 2026 Real Madrid lost 1–2 at home to Alavés. $RMA fell from $270.54 to $250.12, down 7.55%. It was the biggest single-match move of the season so far.
+
+- **Long at 5×:** down about 38% of what was put in, and still open.
+- **Long at 10×:** past the roughly 7.5% a 10× trade can take, so liquidated.
+- **Long at 20× or 30×:** liquidated well before full time.
+
+By 25 December $RMA was back at $268.63. The 5× trade was still there to see it. The 30× trade was not.
+
+## How to think about it
+
+Typical match moves are around 3% to 4%, which is more than a 20× or 30× trade can take on the wrong side. High leverage suits a short hold with a stop-loss, or a trade backed by extra cash in the account. For holding through a match, lower leverage gives the trade room. See [Margining](https://docs.tail.trade/margining).
+
+---
+Source: https://docs.tail.trade/how-30x-leverage-works · Updated 25 December 2026
+
+
+---
+
+# How Much Does a Match Move a Club's Price?
+
+> The real numbers from every result settled on tail.trade this season.
+
+A win typically moves a club's price on tail.trade up by about 2.9% and a loss moves it down by about 3.8%. That is the middle value across 474 club results from 353 matches settled from 9 October 2026 to 20 December 2026. The biggest single move was −7.55%.
+
+## By result
+
+| Result | Club results | Typical move | Range | Direction |
+| --- | --- | --- | --- | --- |
+| Win | 203 | +2.89% | +0.43% to +7.02% | 203 up, 0 down |
+| Draw | 113 | −0.42% | −3.85% to +3.12% | 49 up, 64 down |
+| Loss | 158 | −3.84% | −7.55% to −0.53% | 0 up, 158 down |
+
+Every win moved the price up and every loss moved it down. Draws went both ways. "Typical" is the median. Updated 20 December 2026.
+
+## Biggest rises
+
+| Date | Club | Match | Move |
+| --- | --- | --- | --- |
+| 23 Oct | $BMG Gladbach | Stuttgart 2–3 Gladbach | +7.02% |
+| 2 Nov | $PRM Parma | Atalanta 0–3 Parma | +6.91% |
+| 29 Nov | $NEW Newcastle | Brighton 0–1 Newcastle | +6.49% |
+| 25 Nov | $LIL Lille | Lille 2–1 Bayern | +6.43% |
+| 28 Oct | $BOL Bologna | AC Milan 2–4 Bologna | +6.40% |
+
+## Biggest falls
+
+| Date | Club | Match | Move |
+| --- | --- | --- | --- |
+| 28 Nov | $RMA Real Madrid | Real Madrid 1–2 Alaves | −7.55% |
+| 8 Dec | $BAY Bayern | Bayern 3–5 Slavia Prague | −7.50% |
+| 5 Dec | $NAP Napoli | Napoli 0–1 Lecce | −6.81% |
+| 5 Dec | $BOU Bournemouth | Bournemouth 0–2 Hull City | −6.66% |
+| 14 Dec | $JUV Juventus | Juventus 1–2 Monza | −6.63% |
+
+## Why upsets move more
+
+Before kick-off the price already holds what the market expects. A favourite that wins has done what was priced in, so the step up is small. An underdog that wins has surprised everyone, so the move is large. Draws are a good result for the underdog and a bad one for the favourite. See [Settlement](https://docs.tail.trade/settlement).
+
+## Week by week
+
+Every week's results and price moves are in the [matchday reports](https://docs.tail.trade/matchday).
+
+---
+Source: https://docs.tail.trade/how-much-does-a-match-move-a-price · Updated 25 December 2026
+
+
+---
+
+# Matchday Price Reports
+
+> Every week: each result and what it did to the club's price.
+
+After each week of matches we publish what every result did to each club's price on tail.trade: the price before kick-off, the price after full time and the move. There are 10 reports so far, newest first.
+
+[14–20 December 2026 29 matches. Biggest rise $NEW +5.75%, biggest fall $JUV −6.63%.](https://docs.tail.trade/matchday/2026-12-14)
+[7–13 December 2026 48 matches. Biggest rise $PRM +6.19%, biggest fall $BAY −7.50%.](https://docs.tail.trade/matchday/2026-12-07)
+[30 November – 6 December 2026 46 matches. Biggest rise $SUN +5.82%, biggest fall $NAP −6.81%.](https://docs.tail.trade/matchday/2026-11-30)
+[23–29 November 2026 51 matches. Biggest rise $NEW +6.49%, biggest fall $RMA −7.55%.](https://docs.tail.trade/matchday/2026-11-23)
+[16–22 November 2026 32 matches. Biggest rise $LEE +5.86%, biggest fall $OM −6.46%.](https://docs.tail.trade/matchday/2026-11-16)
+[2–8 November 2026 54 matches. Biggest rise $PRM +6.91%, biggest fall $ATA −6.37%.](https://docs.tail.trade/matchday/2026-11-02)
+[26 October – 1 November 2026 34 matches. Biggest rise $BOL +6.40%, biggest fall $VIL −6.11%.](https://docs.tail.trade/matchday/2026-10-26)
+[19–25 October 2026 26 matches. Biggest rise $BMG +7.02%, biggest fall $CHE −5.62%.](https://docs.tail.trade/matchday/2026-10-19)
+[12–18 October 2026 23 matches. Biggest rise $CHE +4.03%, biggest fall $JUV −5.93%.](https://docs.tail.trade/matchday/2026-10-12)
+[5–11 October 2026 10 matches. Biggest rise $LEV +4.16%, biggest fall $OL −3.62%.](https://docs.tail.trade/matchday/2026-10-05)
+
+For the season as a whole, see [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday · Updated 21 December 2026
+
+
+---
+
+# Club Prices After the Matches of 14–20 December 2026
+
+> What every result did to each club's price on tail.trade.
+
+29 matches with a listed club were settled on tail.trade in the week of 14–20 December 2026. The biggest rise was $NEW (Newcastle), up 5.75% after they beat Brentford 4–1 away. The biggest fall was $JUV (Juventus), down 6.63% after they lost 1–2 at home to Monza.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $NEW Newcastle | Brentford 1–4 Newcastle | $108.02 | $114.22 | +5.75% |
+| $JUV Juventus | Roma 0–3 Juventus | $91.52 | $96.54 | +5.49% |
+| $BOL Bologna | Fiorentina 1–3 Bologna | $66.73 | $70.00 | +4.91% |
+| $VIL Villarreal | Osasuna 1–3 Villarreal | $94.03 | $97.91 | +4.12% |
+| $SCH Schalke | Schalke 2–1 Gladbach | $20.35 | $21.14 | +3.92% |
+| $FIO Fiorentina | Fiorentina 1–3 Bologna | $33.28 | $31.72 | −4.69% |
+| $VAL Valencia | Valencia 0–2 Espanyol | $59.58 | $56.68 | −4.87% |
+| $ROM Roma | Roma 0–3 Juventus | $125.39 | $118.86 | −5.21% |
+| $BRE Brentford | Brentford 1–4 Newcastle | $110.80 | $104.77 | −5.44% |
+| $JUV Juventus | Juventus 1–2 Monza | $98.02 | $91.52 | −6.63% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $NEW before kick-off, it made about $28.75 before fees. The same trade long on $JUV lost about $33.15. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 14 Dec | Espanyol 1–1 Celta Vigo | $CEL +0.09% ($54.05 → $54.09) |
+| 19 Dec | Barcelona 3–0 Real Sociedad | $BAR +0.71% ($295.50 → $297.59); $RSO −0.69% ($54.33 → $53.95) |
+| 19 Dec | Osasuna 1–3 Villarreal | $VIL +4.12% ($94.03 → $97.91) |
+| 19 Dec | Sevilla 4–0 Racing Santander | $SEV +2.21% ($40.51 → $41.41) |
+| 19 Dec | Valencia 0–2 Espanyol | $VAL −4.87% ($59.58 → $56.68) |
+| 20 Dec | Celta Vigo 0–2 Atletico | $CEL −3.07% ($54.09 → $52.43); $ATM +3.17% ($181.80 → $187.57) |
+| 20 Dec | Deportivo 0–3 Real Madrid | $RMA +1.46% ($264.88 → $268.76) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 14 Dec | Atalanta 3–0 Genoa | $ATA +2.98% ($96.49 → $99.37) |
+| 14 Dec | Juventus 1–2 Monza | $JUV −6.63% ($98.02 → $91.52) |
+| 18 Dec | Lecce 1–5 Inter | $INT +1.46% ($180.79 → $183.44) |
+| 19 Dec | AC Milan 1–1 Como | $ACM −0.04% ($116.15 → $116.11); $COM +0.03% ($140.08 → $140.12) |
+| 19 Dec | Roma 0–3 Juventus | $ROM −5.21% ($125.39 → $118.86); $JUV +5.49% ($91.52 → $96.54) |
+| 19 Dec | Sassuolo 4–1 Parma | $PRM −2.87% ($27.07 → $26.29) |
+| 20 Dec | Atalanta 2–2 Napoli | $ATA +0.42% ($99.37 → $99.78); $NAP −0.51% ($98.10 → $97.61) |
+| 20 Dec | Fiorentina 1–3 Bologna | $FIO −4.69% ($33.28 → $31.72); $BOL +4.91% ($66.73 → $70.00) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 18 Dec | Bayern 2–0 Werder Bremen | $BAY +1.74% ($208.39 → $212.01) |
+| 19 Dec | Leverkusen 4–1 Frankfurt | $LEV +2.36% ($123.13 → $126.03); $SGE −2.22% ($51.86 → $50.71) |
+| 19 Dec | RB Leipzig 2–0 Dortmund | $RBL +3.84% ($97.76 → $101.52); $DOR −3.70% ($196.28 → $189.02) |
+| 20 Dec | SC Freiburg 2–1 Stuttgart | $VFB −3.56% ($82.97 → $80.02) |
+| 20 Dec | Schalke 2–1 Gladbach | $SCH +3.92% ($20.35 → $21.14); $BMG −3.75% ($32.62 → $31.40) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 19 Dec | Bournemouth 1–1 Coventry | $BOU −2.35% ($143.71 → $140.33) |
+| 19 Dec | Brentford 1–4 Newcastle | $BRE −5.44% ($110.80 → $104.77); $NEW +5.75% ($108.02 → $114.22) |
+| 19 Dec | Leeds 3–0 Fulham | $LEE +3.00% ($82.95 → $85.44); $FUL −2.92% ($71.54 → $69.45) |
+| 19 Dec | Liverpool 2–1 Tottenham | $LIV +2.97% ($125.36 → $129.09) |
+| 19 Dec | Man City 2–1 Hull City | $MCI +1.02% ($189.82 → $191.76) |
+| 20 Dec | Arsenal 3–2 Man United | $ARS +2.00% ($355.25 → $362.36); $MUN −1.89% ($106.04 → $104.04) |
+| 20 Dec | Brighton 4–0 Ipswich | $BHA +1.73% ($113.61 → $115.58) |
+| 20 Dec | Nottingham Forest 2–1 Everton | $EVE −3.34% ($73.03 → $70.59) |
+| 20 Dec | Sunderland 2–2 Crystal Palace | $SUN −0.79% ($83.11 → $82.46); $CRY +0.67% ($71.72 → $72.20) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-12-14 · Updated 21 December 2026
+
+
+---
+
+# Club Prices After the Matches of 7–13 December 2026
+
+> What every result did to each club's price on tail.trade.
+
+48 matches with a listed club were settled on tail.trade in the week of 7–13 December 2026. The biggest rise was $PRM (Parma), up 6.19% after they beat Fiorentina 1–0 at home. The biggest fall was $BAY (Bayern), down 7.50% after they lost 3–5 at home to Slavia Prague.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $PRM Parma | Parma 1–0 Fiorentina | $25.49 | $27.07 | +6.19% |
+| $LIL Lille | Stuttgart 0–1 Lille | $89.33 | $94.70 | +6.02% |
+| $OM Marseille | Lyon 1–2 Marseille | $80.02 | $84.21 | +5.23% |
+| $CRY Crystal Palace | Crystal Palace 2–1 Man United | $68.22 | $71.72 | +5.13% |
+| $SCH Schalke | Hamburger SV 1–3 Schalke | $19.39 | $20.35 | +4.95% |
+| $VFB Stuttgart | Stuttgart 0–1 Lille | $86.45 | $81.55 | −5.66% |
+| $FIO Fiorentina | Parma 1–0 Fiorentina | $35.32 | $33.28 | −5.79% |
+| $BAY Bayern | 1899 Hoffenheim 3–1 Bayern | $221.31 | $208.39 | −5.84% |
+| $LIV Liverpool | Liverpool 1–2 FC Porto | $135.71 | $127.12 | −6.32% |
+| $BAY Bayern | Bayern 3–5 Slavia Prague | $239.26 | $221.31 | −7.50% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $PRM before kick-off, it made about $30.95 before fees. The same trade long on $BAY lost about $37.50, and a move that size is more than a 10× trade with nothing else in the account can take. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 7 Dec | Sevilla 6–1 Malaga | $SEV +1.98% ($40.02 → $40.81) |
+| 11 Dec | Elche 0–0 Sevilla | $SEV −0.74% ($40.81 → $40.51) |
+| 12 Dec | Malaga 0–6 Barcelona | $BAR +0.78% ($293.20 → $295.50) |
+| 12 Dec | Villarreal 2–0 Rayo Vallecano | $VIL +2.60% ($91.65 → $94.03) |
+| 13 Dec | Atletico 2–2 Valencia | $ATM −2.80% ($187.03 → $181.80); $VAL +2.88% ($57.91 → $59.58) |
+| 13 Dec | Real Madrid 5–0 Osasuna | $RMA +0.79% ($262.79 → $264.88) |
+| 13 Dec | Real Sociedad 2–0 Getafe | $RSO +2.37% ($53.07 → $54.33) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 7 Dec | Fiorentina 3–1 Cagliari | $FIO +2.51% ($34.46 → $35.32) |
+| 12 Dec | Como 2–1 Bologna | $COM +2.33% ($136.89 → $140.08); $BOL −2.17% ($68.21 → $66.73) |
+| 13 Dec | Inter 3–3 Torino | $INT −3.11% ($186.59 → $180.79) |
+| 13 Dec | Lazio 2–1 Roma | $ROM −5.05% ($132.06 → $125.39) |
+| 13 Dec | Napoli 1–1 AC Milan | $NAP −0.48% ($98.58 → $98.10); $ACM +0.48% ($115.59 → $116.15) |
+| 13 Dec | Parma 1–0 Fiorentina | $PRM +6.19% ($25.49 → $27.07); $FIO −5.79% ($35.32 → $33.28) |
+
+### Champions League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 8 Dec | Aston Villa 1–1 PSG | $AVL +1.19% ($157.42 → $159.28); $PSG −1.15% ($353.01 → $348.94) |
+| 8 Dec | Barcelona 2–1 Man City | $BAR +3.34% ($283.72 → $293.20); $MCI −3.23% ($200.15 → $193.68) |
+| 8 Dec | Bayern 3–5 Slavia Prague | $BAY −7.50% ($239.26 → $221.31) |
+| 8 Dec | Man United 1–1 RB Leipzig | $MUN −0.85% ($112.55 → $111.58); $RBL +0.84% ($102.41 → $103.27) |
+| 8 Dec | Napoli 2–1 Club Brugge | $NAP +3.00% ($95.71 → $98.58) |
+| 8 Dec | Roma 0–0 Sporting CP | $ROM −1.87% ($134.58 → $132.06) |
+| 8 Dec | Villarreal 4–2 Sabah FA | $VIL +0.95% ($90.79 → $91.65) |
+| 9 Dec | Arsenal 2–4 Real Madrid | $ARS −4.68% ($363.91 → $346.88); $RMA +4.91% ($250.49 → $262.79) |
+| 9 Dec | Dortmund 2–1 Inter | $DOR +4.37% ($184.07 → $192.11); $INT −4.22% ($194.82 → $186.59) |
+| 9 Dec | Lens 4–0 Bodo/Glimt | $LEN +3.91% ($76.85 → $79.86) |
+| 9 Dec | Liverpool 1–2 FC Porto | $LIV −6.32% ($135.71 → $127.12) |
+| 9 Dec | PSV 1–1 Atletico | $ATM −0.94% ($188.80 → $187.03) |
+| 9 Dec | Real Betis 0–0 Como | $COM −0.18% ($137.14 → $136.89) |
+| 9 Dec | Stuttgart 0–1 Lille | $VFB −5.66% ($86.45 → $81.55); $LIL +6.02% ($89.33 → $94.70) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 11 Dec | Hamburger SV 1–3 Schalke | $SCH +4.95% ($19.39 → $20.35) |
+| 12 Dec | 1. FC Köln 4–1 RB Leipzig | $RBL −5.34% ($103.27 → $97.76) |
+| 12 Dec | Dortmund 4–2 FC Augsburg | $DOR +2.17% ($192.11 → $196.28) |
+| 12 Dec | Gladbach 2–2 Frankfurt | $BMG +0.26% ($32.54 → $32.62); $SGE −0.25% ($51.99 → $51.86) |
+| 12 Dec | Stuttgart 2–1 Union Berlin | $VFB +1.74% ($81.55 → $82.97) |
+| 13 Dec | 1899 Hoffenheim 3–1 Bayern | $BAY −5.84% ($221.31 → $208.39) |
+| 13 Dec | Werder Bremen 0–3 Leverkusen | $LEV +3.44% ($119.04 → $123.13) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 12 Dec | Nice 1–2 Lens | $NIC −4.45% ($27.82 → $26.59); $LEN +4.76% ($79.86 → $83.66) |
+| 12 Dec | PSG 2–0 Paris FC | $PSG +1.98% ($348.94 → $355.84) |
+| 13 Dec | Lorient 2–0 Lille | $LIL −4.57% ($94.70 → $90.38) |
+| 13 Dec | Lyon 1–2 Marseille | $OL −4.98% ($81.89 → $77.81); $OM +5.23% ($80.02 → $84.21) |
+| 13 Dec | Rennes 4–2 Monaco | $ASM −3.90% ($79.74 → $76.63) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 12 Dec | Fulham 0–2 Brentford | $FUL −4.14% ($74.63 → $71.54); $BRE +4.44% ($106.09 → $110.80) |
+| 12 Dec | Ipswich 0–3 Newcastle | $NEW +3.69% ($104.17 → $108.02) |
+| 12 Dec | Liverpool 0–0 Leeds | $LIV −1.38% ($127.12 → $125.36); $LEE +1.46% ($81.76 → $82.95) |
+| 12 Dec | Man City 3–3 Chelsea | $MCI −1.99% ($193.68 → $189.82); $CHE +2.17% ($76.50 → $78.16) |
+| 13 Dec | Arsenal 4–1 Bournemouth | $ARS +2.41% ($346.88 → $355.25); $BOU −2.31% ($147.11 → $143.71) |
+| 13 Dec | Brighton 2–1 Everton | $BHA +2.54% ($110.80 → $113.61); $EVE −2.50% ($74.90 → $73.03) |
+| 13 Dec | Coventry 0–6 Aston Villa | $AVL +3.30% ($159.28 → $164.54) |
+| 13 Dec | Crystal Palace 2–1 Man United | $CRY +5.13% ($68.22 → $71.72); $MUN −4.97% ($111.58 → $106.04) |
+| 13 Dec | Sunderland 2–2 Nottingham Forest | $SUN +0.43% ($82.75 → $83.11) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-12-07 · Updated 14 December 2026
+
+
+---
+
+# Club Prices After the Matches of 30 November – 6 December 2026
+
+> What every result did to each club's price on tail.trade.
+
+46 matches with a listed club were settled on tail.trade in the week of 30 November – 6 December 2026. The biggest rise was $SUN (Sunderland), up 5.82% after they beat Newcastle 1–0 away. The biggest fall was $NAP (Napoli), down 6.81% after they lost 0–1 at home to Lecce.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $SUN Sunderland | Newcastle 0–1 Sunderland | $78.20 | $82.75 | +5.82% |
+| $BOL Bologna | Bologna 1–0 Roma | $64.47 | $68.21 | +5.80% |
+| $CHE Chelsea | Chelsea 3–0 Liverpool | $72.74 | $76.50 | +5.17% |
+| $VAL Valencia | Getafe 0–3 Valencia | $55.19 | $57.91 | +4.93% |
+| $NEW Newcastle | Newcastle 2–1 Man United | $106.06 | $110.40 | +4.10% |
+| $RBL RB Leipzig | RB Leipzig 1–3 FSV Mainz 05 | $109.00 | $102.41 | −6.04% |
+| $LEN Lens | Lens 0–1 Le Havre | $82.16 | $76.85 | −6.46% |
+| $COM Como | Monza 2–0 Como | $146.64 | $137.14 | −6.48% |
+| $BOU Bournemouth | Bournemouth 0–2 Hull City | $157.61 | $147.11 | −6.66% |
+| $NAP Napoli | Napoli 0–1 Lecce | $102.70 | $95.71 | −6.81% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $SUN before kick-off, it made about $29.10 before fees. The same trade long on $NAP lost about $34.05. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 30 Nov | Cagliari 0–1 AC Milan | $ACM +2.68% ($111.35 → $114.33) |
+| 30 Nov | Lecce 1–2 Atalanta | $ATA +3.27% ($92.50 → $95.52) |
+| 4 Dec | Bologna 1–0 Roma | $BOL +5.80% ($64.47 → $68.21); $ROM −5.71% ($142.73 → $134.58) |
+| 5 Dec | Frosinone 4–4 Inter | $INT −2.24% ($199.28 → $194.82) |
+| 5 Dec | Monza 2–0 Como | $COM −6.48% ($146.64 → $137.14) |
+| 5 Dec | Napoli 0–1 Lecce | $NAP −6.81% ($102.70 → $95.71) |
+| 6 Dec | AC Milan 1–0 Parma | $ACM +1.10% ($114.33 → $115.59); $PRM −1.13% ($25.78 → $25.49) |
+| 6 Dec | Juventus 4–0 Udinese | $JUV +1.85% ($96.25 → $98.02) |
+| 6 Dec | Lazio 2–2 Atalanta | $ATA +1.02% ($95.52 → $96.49) |
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 2 Dec | Barcelona 2–1 Atletico | $BAR +1.91% ($276.33 → $281.61); $ATM −1.88% ($204.44 → $200.60) |
+| 2 Dec | Real Sociedad 0–4 Real Madrid | $RSO −2.06% ($55.77 → $54.62); $RMA +1.96% ($250.12 → $255.03) |
+| 5 Dec | Barcelona 4–1 Celta Vigo | $BAR +0.75% ($281.61 → $283.72); $CEL −0.53% ($54.33 → $54.05) |
+| 5 Dec | Villarreal 3–1 Real Sociedad | $VIL +2.89% ($88.24 → $90.79); $RSO −2.84% ($54.62 → $53.07) |
+| 6 Dec | Athletic Club 1–1 Real Madrid | $RMA −1.78% ($255.03 → $250.49) |
+| 6 Dec | Atletico 5–6 Real Betis | $ATM −5.88% ($200.60 → $188.80) |
+| 6 Dec | Getafe 0–3 Valencia | $VAL +4.93% ($55.19 → $57.91) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 2 Dec | Aston Villa 2–1 Everton | $AVL +3.38% ($154.86 → $160.10); $EVE −3.25% ($77.75 → $75.22) |
+| 2 Dec | Bournemouth 0–0 Brighton | $BOU −0.51% ($158.41 → $157.61); $BHA +0.51% ($110.49 → $111.05) |
+| 2 Dec | Brentford 1–1 Arsenal | $BRE +1.41% ($103.82 → $105.28); $ARS −1.23% ($371.92 → $367.36) |
+| 2 Dec | Chelsea 2–1 Crystal Palace | $CHE +2.61% ($70.89 → $72.74); $CRY −2.42% ($68.74 → $67.07) |
+| 2 Dec | Liverpool 2–1 Sunderland | $LIV +1.78% ($140.23 → $142.72); $SUN −1.63% ($79.50 → $78.20) |
+| 2 Dec | Man City 2–0 Leeds | $MCI +2.62% ($196.55 → $201.69); $LEE −2.33% ($82.08 → $80.16) |
+| 2 Dec | Newcastle 2–1 Man United | $NEW +4.10% ($106.06 → $110.40); $MUN −4.15% ($114.98 → $110.22) |
+| 3 Dec | Tottenham 1–1 Fulham | $FUL +1.35% ($73.33 → $74.31) |
+| 5 Dec | Aston Villa 3–3 Crystal Palace | $AVL −1.68% ($160.10 → $157.42); $CRY +1.72% ($67.07 → $68.22) |
+| 5 Dec | Bournemouth 0–2 Hull City | $BOU −6.66% ($157.61 → $147.11) |
+| 5 Dec | Brentford 1–1 Man City | $BRE +0.77% ($105.28 → $106.09); $MCI −0.76% ($201.69 → $200.15) |
+| 5 Dec | Chelsea 3–0 Liverpool | $CHE +5.17% ($72.74 → $76.50); $LIV −4.91% ($142.72 → $135.71) |
+| 5 Dec | Leeds 2–1 Ipswich | $LEE +1.99% ($80.16 → $81.76) |
+| 5 Dec | Man United 3–1 Coventry | $MUN +2.11% ($110.22 → $112.55) |
+| 5 Dec | Nottingham Forest 0–0 Brighton | $BHA −0.22% ($111.05 → $110.80) |
+| 6 Dec | Everton 2–2 Fulham | $EVE −0.42% ($75.22 → $74.90); $FUL +0.42% ($74.31 → $74.63) |
+| 6 Dec | Newcastle 0–1 Sunderland | $NEW −5.64% ($110.40 → $104.17); $SUN +5.82% ($78.20 → $82.75) |
+| 6 Dec | Tottenham 1–1 Arsenal | $ARS −0.94% ($367.36 → $363.91) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 4 Dec | Bayern 1–0 SC Paderborn 07 | $BAY +0.79% ($237.38 → $239.26) |
+| 5 Dec | Frankfurt 2–1 Werder Bremen | $SGE +3.68% ($50.15 → $51.99) |
+| 5 Dec | Leverkusen 3–1 Gladbach | $LEV +1.42% ($117.37 → $119.04); $BMG −1.37% ($32.99 → $32.54) |
+| 5 Dec | RB Leipzig 1–3 FSV Mainz 05 | $RBL −6.04% ($109.00 → $102.41) |
+| 6 Dec | SV Elversberg 5–2 Stuttgart | $VFB −5.38% ($91.36 → $86.45) |
+| 6 Dec | Schalke 0–1 Dortmund | $SCH −2.70% ($19.92 → $19.39); $DOR +2.70% ($179.23 → $184.07) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 4 Dec | Toulouse 0–2 PSG | $PSG +2.12% ($345.69 → $353.01) |
+| 5 Dec | Lens 0–1 Le Havre | $LEN −6.46% ($82.16 → $76.85) |
+| 5 Dec | Lille 1–1 Auxerre | $LIL −2.16% ($91.30 → $89.33) |
+| 5 Dec | Monaco 2–1 Angers | $ASM +1.46% ($78.59 → $79.74) |
+| 6 Dec | Estac Troyes 1–2 Lyon | $OL +3.15% ($79.39 → $81.89) |
+| 6 Dec | Marseille 1–0 Nice | $OM +3.29% ($77.47 → $80.02); $NIC −3.18% ($28.74 → $27.82) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-11-30 · Updated 7 December 2026
+
+
+---
+
+# Club Prices After the Matches of 23–29 November 2026
+
+> What every result did to each club's price on tail.trade.
+
+51 matches with a listed club were settled on tail.trade in the week of 23–29 November 2026. The biggest rise was $NEW (Newcastle), up 6.49% after they beat Brighton 1–0 away. The biggest fall was $RMA (Real Madrid), down 7.55% after they lost 1–2 at home to Alaves.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $NEW Newcastle | Brighton 0–1 Newcastle | $99.59 | $106.06 | +6.49% |
+| $LIL Lille | Lille 2–1 Bayern | $90.44 | $96.26 | +6.43% |
+| $BRE Brentford | Man United 0–4 Brentford | $98.60 | $103.82 | +5.30% |
+| $SEV Sevilla | Real Sociedad 2–4 Sevilla | $38.05 | $40.02 | +5.19% |
+| $LEV Leverkusen | Dortmund 1–2 Leverkusen | $111.64 | $117.37 | +5.13% |
+| $LIL Lille | Le Mans 2–1 Lille | $96.26 | $91.30 | −5.16% |
+| $CRY Crystal Palace | Crystal Palace 2–3 Hull City | $72.71 | $68.74 | −5.47% |
+| $BHA Brighton | Brighton 0–1 Newcastle | $117.64 | $110.49 | −6.08% |
+| $BAY Bayern | Lille 2–1 Bayern | $261.67 | $244.75 | −6.47% |
+| $RMA Real Madrid | Real Madrid 1–2 Alaves | $270.54 | $250.12 | −7.55% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $NEW before kick-off, it made about $32.45 before fees. The same trade long on $RMA lost about $37.75, and a move that size is more than a 10× trade with nothing else in the account can take. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 23 Nov | Brentford 4–0 Everton | $BRE +3.22% ($95.52 → $98.60); $EVE −2.97% ($79.23 → $76.88) |
+| 27 Nov | Nottingham Forest 3–2 Chelsea | $CHE −4.44% ($74.18 → $70.89) |
+| 28 Nov | Ipswich 2–2 Aston Villa | $AVL −1.02% ($156.45 → $154.86) |
+| 28 Nov | Leeds 3–0 Coventry | $LEE +2.34% ($80.20 → $82.08) |
+| 28 Nov | Man United 0–4 Brentford | $MUN −4.91% ($120.92 → $114.98); $BRE +5.30% ($98.60 → $103.82) |
+| 29 Nov | Arsenal 2–2 Man City | $ARS −1.00% ($375.69 → $371.92); $MCI +1.01% ($194.58 → $196.55) |
+| 29 Nov | Brighton 0–1 Newcastle | $BHA −6.08% ($117.64 → $110.49); $NEW +6.49% ($99.59 → $106.06) |
+| 29 Nov | Crystal Palace 2–3 Hull City | $CRY −5.47% ($72.71 → $68.74) |
+| 29 Nov | Everton 1–1 Liverpool | $EVE +1.13% ($76.88 → $77.75); $LIV −1.29% ($142.06 → $140.23) |
+| 29 Nov | Fulham 1–2 Bournemouth | $FUL −4.20% ($76.55 → $73.33); $BOU +4.39% ($151.76 → $158.41) |
+| 29 Nov | Sunderland 0–2 Tottenham | $SUN −3.63% ($82.49 → $79.50) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 23 Nov | Monza 3–0 Fiorentina | $FIO −5.08% ($38.12 → $36.19) |
+| 27 Nov | Venezia 0–0 Bologna | $BOL −0.96% ($65.09 → $64.47) |
+| 28 Nov | Frosinone 3–0 Parma | $PRM −2.15% ($26.35 → $25.78) |
+| 28 Nov | Inter 4–0 Genoa | $INT +1.50% ($196.34 → $199.28) |
+| 29 Nov | Como 3–0 Juventus | $COM +3.56% ($141.59 → $146.64); $JUV −3.53% ($99.77 → $96.25) |
+| 29 Nov | Roma 4–0 Monza | $ROM +1.04% ($141.26 → $142.73) |
+| 29 Nov | Sassuolo 0–0 Napoli | $NAP −1.67% ($104.45 → $102.70) |
+| 29 Nov | Udinese 1–0 Fiorentina | $FIO −4.77% ($36.19 → $34.46) |
+
+### Champions League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 24 Nov | Arsenal 1–1 Dortmund | $ARS −2.56% ($385.55 → $375.69); $DOR +2.63% ($183.55 → $188.37) |
+| 24 Nov | Como 1–0 AEK Athens FC | $COM +1.54% ($139.44 → $141.59) |
+| 24 Nov | Galatasaray 1–0 Aston Villa | $AVL −4.34% ($163.55 → $156.45) |
+| 24 Nov | Man City 2–2 Napoli | $MCI −3.04% ($200.68 → $194.58); $NAP +3.12% ($101.28 → $104.45) |
+| 24 Nov | RB Leipzig 3–1 Lens | $RBL +1.98% ($107.10 → $109.22); $LEN −1.89% ($81.52 → $79.98) |
+| 24 Nov | Real Madrid 5–1 PSV | $RMA +0.96% ($267.97 → $270.54) |
+| 25 Nov | Atletico 2–0 Viking | $ATM +0.56% ($199.05 → $200.16) |
+| 25 Nov | Club Brugge 0–3 Liverpool | $LIV +2.76% ($138.25 → $142.06) |
+| 25 Nov | Inter 2–0 Stuttgart | $INT +1.98% ($192.54 → $196.34); $VFB −1.93% ($94.46 → $92.63) |
+| 25 Nov | Lille 2–1 Bayern | $LIL +6.43% ($90.44 → $96.26); $BAY −6.47% ($261.67 → $244.75) |
+| 25 Nov | PSG 2–2 Roma | $PSG −2.59% ($351.08 → $341.98); $ROM +2.75% ($137.48 → $141.26) |
+| 25 Nov | Sabah FA 1–4 Barcelona | $BAR +0.43% ($271.76 → $272.92) |
+| 25 Nov | Slavia Prague 0–1 Villarreal | $VIL +3.82% ($81.53 → $84.64) |
+| 25 Nov | Sporting CP 2–2 Man United | $MUN +0.06% ($120.84 → $120.92) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 27 Nov | Werder Bremen 3–3 Gladbach | $BMG +1.44% ($32.52 → $32.99) |
+| 28 Nov | Hamburger SV 0–0 Bayern | $BAY −3.01% ($244.75 → $237.38) |
+| 28 Nov | SC Paderborn 07 8–1 Schalke | $SCH −3.90% ($20.73 → $19.92) |
+| 28 Nov | Stuttgart 2–2 Frankfurt | $VFB −1.37% ($92.63 → $91.36); $SGE +1.57% ($49.37 → $50.15) |
+| 29 Nov | Dortmund 1–2 Leverkusen | $DOR −4.85% ($188.37 → $179.23); $LEV +5.13% ($111.64 → $117.37) |
+| 29 Nov | SC Freiburg 2–2 RB Leipzig | $RBL −0.21% ($109.22 → $109.00) |
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 28 Nov | Elche 2–3 Atletico | $ATM +2.13% ($200.16 → $204.44) |
+| 28 Nov | Real Madrid 1–2 Alaves | $RMA −7.55% ($270.54 → $250.12) |
+| 29 Nov | Celta Vigo 1–2 Villarreal | $CEL −4.13% ($56.68 → $54.33); $VIL +4.25% ($84.64 → $88.24) |
+| 29 Nov | Deportivo 1–5 Barcelona | $BAR +1.25% ($272.92 → $276.33) |
+| 29 Nov | Real Sociedad 2–4 Sevilla | $RSO −4.94% ($58.66 → $55.77); $SEV +5.19% ($38.05 → $40.02) |
+| 29 Nov | Valencia 1–1 Osasuna | $VAL −0.74% ($55.60 → $55.19) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 28 Nov | Angers 2–5 Lens | $LEN +2.72% ($79.98 → $82.16) |
+| 28 Nov | Le Mans 2–1 Lille | $LIL −5.16% ($96.26 → $91.30) |
+| 28 Nov | Nice 4–1 Estac Troyes | $NIC +2.66% ($27.99 → $28.74) |
+| 28 Nov | PSG 2–0 Lorient | $PSG +1.08% ($341.98 → $345.69) |
+| 29 Nov | Auxerre 0–2 Marseille | $OM +3.12% ($75.13 → $77.47) |
+| 29 Nov | Lyon 1–3 Monaco | $OL −4.70% ($83.31 → $79.39); $ASM +4.94% ($74.90 → $78.59) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-11-23 · Updated 30 November 2026
+
+
+---
+
+# Club Prices After the Matches of 16–22 November 2026
+
+> What every result did to each club's price on tail.trade.
+
+32 matches with a listed club were settled on tail.trade in the week of 16–22 November 2026. The biggest rise was $LEE (Leeds), up 5.86% after they beat Chelsea 4–1 away. The biggest fall was $OM (Marseille), down 6.46% after they lost 2–3 at home to Le Mans.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $LEE Leeds | Chelsea 1–4 Leeds | $75.76 | $80.20 | +5.86% |
+| $VAL Valencia | Rayo Vallecano 0–1 Valencia | $52.70 | $55.60 | +5.50% |
+| $OL Lyon | Lille 0–1 Lyon | $79.44 | $83.31 | +4.87% |
+| $SGE Frankfurt | Frankfurt 1–0 1899 Hoffenheim | $47.39 | $49.37 | +4.18% |
+| $BOU Bournemouth | Bournemouth 2–0 Nottingham Forest | $146.75 | $151.76 | +3.41% |
+| $LIL Lille | Lille 0–1 Lyon | $94.82 | $90.44 | −4.62% |
+| $RSO Real Sociedad | Racing Santander 3–2 Real Sociedad | $61.69 | $58.66 | −4.91% |
+| $CHE Chelsea | Chelsea 1–4 Leeds | $78.54 | $74.18 | −5.54% |
+| $BHA Brighton | Hull City 2–0 Brighton | $125.51 | $117.64 | −6.26% |
+| $OM Marseille | Marseille 2–3 Le Mans | $80.31 | $75.13 | −6.46% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $LEE before kick-off, it made about $29.30 before fees. The same trade long on $OM lost about $32.30. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 20 Nov | Bayern 1–1 1. FC Köln | $BAY −3.85% ($272.14 → $261.67) |
+| 21 Nov | Frankfurt 1–0 1899 Hoffenheim | $SGE +4.18% ($47.39 → $49.37) |
+| 21 Nov | Gladbach 0–1 Dortmund | $BMG −2.56% ($33.38 → $32.52); $DOR +2.60% ($178.90 → $183.55) |
+| 21 Nov | Leverkusen 4–0 SC Paderborn 07 | $LEV +1.23% ($110.28 → $111.64) |
+| 21 Nov | Schalke 0–0 Stuttgart | $SCH +1.40% ($20.45 → $20.73); $VFB −1.31% ($95.71 → $94.46) |
+| 21 Nov | Union Berlin 1–5 RB Leipzig | $RBL +2.57% ($104.42 → $107.10) |
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 21 Nov | Rayo Vallecano 0–1 Valencia | $VAL +5.50% ($52.70 → $55.60) |
+| 21 Nov | Real Madrid 2–1 Celta Vigo | $RMA +1.00% ($265.31 → $267.97); $CEL −1.00% ($57.25 → $56.68) |
+| 21 Nov | Sevilla 1–1 Real Betis | $SEV +0.34% ($37.92 → $38.05) |
+| 22 Nov | Barcelona 3–2 Villarreal | $BAR +1.17% ($268.61 → $271.76); $VIL −1.16% ($82.48 → $81.53) |
+| 22 Nov | Getafe 0–3 Atletico | $ATM +2.45% ($194.28 → $199.05) |
+| 22 Nov | Racing Santander 3–2 Real Sociedad | $RSO −4.91% ($61.69 → $58.66) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 21 Nov | Lens 1–1 Toulouse | $LEN −1.42% ($82.70 → $81.52) |
+| 21 Nov | Lille 0–1 Lyon | $LIL −4.62% ($94.82 → $90.44); $OL +4.87% ($79.44 → $83.31) |
+| 21 Nov | Monaco 1–1 Auxerre | $ASM −2.48% ($76.80 → $74.90) |
+| 21 Nov | Nice 2–3 PSG | $NIC −2.02% ($28.57 → $27.99); $PSG +2.05% ($344.02 → $351.08) |
+| 22 Nov | Marseille 2–3 Le Mans | $OM −6.46% ($80.31 → $75.13) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 21 Nov | Aston Villa 0–0 Sunderland | $AVL −1.55% ($166.12 → $163.55); $SUN +1.58% ($81.20 → $82.49) |
+| 21 Nov | Bournemouth 2–0 Nottingham Forest | $BOU +3.41% ($146.75 → $151.76) |
+| 21 Nov | Chelsea 1–4 Leeds | $CHE −5.54% ($78.54 → $74.18); $LEE +5.86% ($75.76 → $80.20) |
+| 21 Nov | Coventry 3–2 Crystal Palace | $CRY −4.02% ($75.76 → $72.71) |
+| 21 Nov | Man City 1–1 Fulham | $MCI −2.31% ($205.43 → $200.68); $FUL +2.40% ($74.75 → $76.55) |
+| 21 Nov | Newcastle 2–2 Arsenal | $NEW +2.00% ($97.64 → $99.59); $ARS −1.96% ($393.25 → $385.55) |
+| 22 Nov | Hull City 2–0 Brighton | $BHA −6.26% ($125.51 → $117.64) |
+| 22 Nov | Liverpool 4–0 Man United | $LIV +3.05% ($134.16 → $138.25); $MUN −2.79% ($124.31 → $120.84) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 21 Nov | Como 2–0 Cagliari | $COM +1.54% ($137.33 → $139.44) |
+| 21 Nov | Napoli 1–0 Torino | $NAP +1.96% ($99.33 → $101.28) |
+| 21 Nov | Parma 1–5 Roma | $PRM −1.73% ($26.35 → $25.89); $ROM +1.68% ($137.48 → $139.80) |
+| 22 Nov | AC Milan 5–1 Frosinone | $ACM +2.34% ($108.81 → $111.35) |
+| 22 Nov | Atalanta 4–4 Inter | $ATA +1.80% ($90.86 → $92.50); $INT −1.79% ($196.04 → $192.54) |
+| 22 Nov | Bologna 1–1 Udinese | $BOL −1.56% ($66.12 → $65.09) |
+| 22 Nov | Juventus 4–0 Venezia | $JUV +1.62% ($98.18 → $99.77) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-11-16 · Updated 23 November 2026
+
+
+---
+
+# Club Prices After the Matches of 2–8 November 2026
+
+> What every result did to each club's price on tail.trade.
+
+54 matches with a listed club were settled on tail.trade in the week of 2–8 November 2026. The biggest rise was $PRM (Parma), up 6.91% after they beat Atalanta 3–0 away. The biggest fall was $ATA (Atalanta), down 6.37% after they lost 0–3 at home to Parma.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $PRM Parma | Atalanta 0–3 Parma | $25.38 | $27.13 | +6.91% |
+| $SUN Sunderland | Sunderland 1–0 Chelsea | $77.11 | $81.20 | +5.31% |
+| $OM Marseille | Lens 1–2 Marseille | $76.34 | $80.31 | +5.20% |
+| $LIL Lille | Rennes 1–2 Lille | $90.16 | $94.82 | +5.17% |
+| $EVE Everton | Newcastle 0–1 Everton | $73.45 | $77.11 | +4.98% |
+| $LEN Lens | Lens 1–2 Marseille | $86.90 | $82.70 | −4.84% |
+| $CHE Chelsea | Sunderland 1–0 Chelsea | $82.61 | $78.54 | −4.94% |
+| $MCI Man City | Nottingham Forest 3–1 Man City | $217.85 | $205.43 | −5.70% |
+| $LIV Liverpool | Fenerbahçe 3–2 Liverpool | $139.34 | $130.94 | −6.03% |
+| $ATA Atalanta | Atalanta 0–3 Parma | $93.71 | $87.74 | −6.37% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $PRM before kick-off, it made about $34.55 before fees. The same trade long on $ATA lost about $31.85. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 2 Nov | Newcastle 0–1 Everton | $NEW −4.74% ($101.77 → $96.94); $EVE +4.98% ($73.45 → $77.11) |
+| 6 Nov | Everton 3–1 Coventry | $EVE +2.75% ($77.11 → $79.23) |
+| 7 Nov | Arsenal 1–0 Hull City | $ARS +0.80% ($390.11 → $393.25) |
+| 7 Nov | Fulham 1–1 Newcastle | $FUL −0.51% ($75.14 → $74.75); $NEW +0.72% ($96.94 → $97.64) |
+| 7 Nov | Leeds 1–0 Tottenham | $LEE +4.23% ($72.68 → $75.76) |
+| 7 Nov | Nottingham Forest 3–1 Man City | $MCI −5.70% ($217.85 → $205.43) |
+| 8 Nov | Brighton 2–0 Brentford | $BHA +3.29% ($121.50 → $125.51); $BRE −3.19% ($98.67 → $95.52) |
+| 8 Nov | Crystal Palace 1–3 Liverpool | $CRY −2.69% ($77.85 → $75.76); $LIV +2.46% ($130.94 → $134.16) |
+| 8 Nov | Ipswich 1–2 Bournemouth | $BOU +3.31% ($142.05 → $146.75) |
+| 8 Nov | Man United 4–4 Aston Villa | $MUN −0.45% ($124.87 → $124.31); $AVL +0.44% ($165.40 → $166.12) |
+| 8 Nov | Sunderland 1–0 Chelsea | $SUN +5.31% ($77.11 → $81.20); $CHE −4.94% ($82.61 → $78.54) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 2 Nov | Atalanta 0–3 Parma | $ATA −6.37% ($93.71 → $87.74); $PRM +6.91% ($25.38 → $27.13) |
+| 2 Nov | Sassuolo 2–4 Fiorentina | $FIO +4.12% ($36.24 → $37.73) |
+| 7 Nov | Parma 1–2 Bologna | $PRM −2.90% ($27.13 → $26.35); $BOL +3.00% ($64.20 → $66.12) |
+| 7 Nov | Roma 3–0 Sassuolo | $ROM +1.50% ($135.44 → $137.48) |
+| 8 Nov | Fiorentina 2–2 Juventus | $FIO +1.04% ($37.73 → $38.12); $JUV −1.13% ($99.30 → $98.18) |
+| 8 Nov | Genoa 1–2 AC Milan | $ACM +2.81% ($105.84 → $108.81) |
+| 8 Nov | Inter 2–0 Como | $INT +3.03% ($190.27 → $196.04); $COM −2.99% ($141.56 → $137.33) |
+| 8 Nov | Monza 0–1 Atalanta | $ATA +3.56% ($87.74 → $90.86) |
+| 8 Nov | Napoli 1–1 Lazio | $NAP −0.62% ($99.95 → $99.33) |
+
+### Champions League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 3 Nov | Atletico 0–2 Bayern | $ATM −3.40% ($207.61 → $200.56); $BAY +3.86% ($257.18 → $267.10) |
+| 3 Nov | Barcelona 3–0 Aston Villa | $BAR +1.27% ($256.94 → $260.21); $AVL −1.26% ($167.51 → $165.40) |
+| 3 Nov | Bodo/Glimt 0–0 Lille | $LIL +1.24% ($89.06 → $90.16) |
+| 3 Nov | Feyenoord 0–3 Inter | $INT +2.84% ($185.01 → $190.27) |
+| 3 Nov | Galatasaray 2–0 Stuttgart | $VFB −3.73% ($97.03 → $93.42) |
+| 3 Nov | Man United 3–2 Roma | $MUN +4.06% ($119.99 → $124.87); $ROM −3.94% ($141.00 → $135.44) |
+| 3 Nov | Villarreal 0–6 PSG | $VIL −2.48% ($82.97 → $80.91); $PSG +2.55% ($333.04 → $341.53) |
+| 4 Nov | AEK Athens FC 2–3 Real Madrid | $RMA +1.41% ($257.77 → $261.40) |
+| 4 Nov | Dortmund 2–1 Real Betis | $DOR +2.83% ($171.51 → $176.35) |
+| 4 Nov | FC Porto 4–1 Napoli | $NAP −3.70% ($103.79 → $99.95) |
+| 4 Nov | Fenerbahçe 3–2 Liverpool | $LIV −6.03% ($139.34 → $130.94) |
+| 4 Nov | Lens 1–9 Como | $LEN −3.76% ($90.29 → $86.90); $COM +3.89% ($136.26 → $141.56) |
+| 4 Nov | RB Leipzig 2–3 Man City | $RBL −2.21% ($104.55 → $102.24); $MCI +2.26% ($213.04 → $217.85) |
+| 4 Nov | Slavia Prague 1–2 Arsenal | $ARS +1.47% ($384.45 → $390.11) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 6 Nov | Hamburger SV 3–1 Gladbach | $BMG −3.97% ($34.76 → $33.38) |
+| 7 Nov | Dortmund 2–1 SV Elversberg | $DOR +1.44% ($176.35 → $178.90) |
+| 7 Nov | FSV Mainz 05 1–2 Bayern | $BAY +1.89% ($267.10 → $272.14) |
+| 7 Nov | RB Leipzig 5–2 FC Augsburg | $RBL +2.13% ($102.24 → $104.42) |
+| 7 Nov | SC Paderborn 07 2–2 Frankfurt | $SGE −0.52% ($47.64 → $47.39) |
+| 7 Nov | Stuttgart 1–0 Werder Bremen | $VFB +2.46% ($93.42 → $95.71) |
+| 8 Nov | 1. FC Köln 1–2 Leverkusen | $LEV +2.74% ($107.34 → $110.28) |
+| 8 Nov | 1899 Hoffenheim 2–1 Schalke | $SCH −2.52% ($20.97 → $20.45) |
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 6 Nov | Sevilla 0–0 Alaves | $SEV −1.18% ($38.37 → $37.92) |
+| 7 Nov | Valencia 0–3 Real Madrid | $VAL −1.48% ($53.49 → $52.70); $RMA +1.49% ($261.40 → $265.31) |
+| 8 Nov | Atletico 1–2 Barcelona | $ATM −3.13% ($200.56 → $194.28); $BAR +3.23% ($260.21 → $268.61) |
+| 8 Nov | Celta Vigo 0–0 Levante | $CEL −1.41% ($58.07 → $57.25) |
+| 8 Nov | Real Sociedad 1–0 Rayo Vallecano | $RSO +2.74% ($60.05 → $61.69) |
+| 8 Nov | Villarreal 2–0 Getafe | $VIL +1.94% ($80.91 → $82.48) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 7 Nov | PSG 1–0 Estac Troyes | $PSG +0.73% ($341.53 → $344.02) |
+| 8 Nov | Angers 0–2 Nice | $NIC +3.54% ($27.59 → $28.57) |
+| 8 Nov | Le Mans 1–1 Monaco | $ASM −1.45% ($77.93 → $76.80) |
+| 8 Nov | Lens 1–2 Marseille | $LEN −4.84% ($86.90 → $82.70); $OM +5.20% ($76.34 → $80.31) |
+| 8 Nov | Rennes 1–2 Lille | $LIL +5.17% ($90.16 → $94.82) |
+| 8 Nov | Stade Brestois 29 2–0 Lyon | $OL −4.57% ($83.24 → $79.44) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-11-02 · Updated 9 November 2026
+
+
+---
+
+# Club Prices After the Matches of 26 October – 1 November 2026
+
+> What every result did to each club's price on tail.trade.
+
+34 matches with a listed club were settled on tail.trade in the week of 26 October – 1 November 2026. The biggest rise was $BOL (Bologna), up 6.40% after they beat AC Milan 4–2 away. The biggest fall was $VIL (Villarreal), down 6.11% after they lost 0–1 at home to Espanyol.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $BOL Bologna | AC Milan 2–4 Bologna | $58.66 | $62.42 | +6.40% |
+| $BHA Brighton | Man City 0–1 Brighton | $114.49 | $121.50 | +6.13% |
+| $VFB Stuttgart | Leverkusen 2–4 Stuttgart | $91.68 | $97.03 | +5.84% |
+| $ACM AC Milan | AC Milan 3–1 Inter | $100.55 | $105.84 | +5.26% |
+| $NIC Nice | Nice 5–2 Rennes | $26.36 | $27.59 | +4.67% |
+| $INT Inter | AC Milan 3–1 Inter | $194.72 | $185.01 | −4.99% |
+| $LEV Leverkusen | Leverkusen 2–4 Stuttgart | $113.61 | $107.34 | −5.52% |
+| $JUV Juventus | Genoa 2–0 Juventus | $102.05 | $95.95 | −5.98% |
+| $ACM AC Milan | AC Milan 2–4 Bologna | $106.97 | $100.55 | −6.00% |
+| $VIL Villarreal | Villarreal 0–1 Espanyol | $88.37 | $82.97 | −6.11% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $BOL before kick-off, it made about $32.00 before fees. The same trade long on $VIL lost about $30.55. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 26 Oct | Sevilla 2–0 Osasuna | $SEV +3.21% ($38.93 → $40.18) |
+| 30 Oct | Villarreal 0–1 Espanyol | $VIL −6.11% ($88.37 → $82.97) |
+| 31 Oct | Rayo Vallecano 3–0 Celta Vigo | $CEL −3.75% ($60.33 → $58.07) |
+| 1 Nov | Athletic Club 2–1 Real Sociedad | $RSO −3.37% ($62.14 → $60.05) |
+| 1 Nov | Elche 0–1 Valencia | $VAL +4.61% ($51.13 → $53.49) |
+| 1 Nov | Getafe 3–1 Sevilla | $SEV −4.50% ($40.18 → $38.37) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 26 Oct | PSG 2–0 Lyon | $PSG +2.04% ($322.47 → $329.05); $OL −1.76% ($83.23 → $81.77) |
+| 30 Oct | Le Havre 1–5 PSG | $PSG +1.21% ($329.05 → $333.04) |
+| 30 Oct | Lille 1–0 Lens | $LIL +3.99% ($85.64 → $89.06); $LEN −3.82% ($93.88 → $90.29) |
+| 30 Oct | Nice 5–2 Rennes | $NIC +4.67% ($26.36 → $27.59) |
+| 1 Nov | Lyon 2–0 Angers | $OL +1.79% ($81.77 → $83.24) |
+| 1 Nov | Marseille 2–0 Toulouse | $OM +3.12% ($74.03 → $76.34) |
+| 1 Nov | Paris FC 3–1 Monaco | $ASM −3.79% ($81.01 → $77.93) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 28 Oct | AC Milan 2–4 Bologna | $ACM −6.00% ($106.97 → $100.55); $BOL +6.40% ($58.66 → $62.42) |
+| 28 Oct | Genoa 2–0 Juventus | $JUV −5.98% ($102.05 → $95.95) |
+| 28 Oct | Parma 0–0 Udinese | $PRM +0.30% ($25.30 → $25.38) |
+| 29 Oct | Fiorentina 2–2 Atalanta | $FIO −0.48% ($36.41 → $36.24); $ATA +0.52% ($93.22 → $93.71) |
+| 31 Oct | AC Milan 3–1 Inter | $ACM +5.26% ($100.55 → $105.84); $INT −4.99% ($194.72 → $185.01) |
+| 31 Oct | Bologna 2–1 Monza | $BOL +2.85% ($62.42 → $64.20) |
+| 31 Oct | Udinese 2–5 Roma | $ROM +2.39% ($137.71 → $141.00) |
+| 1 Nov | Como 1–0 Venezia | $COM +1.65% ($134.04 → $136.26) |
+| 1 Nov | Juventus 2–0 Napoli | $JUV +3.49% ($95.95 → $99.30); $NAP −3.37% ($107.40 → $103.79) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 31 Oct | Bayern 2–2 Dortmund | $BAY −2.60% ($264.03 → $257.18); $DOR +2.72% ($166.96 → $171.51) |
+| 31 Oct | Gladbach 0–0 SC Paderborn 07 | $BMG −1.21% ($35.18 → $34.76) |
+| 31 Oct | Leverkusen 2–4 Stuttgart | $LEV −5.52% ($113.61 → $107.34); $VFB +5.84% ($91.68 → $97.03) |
+| 31 Oct | Schalke 0–2 RB Leipzig | $SCH −3.12% ($21.65 → $20.97); $RBL +3.22% ($101.29 → $104.55) |
+| 1 Nov | Frankfurt 3–1 Hamburger SV | $SGE +2.67% ($46.40 → $47.64) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 31 Oct | Aston Villa 1–1 Fulham | $FUL +0.97% ($74.41 → $75.14) |
+| 31 Oct | Bournemouth 2–0 Leeds | $BOU +3.66% ($137.03 → $142.05); $LEE −3.53% ($75.34 → $72.68) |
+| 31 Oct | Brentford 2–0 Nottingham Forest | $BRE +3.39% ($95.43 → $98.67) |
+| 31 Oct | Chelsea 2–0 Man United | $CHE +3.36% ($79.93 → $82.61) |
+| 31 Oct | Coventry 3–1 Sunderland | $SUN −4.42% ($80.68 → $77.11) |
+| 31 Oct | Man City 0–1 Brighton | $BHA +6.13% ($114.49 → $121.50) |
+| 31 Oct | Tottenham 2–0 Crystal Palace | $CRY −2.41% ($79.77 → $77.85) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-10-26 · Updated 2 November 2026
+
+
+---
+
+# Club Prices After the Matches of 19–25 October 2026
+
+> What every result did to each club's price on tail.trade.
+
+26 matches with a listed club were settled on tail.trade in the week of 19–25 October 2026. The biggest rise was $BMG (Gladbach), up 7.02% after they beat Stuttgart 3–2 away. The biggest fall was $CHE (Chelsea), down 5.62% after they lost 0–2 at home to Tottenham.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $BMG Gladbach | Stuttgart 2–3 Gladbach | $32.87 | $35.18 | +7.02% |
+| $BOU Bournemouth | Man United 0–3 Bournemouth | $129.63 | $137.03 | +5.71% |
+| $NIC Nice | Stade Brestois 29 1–2 Nice | $25.09 | $26.36 | +5.06% |
+| $NEW Newcastle | Crystal Palace 0–2 Newcastle | $97.77 | $101.77 | +4.08% |
+| $LEN Lens | Lens 2–1 Paris FC | $90.22 | $93.88 | +4.06% |
+| $VAL Valencia | Valencia 1–2 Villarreal | $53.04 | $51.13 | −3.59% |
+| $PRM Parma | Parma 0–3 Torino | $26.83 | $25.80 | −3.86% |
+| $CRY Crystal Palace | Crystal Palace 0–2 Newcastle | $83.03 | $79.77 | −3.92% |
+| $LEV Leverkusen | 1899 Hoffenheim 3–0 Leverkusen | $118.89 | $113.61 | −4.45% |
+| $CHE Chelsea | Chelsea 0–2 Tottenham | $84.69 | $79.93 | −5.62% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $BMG before kick-off, it made about $35.10 before fees. The same trade long on $CHE lost about $28.10. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 19 Oct | Parma 0–3 Torino | $PRM −3.86% ($26.83 → $25.80) |
+| 24 Oct | Cagliari 0–2 Bologna | $BOL +3.99% ($56.41 → $58.66) |
+| 24 Oct | Lazio 2–1 Parma | $PRM −1.93% ($25.80 → $25.30) |
+| 25 Oct | Atalanta 4–4 Frosinone | $ATA −1.51% ($94.66 → $93.22) |
+| 25 Oct | Inter 2–1 Fiorentina | $FIO −1.74% ($37.06 → $36.41) |
+| 25 Oct | Lecce 0–2 Juventus | $JUV +1.88% ($100.17 → $102.05) |
+| 25 Oct | Udinese 0–2 AC Milan | $ACM +2.66% ($104.19 → $106.97) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 23 Oct | Stuttgart 2–3 Gladbach | $BMG +7.02% ($32.87 → $35.18) |
+| 24 Oct | 1. FC Köln 0–0 Schalke | $SCH +0.85% ($21.47 → $21.65) |
+| 24 Oct | Dortmund 1–0 Frankfurt | $SGE −2.06% ($47.38 → $46.40) |
+| 25 Oct | 1899 Hoffenheim 3–0 Leverkusen | $LEV −4.45% ($118.89 → $113.61) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 23 Oct | Stade Brestois 29 1–2 Nice | $NIC +5.06% ($25.09 → $26.36) |
+| 24 Oct | Lens 2–1 Paris FC | $LEN +4.06% ($90.22 → $93.88) |
+| 25 Oct | Marseille 4–3 Le Havre | $OM +2.41% ($72.29 → $74.03) |
+| 25 Oct | Monaco 1–1 Lille | $ASM −0.78% ($81.65 → $81.01); $LIL +0.81% ($84.95 → $85.64) |
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 24 Oct | Valencia 1–2 Villarreal | $VAL −3.59% ($53.04 → $51.13) |
+| 25 Oct | Celta Vigo 0–0 Real Betis | $CEL +0.16% ($60.23 → $60.33) |
+| 25 Oct | Real Sociedad 2–1 Levante | $RSO +2.82% ($60.44 → $62.14) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 24 Oct | Arsenal 2–0 Everton | $EVE −1.72% ($74.74 → $73.45) |
+| 24 Oct | Chelsea 0–2 Tottenham | $CHE −5.62% ($84.69 → $79.93) |
+| 24 Oct | Coventry 0–1 Fulham | $FUL +4.01% ($71.55 → $74.41) |
+| 25 Oct | Crystal Palace 0–2 Newcastle | $CRY −3.92% ($83.03 → $79.77); $NEW +4.08% ($97.77 → $101.77) |
+| 25 Oct | Hull City 1–1 Brentford | $BRE −1.47% ($96.86 → $95.43) |
+| 25 Oct | Liverpool 2–0 Brighton | $BHA −3.55% ($118.70 → $114.49) |
+| 25 Oct | Man United 0–3 Bournemouth | $BOU +5.71% ($129.63 → $137.03) |
+| 25 Oct | Sunderland 0–0 Leeds | $SUN +0.22% ($80.51 → $80.68); $LEE −0.22% ($75.51 → $75.34) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-10-19 · Updated 26 October 2026
+
+
+---
+
+# Club Prices After the Matches of 12–18 October 2026
+
+> What every result did to each club's price on tail.trade.
+
+23 matches with a listed club were settled on tail.trade in the week of 12–18 October 2026. The biggest rise was $CHE (Chelsea), up 4.03% after they beat Everton 2–0 away. The biggest fall was $JUV (Juventus), down 5.93% after they lost 0–3 at home to Lazio.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $CHE Chelsea | Everton 0–2 Chelsea | $81.41 | $84.69 | +4.03% |
+| $RSO Real Sociedad | Malaga 2–5 Real Sociedad | $58.25 | $60.44 | +3.76% |
+| $OM Marseille | Angers 2–5 Marseille | $69.68 | $72.29 | +3.74% |
+| $SGE Frankfurt | Frankfurt 1–0 1. FC Köln | $45.83 | $47.38 | +3.37% |
+| $BOU Bournemouth | Bournemouth 2–0 Sunderland | $125.41 | $129.63 | +3.36% |
+| $SCH Schalke | Schalke 0–1 FSV Mainz 05 | $22.34 | $21.47 | −3.92% |
+| $BRE Brentford | Brentford 1–2 Liverpool | $100.89 | $96.86 | −3.99% |
+| $NEW Newcastle | Newcastle 0–1 Aston Villa | $102.86 | $97.77 | −4.95% |
+| $ASM Monaco | Lorient 1–0 Monaco | $85.95 | $81.65 | −5.01% |
+| $JUV Juventus | Juventus 0–3 Lazio | $106.48 | $100.17 | −5.93% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $CHE before kick-off, it made about $20.15 before fees. The same trade long on $JUV lost about $29.65. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 12 Oct | Levante 3–3 Sevilla | $SEV +0.14% ($39.36 → $39.41) |
+| 17 Oct | Valencia 0–0 Athletic Club | $VAL +0.83% ($52.60 → $53.04) |
+| 18 Oct | Celta Vigo 2–1 Alaves | $CEL +3.35% ($58.28 → $60.23) |
+| 18 Oct | Malaga 2–5 Real Sociedad | $RSO +3.76% ($58.25 → $60.44) |
+| 18 Oct | Real Madrid 4–1 Sevilla | $SEV −1.23% ($39.41 → $38.93) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 16 Oct | Frankfurt 1–0 1. FC Köln | $SGE +3.37% ($45.83 → $47.38) |
+| 17 Oct | Schalke 0–1 FSV Mainz 05 | $SCH −3.92% ($22.34 → $21.47) |
+| 18 Oct | Gladbach 1–2 1899 Hoffenheim | $BMG −3.33% ($34.01 → $32.87) |
+| 18 Oct | Leverkusen 2–1 SC Freiburg | $LEV +2.67% ($115.80 → $118.89) |
+
+### Premier League
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 17 Oct | Brentford 1–2 Liverpool | $BRE −3.99% ($100.89 → $96.86) |
+| 17 Oct | Everton 0–2 Chelsea | $EVE −3.87% ($77.75 → $74.74); $CHE +4.03% ($81.41 → $84.69) |
+| 17 Oct | Fulham 1–0 Hull City | $FUL +2.65% ($69.70 → $71.55) |
+| 17 Oct | Newcastle 0–1 Aston Villa | $NEW −4.95% ($102.86 → $97.77) |
+| 18 Oct | Bournemouth 2–0 Sunderland | $BOU +3.36% ($125.41 → $129.63); $SUN −3.25% ($83.21 → $80.51) |
+| 18 Oct | Brighton 5–0 Crystal Palace | $BHA +2.53% ($115.78 → $118.70); $CRY −2.47% ($85.13 → $83.03) |
+| 18 Oct | Leeds 1–1 Man United | $LEE +0.35% ($75.25 → $75.51) |
+
+### Serie A
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 17 Oct | Bologna 1–3 Inter | $BOL −2.46% ($57.84 → $56.41) |
+| 18 Oct | AC Milan 3–2 Atalanta | $ACM +3.09% ($101.06 → $104.19); $ATA −3.00% ($97.58 → $94.66) |
+| 18 Oct | Fiorentina 1–3 Como | $FIO −3.42% ($38.37 → $37.06) |
+| 18 Oct | Juventus 0–3 Lazio | $JUV −5.93% ($106.48 → $100.17) |
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 18 Oct | Angers 2–5 Marseille | $OM +3.74% ($69.68 → $72.29) |
+| 18 Oct | Lorient 1–0 Monaco | $ASM −5.01% ($85.95 → $81.65) |
+| 18 Oct | Lyon 2–1 Nice | $OL +2.60% ($81.12 → $83.23); $NIC −2.54% ($25.74 → $25.09) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-10-12 · Updated 19 October 2026
+
+
+---
+
+# Club Prices After the Matches of 5–11 October 2026
+
+> What every result did to each club's price on tail.trade.
+
+10 matches with a listed club were settled on tail.trade in the week of 5–11 October 2026. The biggest rise was $LEV (Leverkusen), up 4.16% after they beat FSV Mainz 05 4–3 away. The biggest fall was $OL (Lyon), down 3.62% after they lost 1–2 away to Lens.
+
+## Biggest moves of the week
+
+| Club | Match | Price before | Price after | Move |
+| --- | --- | --- | --- | --- |
+| $LEV Leverkusen | FSV Mainz 05 3–4 Leverkusen | $111.18 | $115.80 | +4.16% |
+| $NIC Nice | Nice 2–1 Strasbourg | $24.79 | $25.74 | +3.84% |
+| $OM Marseille | Estac Troyes 0–2 Marseille | $67.39 | $69.68 | +3.40% |
+| $VAL Valencia | Racing Santander 2–2 Valencia | $52.02 | $52.60 | +1.11% |
+| $CEL Celta Vigo | Elche 0–0 Celta Vigo | $58.41 | $58.28 | −0.22% |
+| $ASM Monaco | Monaco 2–2 Toulouse | $87.17 | $85.95 | −1.40% |
+| $SGE Frankfurt | RB Leipzig 6–0 Frankfurt | $46.91 | $45.83 | −2.31% |
+| $SCH Schalke | SC Freiburg 2–1 Schalke | $22.91 | $22.34 | −2.50% |
+| $BMG Gladbach | 1. FC Köln 2–1 Gladbach | $35.13 | $34.01 | −3.18% |
+| $OL Lyon | Lens 2–1 Lyon | $84.17 | $81.12 | −3.62% |
+
+## What that meant for a trade
+
+$50 at 10× is a $500 trade. Long on $LEV before kick-off, it made about $20.80 before fees. The same trade long on $OL lost about $18.10. Leverage cuts both ways: see [How 30× Leverage Works](https://docs.tail.trade/how-30x-leverage-works).
+
+## Every result
+
+### Ligue 1
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 9 Oct | Lens 2–1 Lyon | $OL −3.62% ($84.17 → $81.12) |
+| 10 Oct | Monaco 2–2 Toulouse | $ASM −1.40% ($87.17 → $85.95) |
+| 11 Oct | Estac Troyes 0–2 Marseille | $OM +3.40% ($67.39 → $69.68) |
+| 11 Oct | Nice 2–1 Strasbourg | $NIC +3.84% ($24.79 → $25.74) |
+
+### Bundesliga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 10 Oct | FSV Mainz 05 3–4 Leverkusen | $LEV +4.16% ($111.18 → $115.80) |
+| 10 Oct | RB Leipzig 6–0 Frankfurt | $SGE −2.31% ($46.91 → $45.83) |
+| 11 Oct | 1. FC Köln 2–1 Gladbach | $BMG −3.18% ($35.13 → $34.01) |
+| 11 Oct | SC Freiburg 2–1 Schalke | $SCH −2.50% ($22.91 → $22.34) |
+
+### La Liga
+
+| Date | Match | Price moves |
+| --- | --- | --- |
+| 11 Oct | Elche 0–0 Celta Vigo | $CEL −0.22% ($58.41 → $58.28) |
+| 11 Oct | Racing Santander 2–2 Valencia | $VAL +1.11% ($52.02 → $52.60) |
+
+## How to read this
+
+Each club on tail.trade has one live price. A win lifts it above where it stood before the match and a loss takes it below. The bigger the upset, the bigger the move. Prices are the settled price before kick-off and after full time, in US dollars. Only clubs listed on tail.trade have a price, so some matches show one club. More in [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price)
+
+---
+Source: https://docs.tail.trade/matchday/2026-10-05 · Updated 12 October 2026

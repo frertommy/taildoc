@@ -1,12 +1,51 @@
 {
   "rewrites": [
     {
-      "source": "/(why|markets|connect|funding|trading|orders|margining|liquidations|funding-rate|fees|architecture|risk|oracle|settlement|market-makers|points|links|faq|sports-perpetual-futures|perps-vs-sports-betting|how-a-goal-moves-the-price|how-to-short-a-football-club)",
+      "source": "/index\\.md",
+      "destination": "/pages/index.md"
+    },
+    {
+      "source": "/(why|markets|connect|funding|trading|orders|margining|liquidations|funding\\-rate|fees|architecture|risk|oracle|settlement|market\\-makers|points|links|faq|sports\\-perpetual\\-futures|perps\\-vs\\-sports\\-betting|how\\-a\\-goal\\-moves\\-the\\-price|how\\-to\\-short\\-a\\-football\\-club|learn|what\\-are\\-team\\-markets|trade\\-football\\-clubs\\-like\\-stocks|team\\-markets\\-vs\\-fan\\-tokens|team\\-markets\\-vs\\-prediction\\-markets|team\\-markets\\-vs\\-football\\-club\\-shares|what\\-happens\\-when\\-my\\-club\\-loses|how\\-30x\\-leverage\\-works|how\\-much\\-does\\-a\\-match\\-move\\-a\\-price|matchday)\\.md",
+      "destination": "/pages/$1.md"
+    },
+    {
+      "source": "/matchday/([0-9-]+)\\.md",
+      "destination": "/pages/matchday/$1.md"
+    },
+    {
+      "source": "/(why|markets|connect|funding|trading|orders|margining|liquidations|funding\\-rate|fees|architecture|risk|oracle|settlement|market\\-makers|points|links|faq|sports\\-perpetual\\-futures|perps\\-vs\\-sports\\-betting|how\\-a\\-goal\\-moves\\-the\\-price|how\\-to\\-short\\-a\\-football\\-club|learn|what\\-are\\-team\\-markets|trade\\-football\\-clubs\\-like\\-stocks|team\\-markets\\-vs\\-fan\\-tokens|team\\-markets\\-vs\\-prediction\\-markets|team\\-markets\\-vs\\-football\\-club\\-shares|what\\-happens\\-when\\-my\\-club\\-loses|how\\-30x\\-leverage\\-works|how\\-much\\-does\\-a\\-match\\-move\\-a\\-price|matchday)",
       "destination": "/pages/$1.html"
     },
     {
+      "source": "/matchday/([0-9-]+)",
+      "destination": "/pages/matchday/$1.html"
+    }
+  ],
+  "redirects": [
+    {
       "source": "/welcome",
-      "destination": "/index.html"
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/(llms|llms-full)\\.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
     }
   ]
 }
