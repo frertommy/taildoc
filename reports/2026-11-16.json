@@ -1,0 +1,732 @@
+{
+ "week": "2026-11-16",
+ "from": "2026-11-16",
+ "to": "2026-11-22",
+ "fixtures": [
+  {
+   "id": 1575221,
+   "date": "2026-11-20",
+   "league": "Bundesliga",
+   "score": "1-1",
+   "home": "Bayern",
+   "away": "1. FC Köln",
+   "sides": [
+    {
+     "club": "Bayern",
+     "ticker": "BAY",
+     "result": "Draw",
+     "before": 272.14,
+     "after": 261.67,
+     "pct": -3.85,
+     "expected": 0.95
+    }
+   ]
+  },
+  {
+   "id": 1575223,
+   "date": "2026-11-21",
+   "league": "Bundesliga",
+   "score": "1-0",
+   "home": "Frankfurt",
+   "away": "1899 Hoffenheim",
+   "sides": [
+    {
+     "club": "Frankfurt",
+     "ticker": "SGE",
+     "result": "Win",
+     "before": 47.39,
+     "after": 49.37,
+     "pct": 4.18,
+     "expected": 0.53
+    }
+   ]
+  },
+  {
+   "id": 1575226,
+   "date": "2026-11-21",
+   "league": "Bundesliga",
+   "score": "0-1",
+   "home": "Gladbach",
+   "away": "Dortmund",
+   "sides": [
+    {
+     "club": "Gladbach",
+     "ticker": "BMG",
+     "result": "Loss",
+     "before": 33.38,
+     "after": 32.52,
+     "pct": -2.56,
+     "expected": 0.3
+    },
+    {
+     "club": "Dortmund",
+     "ticker": "DOR",
+     "result": "Win",
+     "before": 178.9,
+     "after": 183.55,
+     "pct": 2.6,
+     "expected": 0.7
+    }
+   ]
+  },
+  {
+   "id": 1575222,
+   "date": "2026-11-21",
+   "league": "Bundesliga",
+   "score": "4-0",
+   "home": "Leverkusen",
+   "away": "SC Paderborn 07",
+   "sides": [
+    {
+     "club": "Leverkusen",
+     "ticker": "LEV",
+     "result": "Win",
+     "before": 110.28,
+     "after": 111.64,
+     "pct": 1.23,
+     "expected": 0.86
+    }
+   ]
+  },
+  {
+   "id": 1575228,
+   "date": "2026-11-21",
+   "league": "Bundesliga",
+   "score": "0-0",
+   "home": "Schalke",
+   "away": "Stuttgart",
+   "sides": [
+    {
+     "club": "Schalke",
+     "ticker": "SCH",
+     "result": "Draw",
+     "before": 20.45,
+     "after": 20.73,
+     "pct": 1.4,
+     "expected": 0.34
+    },
+    {
+     "club": "Stuttgart",
+     "ticker": "VFB",
+     "result": "Draw",
+     "before": 95.71,
+     "after": 94.46,
+     "pct": -1.31,
+     "expected": 0.65
+    }
+   ]
+  },
+  {
+   "id": 1575225,
+   "date": "2026-11-21",
+   "league": "Bundesliga",
+   "score": "1-5",
+   "home": "Union Berlin",
+   "away": "RB Leipzig",
+   "sides": [
+    {
+     "club": "RB Leipzig",
+     "ticker": "RBL",
+     "result": "Win",
+     "before": 104.42,
+     "after": 107.1,
+     "pct": 2.57,
+     "expected": 0.71
+    }
+   ]
+  },
+  {
+   "id": 1570460,
+   "date": "2026-11-21",
+   "league": "La Liga",
+   "score": "0-1",
+   "home": "Rayo Vallecano",
+   "away": "Valencia",
+   "sides": [
+    {
+     "club": "Valencia",
+     "ticker": "VAL",
+     "result": "Win",
+     "before": 52.7,
+     "after": 55.6,
+     "pct": 5.5,
+     "expected": 0.38
+    }
+   ]
+  },
+  {
+   "id": 1570461,
+   "date": "2026-11-21",
+   "league": "La Liga",
+   "score": "2-1",
+   "home": "Real Madrid",
+   "away": "Celta Vigo",
+   "sides": [
+    {
+     "club": "Real Madrid",
+     "ticker": "RMA",
+     "result": "Win",
+     "before": 265.31,
+     "after": 267.97,
+     "pct": 1.0,
+     "expected": 0.88
+    },
+    {
+     "club": "Celta Vigo",
+     "ticker": "CEL",
+     "result": "Loss",
+     "before": 57.25,
+     "after": 56.68,
+     "pct": -1.0,
+     "expected": 0.12
+    }
+   ]
+  },
+  {
+   "id": 1570462,
+   "date": "2026-11-21",
+   "league": "La Liga",
+   "score": "1-1",
+   "home": "Sevilla",
+   "away": "Real Betis",
+   "sides": [
+    {
+     "club": "Sevilla",
+     "ticker": "SEV",
+     "result": "Draw",
+     "before": 37.92,
+     "after": 38.05,
+     "pct": 0.34,
+     "expected": 0.46
+    }
+   ]
+  },
+  {
+   "id": 1552819,
+   "date": "2026-11-21",
+   "league": "Ligue 1",
+   "score": "1-1",
+   "home": "Lens",
+   "away": "Toulouse",
+   "sides": [
+    {
+     "club": "Lens",
+     "ticker": "LEN",
+     "result": "Draw",
+     "before": 82.7,
+     "after": 81.52,
+     "pct": -1.42,
+     "expected": 0.67
+    }
+   ]
+  },
+  {
+   "id": 1552820,
+   "date": "2026-11-21",
+   "league": "Ligue 1",
+   "score": "0-1",
+   "home": "Lille",
+   "away": "Lyon",
+   "sides": [
+    {
+     "club": "Lille",
+     "ticker": "LIL",
+     "result": "Loss",
+     "before": 94.82,
+     "after": 90.44,
+     "pct": -4.62,
+     "expected": 0.55
+    },
+    {
+     "club": "Lyon",
+     "ticker": "OL",
+     "result": "Win",
+     "before": 79.44,
+     "after": 83.31,
+     "pct": 4.87,
+     "expected": 0.45
+    }
+   ]
+  },
+  {
+   "id": 1552823,
+   "date": "2026-11-21",
+   "league": "Ligue 1",
+   "score": "1-1",
+   "home": "Monaco",
+   "away": "Auxerre",
+   "sides": [
+    {
+     "club": "Monaco",
+     "ticker": "ASM",
+     "result": "Draw",
+     "before": 76.8,
+     "after": 74.9,
+     "pct": -2.48,
+     "expected": 0.79
+    }
+   ]
+  },
+  {
+   "id": 1552824,
+   "date": "2026-11-21",
+   "league": "Ligue 1",
+   "score": "2-3",
+   "home": "Nice",
+   "away": "PSG",
+   "sides": [
+    {
+     "club": "Nice",
+     "ticker": "NIC",
+     "result": "Loss",
+     "before": 28.57,
+     "after": 27.99,
+     "pct": -2.02,
+     "expected": 0.24
+    },
+    {
+     "club": "PSG",
+     "ticker": "PSG",
+     "result": "Win",
+     "before": 344.02,
+     "after": 351.08,
+     "pct": 2.05,
+     "expected": 0.76
+    }
+   ]
+  },
+  {
+   "id": 1557467,
+   "date": "2026-11-21",
+   "league": "Premier League",
+   "score": "0-0",
+   "home": "Aston Villa",
+   "away": "Sunderland",
+   "sides": [
+    {
+     "club": "Aston Villa",
+     "ticker": "AVL",
+     "result": "Draw",
+     "before": 166.12,
+     "after": 163.55,
+     "pct": -1.55,
+     "expected": 0.68
+    },
+    {
+     "club": "Sunderland",
+     "ticker": "SUN",
+     "result": "Draw",
+     "before": 81.2,
+     "after": 82.49,
+     "pct": 1.58,
+     "expected": 0.32
+    }
+   ]
+  },
+  {
+   "id": 1557468,
+   "date": "2026-11-21",
+   "league": "Premier League",
+   "score": "2-0",
+   "home": "Bournemouth",
+   "away": "Nottingham Forest",
+   "sides": [
+    {
+     "club": "Bournemouth",
+     "ticker": "BOU",
+     "result": "Win",
+     "before": 146.75,
+     "after": 151.76,
+     "pct": 3.41,
+     "expected": 0.61
+    }
+   ]
+  },
+  {
+   "id": 1557470,
+   "date": "2026-11-21",
+   "league": "Premier League",
+   "score": "1-4",
+   "home": "Chelsea",
+   "away": "Leeds",
+   "sides": [
+    {
+     "club": "Chelsea",
+     "ticker": "CHE",
+     "result": "Loss",
+     "before": 78.54,
+     "after": 74.18,
+     "pct": -5.54,
+     "expected": 0.66
+    },
+    {
+     "club": "Leeds",
+     "ticker": "LEE",
+     "result": "Win",
+     "before": 75.76,
+     "after": 80.2,
+     "pct": 5.86,
+     "expected": 0.34
+    }
+   ]
+  },
+  {
+   "id": 1557471,
+   "date": "2026-11-21",
+   "league": "Premier League",
+   "score": "3-2",
+   "home": "Coventry",
+   "away": "Crystal Palace",
+   "sides": [
+    {
+     "club": "Crystal Palace",
+     "ticker": "CRY",
+     "result": "Loss",
+     "before": 75.76,
+     "after": 72.71,
+     "pct": -4.02,
+     "expected": 0.48
+    }
+   ]
+  },
+  {
+   "id": 1557474,
+   "date": "2026-11-21",
+   "league": "Premier League",
+   "score": "1-1",
+   "home": "Man City",
+   "away": "Fulham",
+   "sides": [
+    {
+     "club": "Man City",
+     "ticker": "MCI",
+     "result": "Draw",
+     "before": 205.43,
+     "after": 200.68,
+     "pct": -2.31,
+     "expected": 0.77
+    },
+    {
+     "club": "Fulham",
+     "ticker": "FUL",
+     "result": "Draw",
+     "before": 74.75,
+     "after": 76.55,
+     "pct": 2.4,
+     "expected": 0.23
+    }
+   ]
+  },
+  {
+   "id": 1557475,
+   "date": "2026-11-21",
+   "league": "Premier League",
+   "score": "2-2",
+   "home": "Newcastle",
+   "away": "Arsenal",
+   "sides": [
+    {
+     "club": "Newcastle",
+     "ticker": "NEW",
+     "result": "Draw",
+     "before": 97.64,
+     "after": 99.59,
+     "pct": 2.0,
+     "expected": 0.27
+    },
+    {
+     "club": "Arsenal",
+     "ticker": "ARS",
+     "result": "Draw",
+     "before": 393.25,
+     "after": 385.55,
+     "pct": -1.96,
+     "expected": 0.73
+    }
+   ]
+  },
+  {
+   "id": 1550200,
+   "date": "2026-11-21",
+   "league": "Serie A",
+   "score": "2-0",
+   "home": "Como",
+   "away": "Cagliari",
+   "sides": [
+    {
+     "club": "Como",
+     "ticker": "COM",
+     "result": "Win",
+     "before": 137.33,
+     "after": 139.44,
+     "pct": 1.54,
+     "expected": 0.82
+    }
+   ]
+  },
+  {
+   "id": 1550204,
+   "date": "2026-11-21",
+   "league": "Serie A",
+   "score": "1-0",
+   "home": "Napoli",
+   "away": "Torino",
+   "sides": [
+    {
+     "club": "Napoli",
+     "ticker": "NAP",
+     "result": "Win",
+     "before": 99.33,
+     "after": 101.28,
+     "pct": 1.96,
+     "expected": 0.77
+    }
+   ]
+  },
+  {
+   "id": 1550205,
+   "date": "2026-11-21",
+   "league": "Serie A",
+   "score": "1-5",
+   "home": "Parma",
+   "away": "Roma",
+   "sides": [
+    {
+     "club": "Parma",
+     "ticker": "PRM",
+     "result": "Loss",
+     "before": 26.35,
+     "after": 25.89,
+     "pct": -1.73,
+     "expected": 0.2
+    },
+    {
+     "club": "Roma",
+     "ticker": "ROM",
+     "result": "Win",
+     "before": 137.48,
+     "after": 139.8,
+     "pct": 1.68,
+     "expected": 0.81
+    }
+   ]
+  },
+  {
+   "id": 1570455,
+   "date": "2026-11-22",
+   "league": "La Liga",
+   "score": "3-2",
+   "home": "Barcelona",
+   "away": "Villarreal",
+   "sides": [
+    {
+     "club": "Barcelona",
+     "ticker": "BAR",
+     "result": "Win",
+     "before": 268.61,
+     "after": 271.76,
+     "pct": 1.17,
+     "expected": 0.87
+    },
+    {
+     "club": "Villarreal",
+     "ticker": "VIL",
+     "result": "Loss",
+     "before": 82.48,
+     "after": 81.53,
+     "pct": -1.16,
+     "expected": 0.14
+    }
+   ]
+  },
+  {
+   "id": 1570456,
+   "date": "2026-11-22",
+   "league": "La Liga",
+   "score": "0-3",
+   "home": "Getafe",
+   "away": "Atletico",
+   "sides": [
+    {
+     "club": "Atletico",
+     "ticker": "ATM",
+     "result": "Win",
+     "before": 194.28,
+     "after": 199.05,
+     "pct": 2.45,
+     "expected": 0.72
+    }
+   ]
+  },
+  {
+   "id": 1570459,
+   "date": "2026-11-22",
+   "league": "La Liga",
+   "score": "3-2",
+   "home": "Racing Santander",
+   "away": "Real Sociedad",
+   "sides": [
+    {
+     "club": "Real Sociedad",
+     "ticker": "RSO",
+     "result": "Loss",
+     "before": 61.69,
+     "after": 58.66,
+     "pct": -4.91,
+     "expected": 0.58
+    }
+   ]
+  },
+  {
+   "id": 1552822,
+   "date": "2026-11-22",
+   "league": "Ligue 1",
+   "score": "2-3",
+   "home": "Marseille",
+   "away": "Le Mans",
+   "sides": [
+    {
+     "club": "Marseille",
+     "ticker": "OM",
+     "result": "Loss",
+     "before": 80.31,
+     "after": 75.13,
+     "pct": -6.46,
+     "expected": 0.77
+    }
+   ]
+  },
+  {
+   "id": 1557472,
+   "date": "2026-11-22",
+   "league": "Premier League",
+   "score": "2-0",
+   "home": "Hull City",
+   "away": "Brighton",
+   "sides": [
+    {
+     "club": "Brighton",
+     "ticker": "BHA",
+     "result": "Loss",
+     "before": 125.51,
+     "after": 117.64,
+     "pct": -6.26,
+     "expected": 0.75
+    }
+   ]
+  },
+  {
+   "id": 1557473,
+   "date": "2026-11-22",
+   "league": "Premier League",
+   "score": "4-0",
+   "home": "Liverpool",
+   "away": "Man United",
+   "sides": [
+    {
+     "club": "Liverpool",
+     "ticker": "LIV",
+     "result": "Win",
+     "before": 134.16,
+     "after": 138.25,
+     "pct": 3.05,
+     "expected": 0.65
+    },
+    {
+     "club": "Man United",
+     "ticker": "MUN",
+     "result": "Loss",
+     "before": 124.31,
+     "after": 120.84,
+     "pct": -2.79,
+     "expected": 0.33
+    }
+   ]
+  },
+  {
+   "id": 1550197,
+   "date": "2026-11-22",
+   "league": "Serie A",
+   "score": "5-1",
+   "home": "AC Milan",
+   "away": "Frosinone",
+   "sides": [
+    {
+     "club": "AC Milan",
+     "ticker": "ACM",
+     "result": "Win",
+     "before": 108.81,
+     "after": 111.35,
+     "pct": 2.34,
+     "expected": 0.73
+    }
+   ]
+  },
+  {
+   "id": 1550198,
+   "date": "2026-11-22",
+   "league": "Serie A",
+   "score": "4-4",
+   "home": "Atalanta",
+   "away": "Inter",
+   "sides": [
+    {
+     "club": "Atalanta",
+     "ticker": "ATA",
+     "result": "Draw",
+     "before": 90.86,
+     "after": 92.5,
+     "pct": 1.8,
+     "expected": 0.29
+    },
+    {
+     "club": "Inter",
+     "ticker": "INT",
+     "result": "Draw",
+     "before": 196.04,
+     "after": 192.54,
+     "pct": -1.79,
+     "expected": 0.71
+    }
+   ]
+  },
+  {
+   "id": 1550199,
+   "date": "2026-11-22",
+   "league": "Serie A",
+   "score": "1-1",
+   "home": "Bologna",
+   "away": "Udinese",
+   "sides": [
+    {
+     "club": "Bologna",
+     "ticker": "BOL",
+     "result": "Draw",
+     "before": 66.12,
+     "after": 65.09,
+     "pct": -1.56,
+     "expected": 0.68
+    }
+   ]
+  },
+  {
+   "id": 1550201,
+   "date": "2026-11-22",
+   "league": "Serie A",
+   "score": "4-0",
+   "home": "Juventus",
+   "away": "Venezia",
+   "sides": [
+    {
+     "club": "Juventus",
+     "ticker": "JUV",
+     "result": "Win",
+     "before": 98.18,
+     "after": 99.77,
+     "pct": 1.62,
+     "expected": 0.81
+    }
+   ]
+  }
+ ]
+}

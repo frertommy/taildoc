@@ -7,6 +7,8 @@
 <meta name="description" content="A small payment from the crowded side to the other side.">
 <link rel="icon" type="image/svg+xml" href="/logo-icon.svg">
 <link rel="canonical" href="https://docs.tail.trade/funding-rate">
+<link rel="alternate" type="text/markdown" href="https://docs.tail.trade/funding-rate.md">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Funding Rate", "description": "A small payment from the crowded side to the other side.", "url": "https://docs.tail.trade/funding-rate", "mainEntityOfPage": "https://docs.tail.trade/funding-rate", "image": "https://docs.tail.trade/og-team-markets.jpg", "inLanguage": "en", "dateModified": "2026-12-25", "author": {"@type": "Organization", "name": "Tail.Trade", "url": "https://tail.trade", "logo": "https://docs.tail.trade/logo-icon.svg", "sameAs": ["https://x.com/tailtradex", "https://t.me/tailtradex"]}, "publisher": {"@type": "Organization", "name": "Tail.Trade", "url": "https://tail.trade", "logo": "https://docs.tail.trade/logo-icon.svg", "sameAs": ["https://x.com/tailtradex", "https://t.me/tailtradex"]}, "isPartOf": {"@type": "WebSite", "name": "Tail.Trade Docs", "url": "https://docs.tail.trade/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://docs.tail.trade/"}, {"@type": "ListItem", "position": 2, "name": "Funding Rate", "item": "https://docs.tail.trade/funding-rate"}]}]}</script>
 
 <!-- Open Graph / Link Preview -->
 <meta property="og:type" content="website">
@@ -316,6 +318,17 @@ a:hover{color:var(--link-hover)}
 .bar i{display:block;height:14px;border-radius:4px;background:var(--accent);min-width:4px}
 .bar b{font-weight:500;text-align:right;color:var(--fg2)}
 
+/* ─── Articles and reports ─── */
+.page .page-meta{margin-top:12px;font-size:13px;color:var(--fg4)}
+a.search-result{display:block;color:inherit}
+a.search-result:hover{text-decoration:none}
+.art-list{display:grid;gap:10px;margin:8px 0 28px}
+.art-list a{display:block;padding:16px 18px;border:1px solid var(--border);border-radius:var(--r);background:var(--bg)}
+.art-list a:hover{border-color:var(--accent);background:var(--accent-dim);text-decoration:none}
+.art-list b{display:block;font-family:var(--heading);font-size:15px;font-weight:600;color:var(--fg)}
+.art-list span{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--fg3)}
+.up{color:#3ecf8e}.down{color:#f0616d}
+
 /* ─── Page Nav ─── */
 .page-nav{display:flex;justify-content:space-between;margin-top:56px;gap:12px}
 .page-nav a{
@@ -394,13 +407,13 @@ a:hover{color:var(--link-hover)}
 <!-- ═══ TOP HEADER ═══ -->
 <header class="top-header">
   <div class="header-left">
-    <a href="#" class="header-logo" data-page="welcome">
+    <a href="/" class="header-logo">
       <img src="/logo.svg" alt="tail.trade" class="logo-img logo-full">
       <img src="/logo-icon.svg" alt="tail.trade" class="logo-img logo-icon">
       <span class="logo-badge">docs</span>
     </a>
     <nav class="header-nav">
-      <a href="#" class="active" data-page="welcome">Documentation</a>
+      <a href="/" class="active">Documentation</a>
       <a href="https://tail.trade" target="_blank">App</a>
       <a href="https://kops.ai" target="_blank">KOPS Oracle</a>
     </nav>
@@ -435,62 +448,69 @@ a:hover{color:var(--link-hover)}
 <nav class="sidebar">
   <div class="sidebar-nav">
     <div class="sidebar-group">
-      <a class="s-link active" data-page="welcome">Welcome</a>
+      <a href="/" class="s-link">Welcome</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Overview</div>
-      <a class="s-link" data-page="why">Why tail.trade?</a>
-      <a class="s-link" data-page="markets">Markets</a>
+      <a href="/why" class="s-link">Why tail.trade?</a>
+      <a href="/markets" class="s-link">Markets</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Learn</div>
-      <a class="s-link" data-page="sports-perpetual-futures">What Are Sports Perps?</a>
-      <a class="s-link" data-page="perps-vs-sports-betting">Perps vs Sports Betting</a>
-      <a class="s-link" data-page="how-a-goal-moves-the-price">How a Goal Moves the Price</a>
-      <a class="s-link" data-page="how-to-short-a-football-club">How to Short a Club</a>
+      <a href="/what-are-team-markets" class="s-link">What Are Team Markets?</a>
+      <a href="/trade-football-clubs-like-stocks" class="s-link">Clubs Like Stocks?</a>
+      <a href="/how-a-goal-moves-the-price" class="s-link">How a Goal Moves the Price</a>
+      <a href="/how-to-short-a-football-club" class="s-link">How to Short a Club</a>
+      <a href="/what-happens-when-my-club-loses" class="s-link">When Your Club Loses</a>
+      <a href="/learn" class="s-link">All articles &rarr;</a>
+    </div>
+    <div class="sidebar-group">
+      <div class="sidebar-group-title">Matchday</div>
+      <a href="/matchday" class="s-link">Weekly price reports</a>
+      <a href="/how-much-does-a-match-move-a-price" class="s-link">How Much a Match Moves</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Getting Started</div>
-      <a class="s-link" data-page="connect">Sign In</a>
-      <a class="s-link" data-page="funding">Funding Your Account</a>
-      <a class="s-link" data-page="trading">Start Trading</a>
+      <a href="/connect" class="s-link">Sign In</a>
+      <a href="/funding" class="s-link">Funding Your Account</a>
+      <a href="/trading" class="s-link">Start Trading</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Trading</div>
-      <a class="s-link" data-page="orders">Order Types</a>
-      <a class="s-link" data-page="margining">Margining</a>
-      <a class="s-link" data-page="liquidations">Liquidations</a>
-      <a class="s-link" data-page="funding-rate">Funding Rate</a>
-      <a class="s-link" data-page="fees">Fees</a>
+      <a href="/orders" class="s-link">Order Types</a>
+      <a href="/margining" class="s-link">Margining</a>
+      <a href="/liquidations" class="s-link">Liquidations</a>
+      <a href="/funding-rate" class="s-link active">Funding Rate</a>
+      <a href="/fees" class="s-link">Fees</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Protocol</div>
-      <a class="s-link" data-page="architecture">Architecture</a>
-      <a class="s-link indent" data-page="architecture" data-scroll="amm">Virtual AMM</a>
-      <a class="s-link indent" data-page="architecture" data-scroll="dlob">Decentralized Orderbook</a>
-      <a class="s-link indent" data-page="architecture" data-scroll="matching">Matching Engine</a>
-      <a class="s-link" data-page="risk">Risk Engine</a>
+      <a href="/architecture" class="s-link">Architecture</a>
+      <a href="/architecture#amm" class="s-link indent">Virtual AMM</a>
+      <a href="/architecture#dlob" class="s-link indent">Decentralized Orderbook</a>
+      <a href="/architecture#matching" class="s-link indent">Matching Engine</a>
+      <a href="/risk" class="s-link">Risk Engine</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Oracle</div>
-      <a class="s-link" data-page="oracle">Price Oracle</a>
-      <a class="s-link" data-page="settlement">Settlement</a>
+      <a href="/oracle" class="s-link">Price Oracle</a>
+      <a href="/settlement" class="s-link">Settlement</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Liquidity</div>
-      <a class="s-link" data-page="market-makers">Market Makers</a>
+      <a href="/market-makers" class="s-link">Market Makers</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Rewards</div>
-      <a class="s-link" data-page="points">Stars and Points</a>
+      <a href="/points" class="s-link">Stars and Points</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Community</div>
-      <a class="s-link" data-page="links">Links</a>
+      <a href="/links" class="s-link">Links</a>
     </div>
     <div class="sidebar-group">
       <div class="sidebar-group-title">Resources</div>
-      <a class="s-link" data-page="faq">FAQs</a>
+      <a href="/faq" class="s-link">FAQs</a>
     </div>
   </div>
   <div class="sidebar-footer">
@@ -502,324 +522,8 @@ a:hover{color:var(--link-hover)}
 <main class="content"><div class="content-inner">
 
 <!-- ═══ WELCOME ═══ -->
-<div class="page" id="welcome">
-  <div class="page-header">
-    <h1>Welcome to tail.trade</h1>
-    <p class="page-desc">Trade Team Markets. Every football club has a live price.</p>
-  </div>
-
-  <div class="hero-card">
-    <div class="hero-tagline">Bets expire. Perps don't.</div>
-    <p>Goals and results move the price. Think a club will do well? Go long. Think it won't? Go short. Your trade has no expiry, so you can hold it for one match or the whole season. Everything is in <strong>USDC</strong>.</p>
-  </div>
-
-  <div class="stat-grid">
-    <div class="stat-card"><div class="stat-val">48</div><div class="stat-label">Clubs to trade</div></div>
-    <div class="stat-card"><div class="stat-val">24/7</div><div class="stat-label">Always open</div></div>
-    <div class="stat-card"><div class="stat-val">5</div><div class="stat-label">Leagues</div></div>
-    <div class="stat-card"><div class="stat-val">30&times;</div><div class="stat-label">Max Leverage</div></div>
-  </div>
-
-  <figure class="shot"><img src="/img/home-computer.webp" width="1520" height="950" alt="Aston Villa on tail.trade: live price, chart with past results, and the price after a win, draw or loss" loading="lazy"><figcaption>The home screen: a club's price, its last matches, and where the price goes after the next one.</figcaption></figure>
-
-  <h2>Quick Links</h2>
-  <div class="quick-links">
-    <a class="quick-link" href="#" data-page="why">
-      <span class="ql-title">Why tail.trade?</span>
-      <span class="ql-desc">Understand the product and how it compares</span>
-    </a>
-    <a class="quick-link" href="#" data-page="connect">
-      <span class="ql-title">Sign In</span>
-      <span class="ql-desc">Get started in under a minute</span>
-    </a>
-    <a class="quick-link" href="#" data-page="oracle">
-      <span class="ql-title">Price Oracle</span>
-      <span class="ql-desc">How team strength indices are computed</span>
-    </a>
-    <a class="quick-link" href="#" data-page="market-makers">
-      <span class="ql-title">Market Makers</span>
-      <span class="ql-desc">Information for liquidity providers</span>
-    </a>
-  </div>
-
-  <div class="page-nav">
-    <div class="spacer"></div>
-    <a href="#" data-page="why">Next<br><span>Why tail.trade? &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ WHY ═══ -->
-<div class="page" id="why">
-  <div class="page-header">
-    <h1>Why tail.trade?</h1>
-    <p class="page-desc">Perpetual exposure to the world's most popular sport.</p>
-  </div>
-
-  <h2>Perpetual Futures for Sports</h2>
-  <p>tail.trade is a <strong>perpetual futures exchange</strong> for team strength indices. You go long or short on a team with leverage, and your position stays open across matches, transfer windows, and entire seasons. Close it when you want &#8212; there's no expiry.</p>
-  <p>This is the same kind of contract that powers the largest crypto exchanges, applied to something new: football clubs.</p>
-
-  <h2>A New Financial Primitive</h2>
-  <p>Until now, the only way to express a view on a football club was through one-off bets or event-specific prediction markets. Both expire when the event ends. Liquidity fragments across thousands of individual markets. There's no lasting price to follow, and hardly any way to go short.</p>
-  <p>tail.trade changes this. One market per team. Persistent liquidity. Leverage up to 30&times;. Native short selling. Continuous price discovery powered by the KOPS oracle. Every match result, every transfer, every market signal feeds into a single continuous index.</p>
-
-  <h2>How It Compares</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>Feature</th><th>Sportsbooks</th><th>Prediction Markets</th><th>tail.trade</th></tr></thead>
-    <tbody>
-    <tr><td><strong>Position duration</strong></td><td>Single event</td><td>Single event</td><td>Indefinite</td></tr>
-    <tr><td><strong>Leverage</strong></td><td>None</td><td>None/limited</td><td>Up to 30&times;</td></tr>
-    <tr><td><strong>Short selling</strong></td><td>Not possible</td><td>Awkward</td><td>Native</td></tr>
-    <tr><td><strong>Liquidity</strong></td><td>Per event</td><td>Per event</td><td>Persistent</td></tr>
-    <tr><td><strong>Withdrawal</strong></td><td>Often days</td><td>After settlement</td><td>On-chain, any time up to the daily limit</td></tr>
-    <tr><td><strong>Custody</strong></td><td>Custodial</td><td>Varies</td><td>In an on-chain program</td></tr>
-    </tbody>
-  </table></div>
-
-  <h2>Built for Traders</h2>
-  <ul>
-    <li><strong>Close any minute</strong>: during the match, after it, or months later.</li>
-    <li><strong>Go short</strong>: profit when a club does badly.</li>
-    <li><strong>On-chain</strong>: your collateral sits in the on-chain program and every trade settles on Solana.</li>
-    <li><strong>Easy to start</strong>: sign in with email, Google, Telegram or a Solana wallet.</li>
-  </ul>
-
-  <div class="page-nav">
-    <a href="#" data-page="welcome">&larr; Previous<br><span>Welcome</span></a>
-    <a href="#" data-page="markets">Next<br><span>Markets &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ MARKETS ═══ -->
-<div class="page" id="markets">
-  <div class="page-header">
-    <h1>Markets</h1>
-    <p class="page-desc">48 football clubs you can trade today.</p>
-  </div>
-
-  <p>Each club has its own market and its own price. You trade that price. You don't own any part of the club.</p>
-
-  <h2>Available Clubs</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>League</th><th>Open</th><th>Clubs</th></tr></thead>
-    <tbody>
-      <tr><td>Premier League</td><td>15</td><td>Arsenal, Aston Villa, Bournemouth, Brentford, Brighton, Chelsea, Crystal Palace, Everton, Fulham, Leeds, Liverpool, Man City, Man United, Newcastle, Sunderland</td></tr>
-      <tr><td>La Liga</td><td>8</td><td>Atlético Madrid, Barcelona, Celta Vigo, Real Madrid, Real Sociedad, Sevilla, Valencia, Villarreal</td></tr>
-      <tr><td>Bundesliga</td><td>8</td><td>Bayern, Dortmund, Frankfurt, Gladbach, Leipzig, Leverkusen, Schalke, Stuttgart</td></tr>
-      <tr><td>Serie A</td><td>10</td><td>AC Milan, Atalanta, Bologna, Como, Fiorentina, Inter, Juventus, Napoli, Parma, Roma</td></tr>
-      <tr><td>Ligue 1</td><td>7</td><td>Lens, Lille, Lyon, Marseille, Monaco, Nice, PSG</td></tr>
-    </tbody>
-  </table></div>
-  <p>As of 24 December 2026. A few other markets are being wound down and can only be closed, not opened.</p>
-
-  <h2>What Moves a Price</h2>
-  <p>Mostly matches. A price moves with every goal, and the bigger the surprise, the bigger the move. Between games it follows news and forecasts.</p>
-  <figure class="shot phone"><img src="/img/why-phone.webp" width="780" height="1688" alt="Why this price: Aston Villa's last five results and what each added to or took off the price" loading="lazy"><figcaption>Tap the ? next to a price to see which results made it.</figcaption></figure>
-
-  <h2>Open Interest Caps</h2>
-  <p>Each market has a limit on how much can be open at once. When it is reached, you can still close or reduce a trade, but no new ones open until there is room.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="why">&larr; Previous<br><span>Why tail.trade?</span></a>
-    <a href="#" data-page="connect">Next<br><span>Sign In &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ CONNECT ═══ -->
-<div class="page" id="connect">
-  <div class="page-header">
-    <h1>Sign In</h1>
-    <p class="page-desc">Email, Google, Telegram or a Solana wallet.</p>
-  </div>
-
-  <ol>
-    <li>Open <a href="https://tail.trade" target="_blank">tail.trade</a> and tap <strong>Sign in</strong>.</li>
-    <li>Use your email or Google. Under <strong>More options</strong> you will find Telegram and wallets.</li>
-    <li>Pick your username. Others see it, it is part of your invite link, and you can't change it later.</li>
-    <li>Add money and trade: see <a href="/funding" data-page="funding">Funding Your Account</a>.</li>
-  </ol>
-  <figure class="shot phone"><img src="/img/signin-phone.webp" width="780" height="1688" alt="The sign-in window with email, Google and more options" loading="lazy"><figcaption>No wallet needed. If you sign in with email, Google or Telegram, one is made for you.</figcaption></figure>
-
-  <h2>Supported Wallets</h2>
-  <p>Already have a Solana wallet? Phantom, Solflare, Backpack, OKX Wallet and others that support WalletConnect work too.</p>
-
-  <h2>In Telegram</h2>
-  <p>tail.trade also runs inside Telegram: open <a href="https://t.me/tailtradexbot" target="_blank">@tailtradexbot</a>.</p>
-
-  <h2>Where It Is Available</h2>
-  <p>You must be at least 18, and trading isn't open in every country. See the <a href="/terms_of_use/">Terms of Use</a>.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="markets">&larr; Previous<br><span>Markets</span></a>
-    <a href="#" data-page="funding">Next<br><span>Funding Your Account &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ FUNDING ═══ -->
-<div class="page" id="funding">
-  <div class="page-header">
-    <h1>Funding Your Account</h1>
-    <p class="page-desc">Add money, and take it out again.</p>
-  </div>
-
-  <p>Everything on tail.trade is in <strong>USDC</strong>, a digital dollar.</p>
-
-  <h2>Adding Money</h2>
-  <ul>
-    <li><strong>By card</strong>: pay in your own currency through our payment partner. The partner shows its fee and its minimum, which depend on your country, and may ask you to confirm who you are.</li>
-    <li><strong>With crypto</strong>: send USDC from a wallet or an exchange to the address you are shown. Check that the network matches.</li>
-  </ul>
-  <p>The money turns into cash to trade by itself. Keep tail.trade open until it does.</p>
-
-  <h2>Withdrawing</h2>
-  <ol>
-    <li>Go to <strong>Portfolio</strong> and tap <strong>Withdraw</strong>.</li>
-    <li>Enter the amount and a Solana wallet address.</li>
-    <li>Check the address: money sent can't be brought back.</li>
-  </ol>
-  <p>Withdrawals go out as USDC on Solana. We charge no withdrawal fee.</p>
-
-  <h2>What Can Hold a Withdrawal Back</h2>
-  <ul>
-    <li><strong>Open trades and waiting orders.</strong> Part of your money backs them. Close or cancel them to free it.</li>
-    <li><strong>An open isolated trade.</strong> Close it first.</li>
-    <li><strong>The daily limit.</strong> There is a daily limit on withdrawals for everyone together. If it is reached, your money stays in your account and you can take it out the next day.</li>
-  </ul>
-
-  <div class="page-nav">
-    <a href="#" data-page="connect">&larr; Previous<br><span>Sign In</span></a>
-    <a href="#" data-page="trading">Next<br><span>Start Trading &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ START TRADING ═══ -->
-<div class="page" id="trading">
-  <div class="page-header">
-    <h1>Start Trading</h1>
-    <p class="page-desc">Open your first trade.</p>
-  </div>
-
-  <ol>
-    <li><strong>Pick a club</strong> and look at its next match. You see the price after a win, a draw and a loss.</li>
-    <li><strong>Long or short.</strong> Long if you think they'll do well, short if you don't.</li>
-    <li><strong>Choose the amount and the leverage</strong>, from 1&times; to 30&times;.</li>
-    <li><strong>Check what you could make or lose</strong> for each result, then place the trade.</li>
-  </ol>
-  <figure class="shot phone"><img src="/img/ticket-phone.webp" width="780" height="1688" alt="The trade ticket for Aston Villa: long or short, amount, leverage, and the result after a win, draw or loss" loading="lazy"><figcaption>The ticket: $50 at 20&times; on $AVL, and what a win, draw or loss would mean.</figcaption></figure>
-  <p>The trade stays open after the final whistle. It ends when you close it, when a take-profit or stop-loss closes it, or when it is liquidated.</p>
-
-  <h2>Trade From a Match</h2>
-  <p><strong>Matchday</strong> lists the coming games. Pick what you think happens and it shows a trade on each club.</p>
-  <figure class="shot"><img src="/img/matchday-computer.webp" width="1520" height="950" alt="Matchday: the list of games and Aston Villa v Leeds with both clubs' prices after the result" loading="lazy"><figcaption>Matchday: choose a result and see both clubs' prices.</figcaption></figure>
-
-  <h2>Simple and Advanced</h2>
-  <p>Simple is what you see first. Candles, the order book and more order types are in <strong>Advanced</strong>, on a computer.</p>
-  <figure class="shot"><img src="/img/trade-computer.webp" width="1520" height="950" alt="The Advanced view: candles, order book and order panel for Arsenal" loading="lazy"><figcaption>Advanced: candles, order book and order panel.</figcaption></figure>
-  <div class="callout warn"><span>&#9888;&#65039;</span><p><strong>Leverage works both ways.</strong> At 20&times;, a 1% price move makes or costs about 20% of what you put in.</p></div>
-
-  <div class="page-nav">
-    <a href="#" data-page="funding">&larr; Previous<br><span>Funding</span></a>
-    <a href="#" data-page="orders">Next<br><span>Order Types &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ ORDERS ═══ -->
-<div class="page" id="orders">
-  <div class="page-header">
-    <h1>Order Types</h1>
-    <p class="page-desc">How to enter and exit positions.</p>
-  </div>
-
-  <h2>Market Orders</h2>
-  <p>Execute immediately against available liquidity at the best available price. Market orders guarantee execution but not price.</p>
-
-  <h2>Limit Orders</h2>
-  <p>Set a price at which you want your order to fill. The order will only execute when the market reaches your specified price. Limit orders guarantee price but not execution.</p>
-
-  <h2>Take-Profit / Stop-Loss</h2>
-  <p>A take-profit closes your trade at a price you are happy with. A stop-loss closes it when the price goes too far against you.</p>
-  <p>Both send an order once the price gets there. A goal can move a price in one jump, so the order may fill at a worse price than the one you set.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="trading">&larr; Previous<br><span>Start Trading</span></a>
-    <a href="#" data-page="margining">Next<br><span>Margining &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ MARGINING ═══ -->
-<div class="page" id="margining">
-  <div class="page-header">
-    <h1>Margining</h1>
-    <p class="page-desc">How your money backs your trades.</p>
-  </div>
-
-  <p>By default trades are <strong>cross-margin</strong>: all the cash in your account backs all your open trades. A trade can therefore lose more than the amount you typed in. With <strong>isolated</strong> margin only the money set aside for that trade backs it.</p>
-
-  <h2>Leverage</h2>
-  <p>Leverage goes up to 30&times;. To open a trade, 5% of its full size must be free in your account.</p>
-  <div class="tbl"><table>
-    <thead><tr><th>$50 at</th><th>Trade size</th><th>Needed in your account</th></tr></thead>
-    <tbody>
-      <tr><td>10&times;</td><td>$500</td><td>$50</td></tr>
-      <tr><td>20&times;</td><td>$1,000</td><td>$50</td></tr>
-      <tr><td>30&times;</td><td>$1,500</td><td>$75</td></tr>
-    </tbody>
-  </table></div>
-  <p>Fees come on top.</p>
-
-  <h2>Margin Ratio</h2>
-  <div class="formula-block"><span class="hl">margin ratio</span> = equity / total position value</div>
-  <div class="formula-caption">equity = your cash + open profit or loss, with fees and funding counted</div>
-  <div class="tbl"><table>
-    <thead><tr><th>Threshold</th><th>Level</th><th>What it means</th></tr></thead>
-    <tbody>
-      <tr><td>Initial margin</td><td>5%</td><td>Needed to open a trade</td></tr>
-      <tr><td>Maintenance margin</td><td>2.5%</td><td>Below this, a trade can be liquidated</td></tr>
-    </tbody>
-  </table></div>
-
-  <div class="page-nav">
-    <a href="#" data-page="orders">&larr; Previous<br><span>Order Types</span></a>
-    <a href="#" data-page="liquidations">Next<br><span>Liquidations &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ LIQUIDATIONS ═══ -->
-<div class="page" id="liquidations">
-  <div class="page-header">
-    <h1>Liquidations</h1>
-    <p class="page-desc">What happens when a trade runs out of margin.</p>
-  </div>
-
-  <p>If your margin ratio falls below <strong>2.5%</strong>, your trade can be liquidated: the system closes some or all of it so that the loss can't grow.</p>
-
-  <h2>How Far Can the Price Move?</h2>
-  <p>Roughly, if nothing else is in your account, before fees and funding:</p>
-  <div class="bars">
-    <div class="bar"><span>5&times;</span><i style="width:100%"></i><b>17.5%</b></div>
-    <div class="bar"><span>10&times;</span><i style="width:42.9%"></i><b>7.5%</b></div>
-    <div class="bar"><span>15&times;</span><i style="width:23.8%"></i><b>4.2%</b></div>
-    <div class="bar"><span>20&times;</span><i style="width:14.3%"></i><b>2.5%</b></div>
-  </div>
-  <p>One match can move a price by 4% or more. At high leverage a single goal can be enough. Extra cash in your account gives a cross-margin trade more room.</p>
-
-  <h2>What Happens</h2>
-  <ol>
-    <li>Your margin ratio drops below 2.5%.</li>
-    <li>The system closes as much of the trade as it needs to.</li>
-    <li>A liquidation fee is charged on the part that was closed.</li>
-    <li>What is left stays in your account.</li>
-  </ol>
-  <div class="callout warn"><span>&#9888;&#65039;</span><p><strong>Before a match</strong>, check your leverage. Less leverage or a stop-loss lowers the risk, but a stop-loss can't promise an exact price.</p></div>
-
-  <div class="page-nav">
-    <a href="#" data-page="margining">&larr; Previous<br><span>Margining</span></a>
-    <a href="#" data-page="funding-rate">Next<br><span>Funding Rate &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ FUNDING RATE ═══ -->
 <div class="page active" id="funding-rate">
+
   <div class="page-header">
     <h1>Funding Rate</h1>
     <p class="page-desc">A small payment from the crowded side to the other side.</p>
@@ -844,495 +548,8 @@ a:hover{color:var(--link-hover)}
   <p>Example: at the highest rate, a $1,000 trade on the crowded side pays $2.50 a day. In a balanced market it pays nothing. The current rate is shown in Advanced.</p>
 
   <div class="page-nav">
-    <a href="#" data-page="liquidations">&larr; Previous<br><span>Liquidations</span></a>
-    <a href="#" data-page="fees">Next<br><span>Fees &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ FEES ═══ -->
-<div class="page" id="fees">
-  <div class="page-header">
-    <h1>Fees</h1>
-    <p class="page-desc">What a trade costs.</p>
-  </div>
-
-  <p>You pay a fee on the full size of the trade when you open it and again when you close it. The more you trade in 30 days, the lower it gets.</p>
-  <div class="tbl"><table>
-    <thead><tr><th>30-day volume</th><th>Taker</th><th>Maker</th></tr></thead>
-    <tbody>
-      <tr><td>Under $100K</td><td>0.25%</td><td>0.10%</td></tr>
-      <tr><td>$100K</td><td>0.20%</td><td>0.07%</td></tr>
-      <tr><td>$500K</td><td>0.18%</td><td>0.06%</td></tr>
-      <tr><td>$1M</td><td>0.16%</td><td>0.055%</td></tr>
-      <tr><td>$3M</td><td>0.15%</td><td>0.05%</td></tr>
-      <tr><td>$10M</td><td>0.14%</td><td>0.04%</td></tr>
-      <tr><td>$30M</td><td>0.12%</td><td>0.03%</td></tr>
-      <tr><td>$50M</td><td>0.10%</td><td>0.02%</td></tr>
-    </tbody>
-  </table></div>
-  <p><strong>Taker</strong>: your order fills right away. <strong>Maker</strong>: your limit order waits in the book and somebody else fills it.</p>
-  <p>Example: $50 at 20&times; is a $1,000 trade. Opening it costs $2.50, and closing it at the same size costs about $2.50.</p>
-
-  <h2>Other Costs</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>Cost</th><th>Rate</th></tr></thead>
-    <tbody>
-      <tr><td>Liquidation</td><td>1.5% of the part that is closed</td></tr>
-      <tr><td>Funding</td><td>0 to 0.25% a day, paid or received: see <a href="/funding-rate" data-page="funding-rate">Funding Rate</a></td></tr>
-      <tr><td>Deposits and withdrawals</td><td>Free on our side. Card payments carry the payment partner's fee.</td></tr>
-    </tbody>
-  </table></div>
-  <p>Rates as of 24 December 2026. They can change.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="funding-rate">&larr; Previous<br><span>Funding Rate</span></a>
-    <a href="#" data-page="architecture">Next<br><span>Architecture &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ ARCHITECTURE ═══ -->
-<div class="page" id="architecture">
-  <div class="page-header">
-    <h1>Architecture</h1>
-    <p class="page-desc">How the tail.trade protocol executes trades.</p>
-  </div>
-
-  <p>tail.trade is a perpetual futures exchange on <strong>Solana</strong>. Trades, balances and liquidations are recorded on-chain. Two sources fill your order: a virtual market maker that is always there, and an order book where traders and market makers leave their own prices.</p>
-
-  <h2 id="amm">Virtual AMM</h2>
-  <p>Each market has a <strong>virtual automated market maker</strong> (vAMM) that provides baseline liquidity. The vAMM uses a constant-product curve with concentrated liquidity around the oracle price, so there is a price to trade at even when few other orders are waiting.</p>
-  <p>The vAMM is "virtual" &#8212; there are no real assets in the pool. It functions purely as a pricing and execution mechanism.</p>
-
-  <h3>Dynamic Peg</h3>
-  <p>The vAMM center price is continuously re-pegged to the oracle price. This ensures the vAMM always quotes around the current fair value rather than a stale historical price. Re-pegging is automatic, so quotes stay centred on fair value as the index moves.</p>
-
-  <h3>Configurable Depth</h3>
-  <p>Each market's vAMM depth is configured independently based on expected volatility and trading demand. Deeper pools absorb larger trades with less price impact. Pool depth can be adjusted by the protocol as markets mature.</p>
-
-  <h2 id="dlob">Decentralized Limit Order Book (DLOB)</h2>
-  <p>On top of the vAMM, tail.trade runs a <strong>decentralized limit order book</strong>. Market makers and keepers place resting limit orders that compete with the vAMM to fill incoming taker flow.</p>
-  <p>When a taker order arrives, the matching engine compares available execution prices across both the DLOB and the vAMM. The taker always receives the best available price &#8212; if a resting limit order offers a tighter spread than the vAMM, the limit order fills first.</p>
-
-  <h3>Keepers</h3>
-  <p>Programs called <strong>keepers</strong> watch the order book, match orders, trigger take-profits and stop-losses, and carry out liquidations.</p>
-
-  <h3>DLOB Health</h3>
-  <p>As markets mature, the share of volume filled by the DLOB relative to the vAMM is expected to grow. This ratio is a key health metric &#8212; higher DLOB fill percentage indicates more organic market making activity and tighter spreads for traders.</p>
-
-  <h2 id="matching">Matching Engine</h2>
-  <p>The matching engine determines execution priority across all liquidity sources. For each incoming taker order, the engine evaluates:</p>
-  <ol>
-    <li><strong>DLOB limit orders</strong> &#8212; Resting limit orders at or better than the taker's price are matched in price-time priority.</li>
-    <li><strong>vAMM</strong> &#8212; Any remaining unfilled quantity executes against the virtual AMM at the curve-determined price.</li>
-  </ol>
-  <p>This priority stack ensures takers always get the best available price while makers can compete to provide tighter liquidity.</p>
-
-  <h2>Settlement</h2>
-  <p>All positions are settled in <strong>USDC</strong>. There are no synthetic tokens, no rebasing, no token conversions. PnL is computed as the difference between entry and exit price multiplied by position size, paid directly in USDC.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="fees">&larr; Previous<br><span>Fees</span></a>
-    <a href="#" data-page="risk">Next<br><span>Risk Engine &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ RISK ENGINE ═══ -->
-<div class="page" id="risk">
-  <div class="page-header">
-    <h1>Risk Engine</h1>
-    <p class="page-desc">How the protocol manages risk and protects solvency.</p>
-  </div>
-
-  <p>The risk engine checks margin on every trade, closes trades that run out of it, and refuses prices that look wrong.</p>
-
-  <h2>Margin System</h2>
-  <p>All positions are collateralized with USDC. The protocol supports cross-margin (default) where your entire account balance backs all positions, and isolated margin for traders who want to cap risk per position.</p>
-  <div class="tbl"><table>
-    <thead><tr><th>Threshold</th><th>Description</th></tr></thead>
-    <tbody>
-    <tr><td><strong>Initial Margin</strong></td><td>5% of the trade's size, needed to open it.</td></tr>
-    <tr><td><strong>Maintenance Margin</strong></td><td>2.5% of the trade's size. Below this it can be liquidated.</td></tr>
-    </tbody>
-  </table></div>
-
-  <h2>Liquidation Engine</h2>
-  <p>When a margin ratio falls below 2.5%, the trade can be liquidated. The system closes as much of it as needed, not more. See <a href="/liquidations" data-page="liquidations">Liquidations</a>.</p>
-<h2>Daily Withdrawal Limit</h2>
-  <p>A daily limit on withdrawals for everyone together protects the money on the exchange. See <a href="/funding" data-page="funding">Funding Your Account</a>.</p>
-
-  <h2>Oracle Guard Rails</h2>
-  <ul>
-    <li><strong>Old prices</strong>: if a price hasn't been updated in time, the market doesn't trade on it.</li>
-    <li><strong>Step limit</strong>: one update can move a price only so far, so a single bad number can't blow up a market.</li>
-  </ul>
-
-  <h2>Open Interest Caps</h2>
-  <p>Each market has a maximum open interest limit. When reached, new positions cannot be opened &#8212; only existing positions can be reduced or closed. This prevents the protocol from taking on more risk than it can support.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="architecture">&larr; Previous<br><span>Architecture</span></a>
-    <a href="#" data-page="oracle">Next<br><span>Price Oracle &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ ORACLE ═══ -->
-<div class="page" id="oracle">
-  <div class="page-header">
-    <h1>Price Oracle</h1>
-    <p class="page-desc">How team strength indices are computed.</p>
-  </div>
-
-  <p>tail.trade uses the <strong>KOPS oracle</strong> to generate a strength index for every team. There is no existing market for "team strength" &#8212; the oracle creates the price by combining everything that matters: results, form, and what the market thinks will happen next.</p>
-
-  <h2>What Goes Into the Index</h2>
-  <p>The index reflects three things:</p>
-  <ul>
-    <li><strong>Results</strong> &#8212; Every match outcome is factored in. A team's full history of wins, losses, and draws shapes its baseline strength.</li>
-    <li><strong>Market expectations</strong> &#8212; Between matches, the index also reflects what the broader market expects to happen next. If a star player gets injured or a big transfer is announced, the index adjusts.</li>
-    <li><strong>Live match data</strong> &#8212; During a live match, the index updates in real time as the game unfolds.</li>
-  </ul>
-
-  <h2>When Does the Price Update?</h2>
-  <p>The index is <strong>always live</strong>. Between matches it tracks what the market expects next. During a live match it updates in real time as the game unfolds. When a match ends, the final result is locked in.</p>
-
-  <h2>The Core Rule</h2>
-  <ul>
-    <li>A win lifts the price above where it stood before the match.</li>
-    <li>A loss takes it below.</li>
-    <li>A draw can go either way: good for the underdog, bad for the favourite.</li>
-  </ul>
-  <p>How far it moves depends on how big the surprise was. See <a href="/settlement" data-page="settlement">Settlement</a>.</p>
-  <figure class="shot"><img src="/img/price-chart.webp" width="1520" height="671" alt="Aston Villa's price over a month with each match shaded and its score" loading="lazy"><figcaption>One month of $AVL. The shaded parts are matches, with the score at the bottom.</figcaption></figure>
-
-  <p>For full oracle documentation, see <a href="https://kops.ai" target="_blank">KOPS Oracle Docs &#8599;</a></p>
-
-  <div class="page-nav">
-    <a href="#" data-page="risk">&larr; Previous<br><span>Risk Engine</span></a>
-    <a href="#" data-page="settlement">Next<br><span>Settlement &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ SETTLEMENT ═══ -->
-<div class="page" id="settlement">
-  <div class="page-header">
-    <h1>Settlement</h1>
-    <p class="page-desc">How match results affect the index.</p>
-  </div>
-
-  <p>When a match ends, the oracle locks in the result and updates the team's index. This happens automatically.</p>
-
-  <h2>What Happens During a Match</h2>
-  <ol>
-    <li><strong>Kickoff</strong> &#8212; The index starts updating in real time as the match unfolds</li>
-    <li><strong>During the match</strong> &#8212; Prices move continuously based on what's happening on the pitch</li>
-    <li><strong>Full time</strong> &#8212; The final result is locked in and the index is updated</li>
-  </ol>
-
-  <h2>How Big Is the Move?</h2>
-  <p>It depends on how surprising the result was. If a heavy favorite wins, the move is small &#8212; the market already expected it. If an underdog pulls off an upset, the move is large. Draws count as a partial result for both sides.</p>
-
-  <h2>Real Examples</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>Aston Villa</th><th>Result</th><th>Price move</th></tr></thead>
-    <tbody>
-      <tr><td>Coventry</td><td>6&ndash;0</td><td>+3.30%</td></tr>
-      <tr><td>Chelsea</td><td>2&ndash;0</td><td>+5.51%</td></tr>
-      <tr><td>Ipswich</td><td>2&ndash;2</td><td>&minus;1.02%</td></tr>
-      <tr><td>Galatasaray</td><td>0&ndash;1</td><td>&minus;4.34%</td></tr>
-    </tbody>
-  </table></div>
-  <p>Beating Chelsea 2&ndash;0 moved the price more than beating Coventry 6&ndash;0, because it was the bigger surprise. November and December 2026.</p>
-
-  <h2>Where to See It</h2>
-  <p>Open a club and choose <strong>Past games</strong> for its results and what each did to the price. The prices themselves are posted on Solana.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="oracle">&larr; Previous<br><span>Price Oracle</span></a>
-    <a href="#" data-page="market-makers">Next<br><span>Market Makers &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ MARKET MAKERS ═══ -->
-<div class="page" id="market-makers">
-  <div class="page-header">
-    <h1>Market Makers</h1>
-    <p class="page-desc">Information for professional liquidity providers.</p>
-  </div>
-
-  <p>Anyone is welcome to market make on tail.trade with their own strategies.</p>
-
-  <h2>Why Make Markets on tail.trade?</h2>
-  <ul>
-    <li><strong>A new kind of market</strong>: one lasting market per club, not thousands of single-match ones.</li>
-    <li><strong>Clear events</strong>: prices move on real matches with a known schedule.</li>
-    <li><strong>Hedgeable</strong>: club prices follow match odds, so you can hedge elsewhere.</li>
-    <li><strong>Lower maker fees</strong>: from 0.10% down to 0.02% with volume. See <a href="/fees" data-page="fees">Fees</a>.</li>
-  </ul>
-
-  <h2>Getting Started</h2>
-  <p>Market makers can access the full order book via the SDK and the <a href="https://api.tail.trade/docs" target="_blank">API &#8599;</a>. For dedicated support, higher rate limits, or co-location discussions, please reach out.</p>
-
-  <p>If you're interested in market making on tail.trade, email <strong>mm@tail.trade</strong> or reach out on <a href="https://t.me/tailtradex" target="_blank">Telegram &#8599;</a>.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="settlement">&larr; Previous<br><span>Settlement</span></a>
-    <a href="#" data-page="points">Next<br><span>Stars and Points &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ POINTS ═══ -->
-<div class="page" id="points">
-  <div class="page-header">
-    <h1>Stars and Points</h1>
-    <p class="page-desc">Two separate rewards for trading and joining in.</p>
-  </div>
-
-  <p><strong>Stars</strong> set your rank. <strong>Points</strong> count your trading in the season. One never turns into the other.</p>
-
-  <h2 id="stars">Stars</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>How</th><th>Stars</th></tr></thead>
-    <tbody>
-      <tr><td>Trade in a week (Monday to Sunday, UTC): $10+ / $1K+ / $10K+ / $100K+</td><td>50 / 100 / 200 / 300</td></tr>
-      <tr><td>Trade a new club ($10+), for your first 10 clubs</td><td>50 each</td></tr>
-      <tr><td>Friends you invite</td><td>10% of their stars</td></tr>
-      <tr><td>Quests, such as connecting Telegram or X, or adding your email</td><td>See Rewards in the app</td></tr>
-    </tbody>
-  </table></div>
-  <p>Each week pays once, at the highest level you reach. Quests and friends' stars count up to 1,000 together. Stars are never spent or reset.</p>
-
-  <h2 id="ranks">Ranks</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>Rank</th><th>Stars</th></tr></thead>
-    <tbody>
-      <tr><td>Prospect</td><td>0</td></tr>
-      <tr><td>Rookie</td><td>500</td></tr>
-      <tr><td>Backup</td><td>1,000</td></tr>
-      <tr><td>Pro</td><td>2,000</td></tr>
-      <tr><td>Starter</td><td>3,500</td></tr>
-      <tr><td>Captain</td><td>5,000</td></tr>
-      <tr><td>All-Star</td><td>7,500</td></tr>
-      <tr><td>MVP</td><td>10,000</td></tr>
-      <tr><td>Legend</td><td>15,000</td></tr>
-      <tr><td>GOAT</td><td>25,000</td></tr>
-    </tbody>
-  </table></div>
-
-  <h2 id="earning">Points</h2>
-  <p>You earn points for the size you trade, for trades you keep open, and for limit orders that wait in the book. An open trade starts to count after 15 minutes. Season 0 began on 2 March 2026, and a new points week starts every Monday.</p>
-
-  <h2 id="referrals">Invite Friends</h2>
-  <p>Your username is your invite link. Friends who join with it get straight in, and you get <strong>20% of the trading fees</strong> they pay, for good.</p>
-
-  <h2 id="terms">Terms</h2>
-  <p>Rules for stars and points can change, and tail.trade may correct past awards.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="market-makers">&larr; Previous<br><span>Market Makers</span></a>
-    <a href="#" data-page="links">Next<br><span>Links &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ LINKS ═══ -->
-<div class="page" id="links">
-  <div class="page-header">
-    <h1>Links</h1>
-    <p class="page-desc">Official channels and resources.</p>
-  </div>
-
-  <div class="tbl"><table>
-    <thead><tr><th>Resource</th><th>Link</th></tr></thead>
-    <tbody>
-    <tr><td><strong>App</strong></td><td><a href="https://tail.trade" target="_blank">tail.trade &#8599;</a></td></tr>
-    <tr><td><strong>Twitter / X</strong></td><td><a href="https://x.com/tailtradex" target="_blank">@tailtradex &#8599;</a></td></tr>
-    <tr><td><strong>Telegram</strong></td><td><a href="https://t.me/tailtradex" target="_blank">Community &#8599;</a></td></tr>
-    <tr><td><strong>Telegram app</strong></td><td><a href="https://t.me/tailtradexbot" target="_blank">@tailtradexbot &#8599;</a></td></tr>
-    <tr><td><strong>Discord</strong></td><td><a href="https://discord.gg/spW5H7SeFD" target="_blank">Community &#8599;</a></td></tr>
-    <tr><td><strong>KOPS Oracle</strong></td><td><a href="https://kops.ai" target="_blank">kops.ai &#8599;</a></td></tr>
-    </tbody>
-  </table></div>
-
-  <div class="page-nav">
-    <a href="#" data-page="points">&larr; Previous<br><span>Stars and Points</span></a>
-    <a href="#" data-page="faq">Next<br><span>FAQs &rarr;</span></a>
-  </div>
-</div>
-
-<!-- ═══ FAQ ═══ -->
-<div class="page" id="faq">
-  <div class="page-header">
-    <h1>FAQs</h1>
-    <p class="page-desc">Frequently asked questions.</p>
-  </div>
-
-  <h3>What is tail.trade?</h3>
-  <p>A place to trade football clubs. Every club has a live price, and you go long or short on it with up to 30&times; leverage.</p>
-
-  <h3>Is this like betting?</h3>
-  <p>No. Bets expire when an event ends. tail.trade positions are perpetual futures &#8212; they stay open indefinitely. You can hold a position for a minute or a year. There's no fixed event to settle against.</p>
-
-  <h3>Do I own part of a football club?</h3>
-  <p>No. When you hold a position on tail.trade, you are speculating on the team's strength index. You have no economic ownership in the underlying club.</p>
-
-  <h3>What moves the price?</h3>
-  <p>Mostly matches. Goals and results move it, and the bigger the surprise, the bigger the move. Between games it follows news and forecasts.</p>
-
-  <h3>What is the funding rate?</h3>
-  <p>A small hourly payment from the crowded side of a market to the other side. In a balanced market it is zero. See <a href="/funding-rate" data-page="funding-rate">Funding Rate</a>.</p>
-
-  <h3>What collateral do I need?</h3>
-  <p>USDC. You can pay by card and it is turned into USDC, or send USDC from a wallet or exchange.</p>
-
-  <h3>Is there KYC?</h3>
-  <p>You don't need it to open an account. If you pay by card, the payment partner may ask you to confirm who you are. You must be at least 18, and trading isn't open in every country.</p>
-
-  <h3>Can I withdraw anytime?</h3>
-  <p>Yes, for money that isn't backing an open trade or order, up to a daily limit for everyone together. If the limit is reached, you can withdraw the next day.</p>
-
-  <h3>Do I need a crypto wallet?</h3>
-  <p>No. Sign in with email, Google or Telegram and a wallet is made for you.</p>
-
-  <h3>Can I lose more than I put into a trade?</h3>
-  <p>Yes, with cross-margin, which is the default: all the cash in your account backs your trades. See <a href="/margining" data-page="margining">Margining</a>.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="links">&larr; Previous<br><span>Links</span></a>
-    <div class="spacer"></div>
-  </div>
-</div>
-
-
-<div class="page" id="sports-perpetual-futures">
-  <div class="page-header">
-    <h1>What Are Sports Perpetual Futures?</h1>
-    <p class="page-desc">The first way to trade a football club like a market &#8212; long or short, with leverage, with no expiry.</p>
-  </div>
-  <p>A <strong>sports perpetual future</strong> ("sports perp") is a contract that tracks the live price of a team. You can buy it (go <strong>long</strong>) if you think the team's price will rise, or sell it (go <strong>short</strong>) if you think it will fall &#8212; and unlike a bet, it never expires. tail.trade is the first exchange to offer them.</p>
-
-  <h2>Where the idea comes from</h2>
-  <p>Perpetual futures are the most traded instrument in crypto. They let traders hold a leveraged position on Bitcoin or Ether for as long as they like. tail.trade brings the same idea to football clubs, with a small <a href="#" data-page="funding-rate">funding payment</a> from the crowded side to the other.</p>
-
-  <h2>What you are actually trading</h2>
-  <p>Every club on tail.trade has a <strong>team strength index</strong> computed by the <a href="#" data-page="oracle">KOPS oracle</a>. It combines match results, live in-play data and what the wider market expects next &#8212; transfers, injuries, form. The index is the club's price. When the club outperforms, the price rises; when it underperforms, it falls.</p>
-  <p>A win moves the price up and a loss moves it down, compared with the price before the match. <strong>The bigger the surprise, the bigger the move.</strong></p>
-
-  <h2>Why it is different</h2>
-  <ul>
-    <li><strong>No expiry</strong> &#8212; hold a view for a match, a transfer window or a whole season.</li>
-    <li><strong>Close any minute</strong> &#8212; take profit at 63&prime; after a goal instead of waiting for full time.</li>
-    <li><strong>Short selling</strong> &#8212; profit when a club struggles, something no sportsbook offers.</li>
-    <li><strong>Leverage up to 30&times;</strong> &#8212; size your conviction.</li>
-    <li><strong>One market per club</strong> &#8212; liquidity stays in one place instead of splitting across thousands of single-match markets.</li>
-    <li><strong>On-chain</strong> &#8212; margined and settled in USDC on Solana.</li>
-  </ul>
-
-  <h2>Get started</h2>
-  <p>Sign in, add money and pick a club &#8212; see <a href="#" data-page="trading">Start Trading</a>.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="markets">&larr; Previous<br><span>Markets</span></a>
-    <a href="#" data-page="perps-vs-sports-betting">Next<br><span>Perps vs Sports Betting &rarr;</span></a>
-  </div>
-</div>
-
-<div class="page" id="perps-vs-sports-betting">
-  <div class="page-header">
-    <h1>Sports Perps vs Sports Betting</h1>
-    <p class="page-desc">A bet is a single wager that settles once. A perp is a position you control the whole way.</p>
-  </div>
-  <p>Both let you act on a view about a team. The difference is what happens after you click.</p>
-
-  <div class="tbl"><table>
-    <tr><th></th><th>Sportsbook bet</th><th>tail.trade perp</th></tr>
-    <tr><td><strong>Lifetime</strong></td><td>One event</td><td>No expiry</td></tr>
-    <tr><td><strong>Exit</strong></td><td>At full time (or a cash-out offer, if any)</td><td>Any minute, at the live price</td></tr>
-    <tr><td><strong>Direction</strong></td><td>Back an outcome</td><td>Long or short the club</td></tr>
-    <tr><td><strong>Leverage</strong></td><td>None</td><td>Up to 30&times;</td></tr>
-    <tr><td><strong>Price</strong></td><td>Fixed odds set by the book</td><td>Live market price from the oracle</td></tr>
-    <tr><td><strong>Winning too much</strong></td><td>Accounts get limited</td><td>Winning doesn't limit your account</td></tr>
-    <tr><td><strong>Settlement</strong></td><td>Off-chain, operator-controlled</td><td>On-chain, on Solana</td></tr>
-  </table></div>
-
-  <h2>Trade the price, not just the result</h2>
-  <p>With a bet you are locked in until the final whistle. On tail.trade the club's price moves during the match: if your team scores early, the price jumps and you can close and take the profit immediately &#8212; or hold for more. If the game turns, you can cut the position before full time.</p>
-
-  <h2>Views a bookmaker can't take</h2>
-  <ul>
-    <li><strong>Short a club</strong> you think is overrated &#8212; see <a href="#" data-page="how-to-short-a-football-club">How to Short a Club</a>.</li>
-    <li><strong>Hold a season-long view</strong> on a club's form without picking individual matches.</li>
-    <li><strong>Hedge</strong> &#8212; long your club and short its rival.</li>
-  </ul>
-  <p>Leverage cuts both ways: it multiplies losses as well as gains, and positions can be <a href="#" data-page="liquidations">liquidated</a>. Size accordingly and use stop-losses.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="sports-perpetual-futures">&larr; Previous<br><span>What Are Sports Perps?</span></a>
-    <a href="#" data-page="how-a-goal-moves-the-price">Next<br><span>How a Goal Moves the Price &rarr;</span></a>
-  </div>
-</div>
-
-<div class="page" id="how-a-goal-moves-the-price">
-  <div class="page-header">
-    <h1>How a Goal Moves a Club's Price</h1>
-    <p class="page-desc">Live in-play pricing: what happens to a club's price from kickoff to full time.</p>
-  </div>
-  <p>Every club's price on tail.trade is a live team strength index. Matches are when it moves most &#8212; and it moves while the game is still being played.</p>
-
-  <h2>Before kickoff</h2>
-  <p>The price already reflects what the market expects: the opponent, home or away, injuries and form. A heavy favourite is priced to win; an underdog is priced for the risk of losing.</p>
-
-  <figure class="shot phone"><img src="/img/club-phone.webp" width="780" height="1688" alt="Arsenal's page: price chart, past opponents, and the price after a win, draw or loss" loading="lazy"><figcaption>Before a match the club's page shows the price after a win, a draw and a loss.</figcaption></figure>
-
-  <h2>During the match</h2>
-  <p>As the game unfolds, the index updates in real time. A goal for the club pushes its price up; a goal conceded pushes it down. The size of the move depends on how much the goal changes the likely result &#8212; an equaliser in the 88th minute matters more than a third goal in a 3&#8211;0 win.</p>
-  <p>This is where perps shine: if $ARS scores at 63&prime;, a long position is already in profit at 63&prime;, and you can close it right there.</p>
-
-  <h2>At full time</h2>
-  <p>The result is locked into the index by the <a href="#" data-page="settlement">settlement</a> process. Two things to know:</p>
-  <ul>
-    <li>A win moves the price up from where it stood before the match, and a loss moves it down.</li>
-    <li>Surprise is what moves prices: an expected win is a small step up, an upset is a big move. Draws count as a partial result for both sides.</li>
-  </ul>
-
-  <h2>Between matches</h2>
-  <p>The index keeps tracking market expectations &#8212; a star signing, an injury, a manager change &#8212; so the price is always live, not just on matchdays.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="perps-vs-sports-betting">&larr; Previous<br><span>Perps vs Sports Betting</span></a>
-    <a href="#" data-page="how-to-short-a-football-club">Next<br><span>How to Short a Club &rarr;</span></a>
-  </div>
-</div>
-
-<div class="page" id="how-to-short-a-football-club">
-  <div class="page-header">
-    <h1>How to Short a Football Club</h1>
-    <p class="page-desc">Profit when a club underperforms &#8212; something no sportsbook lets you do.</p>
-  </div>
-  <p>Going <strong>short</strong> means taking a position that gains when a club's price falls. On tail.trade every club market can be shorted natively, with the same leverage and order types as a long.</p>
-
-  <h2>Step by step</h2>
-  <ol>
-    <li>Go to <a href="https://tail.trade">tail.trade</a> and sign in (see <a href="#" data-page="connect">Sign In</a>).</li>
-    <li>Add money (see <a href="#" data-page="funding">Funding Your Account</a>).</li>
-    <li>Pick the club you think will underperform.</li>
-    <li>Select <strong>Short</strong>, choose your size and leverage (up to 30&times;).</li>
-    <li>Optionally attach a take-profit and a stop-loss, then confirm.</li>
-    <li>Close whenever you like &#8212; mid-match, after the result, or later in the season.</li>
-  </ol>
-
-  <h2>When traders short</h2>
-  <ul>
-    <li>A club is on a bad run and you expect it to continue.</li>
-    <li>A key player is injured or sold.</li>
-    <li>A tough fixture you think the market is underpricing.</li>
-    <li>As a hedge: long your club, short its rival.</li>
-  </ul>
-
-  <h2>Know the risk</h2>
-  <p>A short loses money when the club's price rises &#8212; for example after an unexpected win. With leverage those moves are amplified, and a position that runs out of margin is <a href="#" data-page="liquidations">liquidated</a>. Use lower leverage around matches and set a stop-loss.</p>
-
-  <div class="page-nav">
-    <a href="#" data-page="how-a-goal-moves-the-price">&larr; Previous<br><span>How a Goal Moves the Price</span></a>
-    <a href="#" data-page="connect">Next<br><span>Sign In &rarr;</span></a>
+    <a href="/liquidations">&larr; Previous<br><span>Liquidations</span></a>
+    <a href="/fees">Next<br><span>Fees &rarr;</span></a>
   </div>
 </div>
 
@@ -1341,67 +558,18 @@ a:hover{color:var(--link-hover)}
 
 <script>
 // ─── Navigation ───
+// Every page is its own file and every link is a real link (build_pages.py writes them).
 function toggleSidebar(){document.querySelector('.sidebar').classList.toggle('open')}
 
-const BASE_TITLE='Tail.Trade Docs — Sports Perpetual Futures';
-function pathForPage(id){return id==='welcome'?'/':'/'+id}
-function pageFromPath(){
-  const m=location.pathname.match(/^\/([^/]+)\/?$/);
-  if(!m) return 'welcome';
-  return document.getElementById(m[1])?m[1]:'welcome';
-}
-function showPage(id,scrollTarget){
-  const target=document.getElementById(id)||document.getElementById('welcome');
-  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-  target.classList.add('active');
-  document.querySelectorAll('.s-link').forEach(l=>l.classList.remove('active'));
-  document.querySelectorAll('.s-link[data-page="'+target.id+'"]').forEach(l=>l.classList.add('active'));
-  document.querySelector('.sidebar').classList.remove('open');
-  const h1=target.querySelector('h1')?.textContent;
-  document.title=(target.id==='welcome'||!h1)?BASE_TITLE:h1+' · Tail.Trade Docs';
-  if(scrollTarget){
-    setTimeout(()=>{
-      const el=document.getElementById(scrollTarget);
-      if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
-    },50);
-  } else {
-    document.querySelector('.content').scrollTo(0,0);
-    window.scrollTo(0,0);
-  }
-}
-function navigateTo(id,scrollTarget){
-  showPage(id,scrollTarget);
-  history.pushState({page:id,scroll:scrollTarget||null},'',pathForPage(id));
-}
-
-document.querySelectorAll('[data-page]').forEach(link=>{
-  link.addEventListener('click',e=>{
-    e.preventDefault();
-    navigateTo(link.dataset.page,link.dataset.scroll);
-  });
-});
-
-window.addEventListener('popstate',e=>{
-  const id=(e.state&&e.state.page)||pageFromPath();
-  showPage(id,e.state&&e.state.scroll);
-});
-
-// Initial route from URL
-const initialPage=pageFromPath();
-showPage(initialPage);
-history.replaceState({page:initialPage,scroll:null},'',pathForPage(initialPage));
-
 // ─── Search ───
-const pages = {};
-document.querySelectorAll('.page').forEach(p => {
-  pages[p.id] = {
-    title: p.querySelector('h1')?.textContent || p.id,
-    desc: p.querySelector('.page-desc')?.textContent || '',
-    text: p.textContent.toLowerCase()
-  };
-});
+let pages=null;
+function loadSearch(){
+  if(pages) return Promise.resolve(pages);
+  return fetch('/search.json').then(r=>r.json()).then(j=>{pages=j;return j}).catch(()=>{pages=[];return pages});
+}
 
 function openSearch(){
+  loadSearch();
   document.getElementById('searchOverlay').classList.add('open');
   setTimeout(()=>document.getElementById('searchInput').focus(),50);
 }
@@ -1424,21 +592,18 @@ function handleSearch(q){
   const results=document.getElementById('searchResults');
   if(!q.trim()){results.innerHTML='<div class="search-empty">Start typing to search...</div>';return}
   const query=q.toLowerCase();
-  let html='';
-  Object.entries(pages).forEach(([id,p])=>{
-    if(p.text.includes(query)){
-      html+=`<div class="search-result" onclick="goToPage('${id}')">`+
-        `<span class="sr-title">${p.title}</span>`+
-        `<span class="sr-desc">${p.desc}</span></div>`;
-    }
+  loadSearch().then(list=>{
+    if(document.getElementById('searchInput').value!==q) return;
+    let html='';
+    list.forEach(p=>{
+      if(p.text.includes(query)||p.title.toLowerCase().includes(query)){
+        html+='<a class="search-result" href="'+p.path+'">'+
+          '<span class="sr-title">'+p.title+'</span>'+
+          '<span class="sr-desc">'+p.desc+'</span></a>';
+      }
+    });
+    results.innerHTML=html||'<div class="search-empty">No results found.</div>';
   });
-  results.innerHTML=html||'<div class="search-empty">No results found.</div>';
-}
-
-function goToPage(id){
-  document.getElementById('searchOverlay').classList.remove('open');
-  document.getElementById('searchInput').value='';
-  navigateTo(id);
 }
 </script>
 </body>

@@ -1,0 +1,61 @@
+# Tail.Trade
+
+> Tail.Trade is where you trade Team Markets: every football club has one live price, and you go long or short on it with 1× to 30× leverage. Goals and results move the price, a trade has no expiry, and everything is in USDC on Solana. 48 clubs from the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 are listed.
+
+Key facts:
+- Category: Team Markets, also called sports perpetual futures or sports perps. It is trading, with long and short positions that stay open after the match.
+- Price: a team strength index from the KOPS oracle. A win lifts it above the pre-match price, a loss takes it below, and the bigger the upset, the bigger the move.
+- Tickers are cashtags such as $ARS (Arsenal), $RMA (Real Madrid) and $PSG.
+- App: https://tail.trade · Docs: https://docs.tail.trade · X: https://x.com/tailtradex · Telegram: https://t.me/tailtradex
+- You must be 18 or over and trading isn't open in every country. Leveraged trades can be liquidated.
+- Every page below is also plain Markdown at the same address with .md added. Everything in one file: https://docs.tail.trade/llms-full.txt
+
+## Learn
+
+- [What Are Team Markets?](https://docs.tail.trade/what-are-team-markets.md): One live price for every football club, that you can go long or short on.
+- [Can You Trade Football Clubs Like Stocks?](https://docs.tail.trade/trade-football-clubs-like-stocks.md): Yes, in three ways: shares in the few listed clubs, fan tokens, and Team Markets.
+- [What Are Sports Perpetual Futures?](https://docs.tail.trade/sports-perpetual-futures.md): The first way to trade a football club like a market — long or short, with leverage, with no expiry.
+- [How a Goal Moves a Club's Price](https://docs.tail.trade/how-a-goal-moves-the-price.md): Live in-play pricing: what happens to a club's price from kickoff to full time.
+- [How Much Does a Match Move a Club's Price?](https://docs.tail.trade/how-much-does-a-match-move-a-price.md): The real numbers from every result settled on tail.trade this season.
+- [What Happens to My Trade When My Club Loses?](https://docs.tail.trade/what-happens-when-my-club-loses.md): The price drops and your trade stays open, unless the drop is more than your margin can take.
+- [How 30× Leverage Works on a Football Club](https://docs.tail.trade/how-30x-leverage-works.md): Leverage makes the trade bigger than your money. Here is what that did in two real matches.
+- [How to Short a Football Club](https://docs.tail.trade/how-to-short-a-football-club.md): Profit when a club underperforms — something no sportsbook lets you do.
+- [Team Markets vs Fan Tokens](https://docs.tail.trade/team-markets-vs-fan-tokens.md): A fan token is a club's membership token. A Team Market is a price on how the club plays.
+- [Team Markets vs Prediction Markets](https://docs.tail.trade/team-markets-vs-prediction-markets.md): A prediction market asks one question and then ends. A Team Market prices the club and carries on.
+- [Team Markets vs Football Club Shares](https://docs.tail.trade/team-markets-vs-football-club-shares.md): A share prices the business. A Team Market prices the team.
+- [Sports Perps vs Sports Betting](https://docs.tail.trade/perps-vs-sports-betting.md): A bet is a single wager that settles once. A perp is a position you control the whole way.
+
+## Docs
+
+- [Why tail.trade?](https://docs.tail.trade/why.md): Perpetual exposure to the world's most popular sport.
+- [Markets](https://docs.tail.trade/markets.md): 48 football clubs you can trade today.
+- [Sign In](https://docs.tail.trade/connect.md): Email, Google, Telegram or a Solana wallet.
+- [Funding Your Account](https://docs.tail.trade/funding.md): Add money, and take it out again.
+- [Start Trading](https://docs.tail.trade/trading.md): Open your first trade.
+- [Order Types](https://docs.tail.trade/orders.md): How to enter and exit positions.
+- [Margining](https://docs.tail.trade/margining.md): How your money backs your trades.
+- [Liquidations](https://docs.tail.trade/liquidations.md): What happens when a trade runs out of margin.
+- [Funding Rate](https://docs.tail.trade/funding-rate.md): A small payment from the crowded side to the other side.
+- [Fees](https://docs.tail.trade/fees.md): What a trade costs.
+- [Architecture](https://docs.tail.trade/architecture.md): How the tail.trade protocol executes trades.
+- [Risk Engine](https://docs.tail.trade/risk.md): How the protocol manages risk and protects solvency.
+- [Price Oracle](https://docs.tail.trade/oracle.md): How team strength indices are computed.
+- [Settlement](https://docs.tail.trade/settlement.md): How match results affect the index.
+- [Market Makers](https://docs.tail.trade/market-makers.md): Information for professional liquidity providers.
+- [Stars and Points](https://docs.tail.trade/points.md): Two separate rewards for trading and joining in.
+- [Links](https://docs.tail.trade/links.md): Official channels and resources.
+- [FAQs](https://docs.tail.trade/faq.md): Frequently asked questions.
+
+## Matchday price reports
+
+- [Matchday Price Reports](https://docs.tail.trade/matchday.md): Every week: each result and what it did to the club's price.
+- [Club Prices After the Matches of 14–20 December 2026](https://docs.tail.trade/matchday/2026-12-14.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 7–13 December 2026](https://docs.tail.trade/matchday/2026-12-07.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 30 November – 6 December 2026](https://docs.tail.trade/matchday/2026-11-30.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 23–29 November 2026](https://docs.tail.trade/matchday/2026-11-23.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 16–22 November 2026](https://docs.tail.trade/matchday/2026-11-16.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 2–8 November 2026](https://docs.tail.trade/matchday/2026-11-02.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 26 October – 1 November 2026](https://docs.tail.trade/matchday/2026-10-26.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 19–25 October 2026](https://docs.tail.trade/matchday/2026-10-19.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 12–18 October 2026](https://docs.tail.trade/matchday/2026-10-12.md): What every result did to each club's price on tail.trade.
+- [Club Prices After the Matches of 5–11 October 2026](https://docs.tail.trade/matchday/2026-10-05.md): What every result did to each club's price on tail.trade.

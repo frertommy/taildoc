@@ -1,0 +1,197 @@
+{
+ "week": "2026-10-05",
+ "from": "2026-10-05",
+ "to": "2026-10-11",
+ "fixtures": [
+  {
+   "id": 1552775,
+   "date": "2026-10-09",
+   "league": "Ligue 1",
+   "score": "2-1",
+   "home": "Lens",
+   "away": "Lyon",
+   "sides": [
+    {
+     "club": "Lyon",
+     "ticker": "OL",
+     "result": "Loss",
+     "before": 84.17,
+     "after": 81.12,
+     "pct": -3.62,
+     "expected": 0.43
+    }
+   ]
+  },
+  {
+   "id": 1575181,
+   "date": "2026-10-10",
+   "league": "Bundesliga",
+   "score": "3-4",
+   "home": "FSV Mainz 05",
+   "away": "Leverkusen",
+   "sides": [
+    {
+     "club": "Leverkusen",
+     "ticker": "LEV",
+     "result": "Win",
+     "before": 111.18,
+     "after": 115.8,
+     "pct": 4.16,
+     "expected": 0.53
+    }
+   ]
+  },
+  {
+   "id": 1575177,
+   "date": "2026-10-10",
+   "league": "Bundesliga",
+   "score": "6-0",
+   "home": "RB Leipzig",
+   "away": "Frankfurt",
+   "sides": [
+    {
+     "club": "Frankfurt",
+     "ticker": "SGE",
+     "result": "Loss",
+     "before": 46.91,
+     "after": 45.83,
+     "pct": -2.31,
+     "expected": 0.27
+    }
+   ]
+  },
+  {
+   "id": 1552778,
+   "date": "2026-10-10",
+   "league": "Ligue 1",
+   "score": "2-2",
+   "home": "Monaco",
+   "away": "Toulouse",
+   "sides": [
+    {
+     "club": "Monaco",
+     "ticker": "ASM",
+     "result": "Draw",
+     "before": 87.17,
+     "after": 85.95,
+     "pct": -1.4,
+     "expected": 0.66
+    }
+   ]
+  },
+  {
+   "id": 1575183,
+   "date": "2026-10-11",
+   "league": "Bundesliga",
+   "score": "2-1",
+   "home": "1. FC Köln",
+   "away": "Gladbach",
+   "sides": [
+    {
+     "club": "Gladbach",
+     "ticker": "BMG",
+     "result": "Loss",
+     "before": 35.13,
+     "after": 34.01,
+     "pct": -3.18,
+     "expected": 0.37
+    }
+   ]
+  },
+  {
+   "id": 1575179,
+   "date": "2026-10-11",
+   "league": "Bundesliga",
+   "score": "2-1",
+   "home": "SC Freiburg",
+   "away": "Schalke",
+   "sides": [
+    {
+     "club": "Schalke",
+     "ticker": "SCH",
+     "result": "Loss",
+     "before": 22.91,
+     "after": 22.34,
+     "pct": -2.5,
+     "expected": 0.29
+    }
+   ]
+  },
+  {
+   "id": 1570406,
+   "date": "2026-10-11",
+   "league": "La Liga",
+   "score": "0-0",
+   "home": "Elche",
+   "away": "Celta Vigo",
+   "sides": [
+    {
+     "club": "Celta Vigo",
+     "ticker": "CEL",
+     "result": "Draw",
+     "before": 58.41,
+     "after": 58.28,
+     "pct": -0.22,
+     "expected": 0.53
+    }
+   ]
+  },
+  {
+   "id": 1570409,
+   "date": "2026-10-11",
+   "league": "La Liga",
+   "score": "2-2",
+   "home": "Racing Santander",
+   "away": "Valencia",
+   "sides": [
+    {
+     "club": "Valencia",
+     "ticker": "VAL",
+     "result": "Draw",
+     "before": 52.02,
+     "after": 52.6,
+     "pct": 1.11,
+     "expected": 0.37
+    }
+   ]
+  },
+  {
+   "id": 1552782,
+   "date": "2026-10-11",
+   "league": "Ligue 1",
+   "score": "0-2",
+   "home": "Estac Troyes",
+   "away": "Marseille",
+   "sides": [
+    {
+     "club": "Marseille",
+     "ticker": "OM",
+     "result": "Win",
+     "before": 67.39,
+     "after": 69.68,
+     "pct": 3.4,
+     "expected": 0.61
+    }
+   ]
+  },
+  {
+   "id": 1552779,
+   "date": "2026-10-11",
+   "league": "Ligue 1",
+   "score": "2-1",
+   "home": "Nice",
+   "away": "Strasbourg",
+   "sides": [
+    {
+     "club": "Nice",
+     "ticker": "NIC",
+     "result": "Win",
+     "before": 24.79,
+     "after": 25.74,
+     "pct": 3.84,
+     "expected": 0.56
+    }
+   ]
+  }
+ ]
+}

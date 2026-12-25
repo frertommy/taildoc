@@ -1,0 +1,31 @@
+name: matchday
+# Every day: pull settled results, rebuild the pages, and commit if anything changed.
+# The commit must be authored as frertommy, or Vercel refuses to deploy it.
+on:
+  schedule:
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: matchday
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 matchday.py
+      - run: python3 build_pages.py
+      - name: Commit
+        run: |
+          git config user.name "frertommy"
+          git config user.email "257998533+frertommy@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Matchday reports: new results"
+          git push
