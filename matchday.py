@@ -25,6 +25,8 @@ ALIAS = {
 # in the feed but not open for new trades (being wound down): shown as opponents only.
 # Keep in step with the Markets page.
 NOT_OPEN = {"Lazio", "Real Betis"}
+# the team list's code -> the symbol the app shows for that club's market (they differ for these six)
+APP_SYMBOL = {"SGE": "EIN", "OM": "MAR", "CRY": "CPL", "RBL": "LEI", "OL": "LYO", "ASM": "MON"}
 REFRESH_DAYS = 21
 
 
@@ -36,7 +38,7 @@ def get(url):
 
 def main():
     feed = get(FEED)["teams"]
-    tick = {t["name"]: t["short_name"] for t in get(TEAMS) if t.get("sport_type") == "football"}
+    tick = {t["name"]: APP_SYMBOL.get(t["short_name"], t["short_name"]) for t in get(TEAMS) if t.get("sport_type") == "football"}
     show = lambda n: ALIAS.get(n, n)
 
     fixtures = {}
