@@ -112,6 +112,17 @@ def club_tag(side):
     return f"${side['ticker']}" if side.get("ticker") else side["club"]
 
 
+# ticker -> the club's page on tail.trade (clubs.json; a club not in it is shown without a link)
+CLUB_PAGES = json.load(open("clubs.json", encoding="utf-8")) if os.path.exists("clubs.json") else {}
+
+
+def club_cell(side):
+    """'$ARS Arsenal', linked to the club's page when it has one."""
+    label = f'{esc(club_tag(side))} {esc(side["club"])}'
+    cid = CLUB_PAGES.get(side.get("ticker") or "")
+    return f'<a href="{APP}/analytics/{cid}">{label}</a>' if cid else label
+
+
 def move_html(side):
     cls = "up" if side["pct"] > 0 else "down" if side["pct"] < 0 else ""
     return f'{esc(club_tag(side))} <span class="{cls}">{pct(side["pct"])}</span> ({money(side["before"])} &rarr; {money(side["after"])})'
@@ -168,7 +179,7 @@ if os.path.isdir("reports"):
         picks = ranked[:5] + [x for x in ranked[-5:] if x not in ranked[:5]]
         for s, f in picks:
             cls = "up" if s["pct"] > 0 else "down"
-            b.append(f'    <tr><td>{esc(club_tag(s))} {esc(s["club"])}</td><td>{match_line(f)}</td><td>{money(s["before"])}</td><td>{money(s["after"])}</td><td class="{cls}">{pct(s["pct"])}</td></tr>')
+            b.append(f'    <tr><td>{club_cell(s)}</td><td>{match_line(f)}</td><td>{money(s["before"])}</td><td>{money(s["after"])}</td><td class="{cls}">{pct(s["pct"])}</td></tr>')
         b.append("  </table></div>")
         gain = 500 * up[0]["pct"] / 100
         b.append(f"  <h2>What that meant for a trade</h2>\n  <p>$50 at 10&times; is a $500 trade. Long on {esc(club_tag(up[0]))} before kick-off, it made about ${gain:,.2f} before fees. "
@@ -221,7 +232,7 @@ def season_block():
         for s in lst[:5]:
             f = {"home": s["home"], "away": s["away"], "score": s["score"]}
             cls = "up" if s["pct"] > 0 else "down"
-            out += f'    <tr><td>{short_date(s["date"])}</td><td>{esc(club_tag(s))} {esc(s["club"])}</td><td>{match_line(f)}</td><td class="{cls}">{pct(s["pct"])}</td></tr>\n'
+            out += f'    <tr><td>{short_date(s["date"])}</td><td>{club_cell(s)}</td><td>{match_line(f)}</td><td class="{cls}">{pct(s["pct"])}</td></tr>\n'
         return out
     w, l = by["Win"], by["Loss"]
     return (f'  <p>A win typically moves a club\'s price on tail.trade up by about {abs(w["median"]):.1f}% and a loss moves it down by about {abs(l["median"]):.1f}%. '
