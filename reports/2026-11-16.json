@@ -32,7 +32,7 @@
    "sides": [
     {
      "club": "Frankfurt",
-     "ticker": "SGE",
+     "ticker": "EIN",
      "result": "Win",
      "before": 47.39,
      "after": 49.37,
@@ -126,7 +126,7 @@
    "sides": [
     {
      "club": "RB Leipzig",
-     "ticker": "RBL",
+     "ticker": "LEI",
      "result": "Win",
      "before": 104.42,
      "after": 107.1,
@@ -239,7 +239,7 @@
     },
     {
      "club": "Lyon",
-     "ticker": "OL",
+     "ticker": "LYO",
      "result": "Win",
      "before": 79.44,
      "after": 83.31,
@@ -258,7 +258,7 @@
    "sides": [
     {
      "club": "Monaco",
-     "ticker": "ASM",
+     "ticker": "MON",
      "result": "Draw",
      "before": 76.8,
      "after": 74.9,
@@ -380,7 +380,7 @@
    "sides": [
     {
      "club": "Crystal Palace",
-     "ticker": "CRY",
+     "ticker": "CPL",
      "result": "Loss",
      "before": 75.76,
      "after": 72.71,
@@ -587,7 +587,7 @@
    "sides": [
     {
      "club": "Marseille",
-     "ticker": "OM",
+     "ticker": "MAR",
      "result": "Loss",
      "before": 80.31,
      "after": 75.13,

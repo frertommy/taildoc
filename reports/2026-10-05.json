@@ -13,7 +13,7 @@
    "sides": [
     {
      "club": "Lyon",
-     "ticker": "OL",
+     "ticker": "LYO",
      "result": "Loss",
      "before": 84.17,
      "after": 81.12,
@@ -51,7 +51,7 @@
    "sides": [
     {
      "club": "Frankfurt",
-     "ticker": "SGE",
+     "ticker": "EIN",
      "result": "Loss",
      "before": 46.91,
      "after": 45.83,
@@ -70,7 +70,7 @@
    "sides": [
     {
      "club": "Monaco",
-     "ticker": "ASM",
+     "ticker": "MON",
      "result": "Draw",
      "before": 87.17,
      "after": 85.95,
@@ -165,7 +165,7 @@
    "sides": [
     {
      "club": "Marseille",
-     "ticker": "OM",
+     "ticker": "MAR",
      "result": "Win",
      "before": 67.39,
      "after": 69.68,

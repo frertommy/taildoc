@@ -117,7 +117,7 @@
     },
     {
      "club": "Frankfurt",
-     "ticker": "SGE",
+     "ticker": "EIN",
      "result": "Loss",
      "before": 51.86,
      "after": 50.71,
@@ -136,7 +136,7 @@
    "sides": [
     {
      "club": "RB Leipzig",
-     "ticker": "RBL",
+     "ticker": "LEI",
      "result": "Win",
      "before": 97.76,
      "after": 101.52,
@@ -606,7 +606,7 @@
     },
     {
      "club": "Crystal Palace",
-     "ticker": "CRY",
+     "ticker": "CPL",
      "result": "Draw",
      "before": 71.72,
      "after": 72.2,
