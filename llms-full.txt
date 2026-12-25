@@ -1168,21 +1168,21 @@ Every win moved the price up and every loss moved it down. Draws went both ways.
 
 | Date | Club | Match | Move |
 | --- | --- | --- | --- |
-| 23 Oct | $BMG Gladbach | Stuttgart 2–3 Gladbach | +7.02% |
-| 2 Nov | $PRM Parma | Atalanta 0–3 Parma | +6.91% |
-| 29 Nov | $NEW Newcastle | Brighton 0–1 Newcastle | +6.49% |
-| 25 Nov | $LIL Lille | Lille 2–1 Bayern | +6.43% |
-| 28 Oct | $BOL Bologna | AC Milan 2–4 Bologna | +6.40% |
+| 23 Oct | [$BMG Gladbach](https://tail.trade/analytics/bundesliga-borussia-monchengladbach) | Stuttgart 2–3 Gladbach | +7.02% |
+| 2 Nov | [$PRM Parma](https://tail.trade/analytics/seriea-parma) | Atalanta 0–3 Parma | +6.91% |
+| 29 Nov | [$NEW Newcastle](https://tail.trade/analytics/epl-newcastle) | Brighton 0–1 Newcastle | +6.49% |
+| 25 Nov | [$LIL Lille](https://tail.trade/analytics/ligue1-lille) | Lille 2–1 Bayern | +6.43% |
+| 28 Oct | [$BOL Bologna](https://tail.trade/analytics/seriea-bologna) | AC Milan 2–4 Bologna | +6.40% |
 
 ## Biggest falls
 
 | Date | Club | Match | Move |
 | --- | --- | --- | --- |
-| 28 Nov | $RMA Real Madrid | Real Madrid 1–2 Alaves | −7.55% |
-| 8 Dec | $BAY Bayern | Bayern 3–5 Slavia Prague | −7.50% |
-| 5 Dec | $NAP Napoli | Napoli 0–1 Lecce | −6.81% |
-| 5 Dec | $BOU Bournemouth | Bournemouth 0–2 Hull City | −6.66% |
-| 14 Dec | $JUV Juventus | Juventus 1–2 Monza | −6.63% |
+| 28 Nov | [$RMA Real Madrid](https://tail.trade/analytics/laliga-real-madrid) | Real Madrid 1–2 Alaves | −7.55% |
+| 8 Dec | [$BAY Bayern](https://tail.trade/analytics/bundesliga-bayern-munich) | Bayern 3–5 Slavia Prague | −7.50% |
+| 5 Dec | [$NAP Napoli](https://tail.trade/analytics/seriea-napoli) | Napoli 0–1 Lecce | −6.81% |
+| 5 Dec | [$BOU Bournemouth](https://tail.trade/analytics/epl-bournemouth) | Bournemouth 0–2 Hull City | −6.66% |
+| 14 Dec | [$JUV Juventus](https://tail.trade/analytics/seriea-juventus) | Juventus 1–2 Monza | −6.63% |
 
 ## Why upsets move more
 
@@ -1233,16 +1233,16 @@ Source: https://docs.tail.trade/matchday · Updated 21 December 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $NEW Newcastle | Brentford 1–4 Newcastle | $108.02 | $114.22 | +5.75% |
-| $JUV Juventus | Roma 0–3 Juventus | $91.52 | $96.54 | +5.49% |
-| $BOL Bologna | Fiorentina 1–3 Bologna | $66.73 | $70.00 | +4.91% |
-| $VIL Villarreal | Osasuna 1–3 Villarreal | $94.03 | $97.91 | +4.12% |
-| $SCH Schalke | Schalke 2–1 Gladbach | $20.35 | $21.14 | +3.92% |
-| $FIO Fiorentina | Fiorentina 1–3 Bologna | $33.28 | $31.72 | −4.69% |
-| $VAL Valencia | Valencia 0–2 Espanyol | $59.58 | $56.68 | −4.87% |
-| $ROM Roma | Roma 0–3 Juventus | $125.39 | $118.86 | −5.21% |
-| $BRE Brentford | Brentford 1–4 Newcastle | $110.80 | $104.77 | −5.44% |
-| $JUV Juventus | Juventus 1–2 Monza | $98.02 | $91.52 | −6.63% |
+| [$NEW Newcastle](https://tail.trade/analytics/epl-newcastle) | Brentford 1–4 Newcastle | $108.02 | $114.22 | +5.75% |
+| [$JUV Juventus](https://tail.trade/analytics/seriea-juventus) | Roma 0–3 Juventus | $91.52 | $96.54 | +5.49% |
+| [$BOL Bologna](https://tail.trade/analytics/seriea-bologna) | Fiorentina 1–3 Bologna | $66.73 | $70.00 | +4.91% |
+| [$VIL Villarreal](https://tail.trade/analytics/laliga-villarreal) | Osasuna 1–3 Villarreal | $94.03 | $97.91 | +4.12% |
+| [$SCH Schalke](https://tail.trade/analytics/bundesliga-schalke-04) | Schalke 2–1 Gladbach | $20.35 | $21.14 | +3.92% |
+| [$FIO Fiorentina](https://tail.trade/analytics/seriea-fiorentina) | Fiorentina 1–3 Bologna | $33.28 | $31.72 | −4.69% |
+| [$VAL Valencia](https://tail.trade/analytics/laliga-valencia) | Valencia 0–2 Espanyol | $59.58 | $56.68 | −4.87% |
+| [$ROM Roma](https://tail.trade/analytics/seriea-as-roma) | Roma 0–3 Juventus | $125.39 | $118.86 | −5.21% |
+| [$BRE Brentford](https://tail.trade/analytics/epl-brentford) | Brentford 1–4 Newcastle | $110.80 | $104.77 | −5.44% |
+| [$JUV Juventus](https://tail.trade/analytics/seriea-juventus) | Juventus 1–2 Monza | $98.02 | $91.52 | −6.63% |
 
 ## What that meant for a trade
 
@@ -1319,16 +1319,16 @@ Source: https://docs.tail.trade/matchday/2026-12-14 · Updated 21 December 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $PRM Parma | Parma 1–0 Fiorentina | $25.49 | $27.07 | +6.19% |
-| $LIL Lille | Stuttgart 0–1 Lille | $89.33 | $94.70 | +6.02% |
-| $OM Marseille | Lyon 1–2 Marseille | $80.02 | $84.21 | +5.23% |
-| $CRY Crystal Palace | Crystal Palace 2–1 Man United | $68.22 | $71.72 | +5.13% |
-| $SCH Schalke | Hamburger SV 1–3 Schalke | $19.39 | $20.35 | +4.95% |
-| $VFB Stuttgart | Stuttgart 0–1 Lille | $86.45 | $81.55 | −5.66% |
-| $FIO Fiorentina | Parma 1–0 Fiorentina | $35.32 | $33.28 | −5.79% |
-| $BAY Bayern | 1899 Hoffenheim 3–1 Bayern | $221.31 | $208.39 | −5.84% |
-| $LIV Liverpool | Liverpool 1–2 FC Porto | $135.71 | $127.12 | −6.32% |
-| $BAY Bayern | Bayern 3–5 Slavia Prague | $239.26 | $221.31 | −7.50% |
+| [$PRM Parma](https://tail.trade/analytics/seriea-parma) | Parma 1–0 Fiorentina | $25.49 | $27.07 | +6.19% |
+| [$LIL Lille](https://tail.trade/analytics/ligue1-lille) | Stuttgart 0–1 Lille | $89.33 | $94.70 | +6.02% |
+| [$OM Marseille](https://tail.trade/analytics/ligue1-marseille) | Lyon 1–2 Marseille | $80.02 | $84.21 | +5.23% |
+| [$CRY Crystal Palace](https://tail.trade/analytics/epl-crystal-palace) | Crystal Palace 2–1 Man United | $68.22 | $71.72 | +5.13% |
+| [$SCH Schalke](https://tail.trade/analytics/bundesliga-schalke-04) | Hamburger SV 1–3 Schalke | $19.39 | $20.35 | +4.95% |
+| [$VFB Stuttgart](https://tail.trade/analytics/bundesliga-vfb-stuttgart) | Stuttgart 0–1 Lille | $86.45 | $81.55 | −5.66% |
+| [$FIO Fiorentina](https://tail.trade/analytics/seriea-fiorentina) | Parma 1–0 Fiorentina | $35.32 | $33.28 | −5.79% |
+| [$BAY Bayern](https://tail.trade/analytics/bundesliga-bayern-munich) | 1899 Hoffenheim 3–1 Bayern | $221.31 | $208.39 | −5.84% |
+| [$LIV Liverpool](https://tail.trade/analytics/epl-liverpool) | Liverpool 1–2 FC Porto | $135.71 | $127.12 | −6.32% |
+| [$BAY Bayern](https://tail.trade/analytics/bundesliga-bayern-munich) | Bayern 3–5 Slavia Prague | $239.26 | $221.31 | −7.50% |
 
 ## What that meant for a trade
 
@@ -1434,16 +1434,16 @@ Source: https://docs.tail.trade/matchday/2026-12-07 · Updated 14 December 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $SUN Sunderland | Newcastle 0–1 Sunderland | $78.20 | $82.75 | +5.82% |
-| $BOL Bologna | Bologna 1–0 Roma | $64.47 | $68.21 | +5.80% |
-| $CHE Chelsea | Chelsea 3–0 Liverpool | $72.74 | $76.50 | +5.17% |
-| $VAL Valencia | Getafe 0–3 Valencia | $55.19 | $57.91 | +4.93% |
-| $NEW Newcastle | Newcastle 2–1 Man United | $106.06 | $110.40 | +4.10% |
-| $RBL RB Leipzig | RB Leipzig 1–3 FSV Mainz 05 | $109.00 | $102.41 | −6.04% |
-| $LEN Lens | Lens 0–1 Le Havre | $82.16 | $76.85 | −6.46% |
-| $COM Como | Monza 2–0 Como | $146.64 | $137.14 | −6.48% |
-| $BOU Bournemouth | Bournemouth 0–2 Hull City | $157.61 | $147.11 | −6.66% |
-| $NAP Napoli | Napoli 0–1 Lecce | $102.70 | $95.71 | −6.81% |
+| [$SUN Sunderland](https://tail.trade/analytics/epl-sunderland) | Newcastle 0–1 Sunderland | $78.20 | $82.75 | +5.82% |
+| [$BOL Bologna](https://tail.trade/analytics/seriea-bologna) | Bologna 1–0 Roma | $64.47 | $68.21 | +5.80% |
+| [$CHE Chelsea](https://tail.trade/analytics/epl-chelsea) | Chelsea 3–0 Liverpool | $72.74 | $76.50 | +5.17% |
+| [$VAL Valencia](https://tail.trade/analytics/laliga-valencia) | Getafe 0–3 Valencia | $55.19 | $57.91 | +4.93% |
+| [$NEW Newcastle](https://tail.trade/analytics/epl-newcastle) | Newcastle 2–1 Man United | $106.06 | $110.40 | +4.10% |
+| [$RBL RB Leipzig](https://tail.trade/analytics/bundesliga-rb-leipzig) | RB Leipzig 1–3 FSV Mainz 05 | $109.00 | $102.41 | −6.04% |
+| [$LEN Lens](https://tail.trade/analytics/ligue1-lens) | Lens 0–1 Le Havre | $82.16 | $76.85 | −6.46% |
+| [$COM Como](https://tail.trade/analytics/seriea-como) | Monza 2–0 Como | $146.64 | $137.14 | −6.48% |
+| [$BOU Bournemouth](https://tail.trade/analytics/epl-bournemouth) | Bournemouth 0–2 Hull City | $157.61 | $147.11 | −6.66% |
+| [$NAP Napoli](https://tail.trade/analytics/seriea-napoli) | Napoli 0–1 Lecce | $102.70 | $95.71 | −6.81% |
 
 ## What that meant for a trade
 
@@ -1542,16 +1542,16 @@ Source: https://docs.tail.trade/matchday/2026-11-30 · Updated 7 December 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $NEW Newcastle | Brighton 0–1 Newcastle | $99.59 | $106.06 | +6.49% |
-| $LIL Lille | Lille 2–1 Bayern | $90.44 | $96.26 | +6.43% |
-| $BRE Brentford | Man United 0–4 Brentford | $98.60 | $103.82 | +5.30% |
-| $SEV Sevilla | Real Sociedad 2–4 Sevilla | $38.05 | $40.02 | +5.19% |
-| $LEV Leverkusen | Dortmund 1–2 Leverkusen | $111.64 | $117.37 | +5.13% |
-| $LIL Lille | Le Mans 2–1 Lille | $96.26 | $91.30 | −5.16% |
-| $CRY Crystal Palace | Crystal Palace 2–3 Hull City | $72.71 | $68.74 | −5.47% |
-| $BHA Brighton | Brighton 0–1 Newcastle | $117.64 | $110.49 | −6.08% |
-| $BAY Bayern | Lille 2–1 Bayern | $261.67 | $244.75 | −6.47% |
-| $RMA Real Madrid | Real Madrid 1–2 Alaves | $270.54 | $250.12 | −7.55% |
+| [$NEW Newcastle](https://tail.trade/analytics/epl-newcastle) | Brighton 0–1 Newcastle | $99.59 | $106.06 | +6.49% |
+| [$LIL Lille](https://tail.trade/analytics/ligue1-lille) | Lille 2–1 Bayern | $90.44 | $96.26 | +6.43% |
+| [$BRE Brentford](https://tail.trade/analytics/epl-brentford) | Man United 0–4 Brentford | $98.60 | $103.82 | +5.30% |
+| [$SEV Sevilla](https://tail.trade/analytics/laliga-sevilla) | Real Sociedad 2–4 Sevilla | $38.05 | $40.02 | +5.19% |
+| [$LEV Leverkusen](https://tail.trade/analytics/bundesliga-bayer-leverkusen) | Dortmund 1–2 Leverkusen | $111.64 | $117.37 | +5.13% |
+| [$LIL Lille](https://tail.trade/analytics/ligue1-lille) | Le Mans 2–1 Lille | $96.26 | $91.30 | −5.16% |
+| [$CRY Crystal Palace](https://tail.trade/analytics/epl-crystal-palace) | Crystal Palace 2–3 Hull City | $72.71 | $68.74 | −5.47% |
+| [$BHA Brighton](https://tail.trade/analytics/epl-brighton) | Brighton 0–1 Newcastle | $117.64 | $110.49 | −6.08% |
+| [$BAY Bayern](https://tail.trade/analytics/bundesliga-bayern-munich) | Lille 2–1 Bayern | $261.67 | $244.75 | −6.47% |
+| [$RMA Real Madrid](https://tail.trade/analytics/laliga-real-madrid) | Real Madrid 1–2 Alaves | $270.54 | $250.12 | −7.55% |
 
 ## What that meant for a trade
 
@@ -1660,16 +1660,16 @@ Source: https://docs.tail.trade/matchday/2026-11-23 · Updated 30 November 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $LEE Leeds | Chelsea 1–4 Leeds | $75.76 | $80.20 | +5.86% |
-| $VAL Valencia | Rayo Vallecano 0–1 Valencia | $52.70 | $55.60 | +5.50% |
-| $OL Lyon | Lille 0–1 Lyon | $79.44 | $83.31 | +4.87% |
-| $SGE Frankfurt | Frankfurt 1–0 1899 Hoffenheim | $47.39 | $49.37 | +4.18% |
-| $BOU Bournemouth | Bournemouth 2–0 Nottingham Forest | $146.75 | $151.76 | +3.41% |
-| $LIL Lille | Lille 0–1 Lyon | $94.82 | $90.44 | −4.62% |
-| $RSO Real Sociedad | Racing Santander 3–2 Real Sociedad | $61.69 | $58.66 | −4.91% |
-| $CHE Chelsea | Chelsea 1–4 Leeds | $78.54 | $74.18 | −5.54% |
-| $BHA Brighton | Hull City 2–0 Brighton | $125.51 | $117.64 | −6.26% |
-| $OM Marseille | Marseille 2–3 Le Mans | $80.31 | $75.13 | −6.46% |
+| [$LEE Leeds](https://tail.trade/analytics/epl-leeds) | Chelsea 1–4 Leeds | $75.76 | $80.20 | +5.86% |
+| [$VAL Valencia](https://tail.trade/analytics/laliga-valencia) | Rayo Vallecano 0–1 Valencia | $52.70 | $55.60 | +5.50% |
+| [$OL Lyon](https://tail.trade/analytics/ligue1-lyon) | Lille 0–1 Lyon | $79.44 | $83.31 | +4.87% |
+| [$SGE Frankfurt](https://tail.trade/analytics/bundesliga-eintracht-frankfurt) | Frankfurt 1–0 1899 Hoffenheim | $47.39 | $49.37 | +4.18% |
+| [$BOU Bournemouth](https://tail.trade/analytics/epl-bournemouth) | Bournemouth 2–0 Nottingham Forest | $146.75 | $151.76 | +3.41% |
+| [$LIL Lille](https://tail.trade/analytics/ligue1-lille) | Lille 0–1 Lyon | $94.82 | $90.44 | −4.62% |
+| [$RSO Real Sociedad](https://tail.trade/analytics/laliga-real-sociedad) | Racing Santander 3–2 Real Sociedad | $61.69 | $58.66 | −4.91% |
+| [$CHE Chelsea](https://tail.trade/analytics/epl-chelsea) | Chelsea 1–4 Leeds | $78.54 | $74.18 | −5.54% |
+| [$BHA Brighton](https://tail.trade/analytics/epl-brighton) | Hull City 2–0 Brighton | $125.51 | $117.64 | −6.26% |
+| [$OM Marseille](https://tail.trade/analytics/ligue1-marseille) | Marseille 2–3 Le Mans | $80.31 | $75.13 | −6.46% |
 
 ## What that meant for a trade
 
@@ -1754,16 +1754,16 @@ Source: https://docs.tail.trade/matchday/2026-11-16 · Updated 23 November 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $PRM Parma | Atalanta 0–3 Parma | $25.38 | $27.13 | +6.91% |
-| $SUN Sunderland | Sunderland 1–0 Chelsea | $77.11 | $81.20 | +5.31% |
-| $OM Marseille | Lens 1–2 Marseille | $76.34 | $80.31 | +5.20% |
-| $LIL Lille | Rennes 1–2 Lille | $90.16 | $94.82 | +5.17% |
-| $EVE Everton | Newcastle 0–1 Everton | $73.45 | $77.11 | +4.98% |
-| $LEN Lens | Lens 1–2 Marseille | $86.90 | $82.70 | −4.84% |
-| $CHE Chelsea | Sunderland 1–0 Chelsea | $82.61 | $78.54 | −4.94% |
-| $MCI Man City | Nottingham Forest 3–1 Man City | $217.85 | $205.43 | −5.70% |
-| $LIV Liverpool | Fenerbahçe 3–2 Liverpool | $139.34 | $130.94 | −6.03% |
-| $ATA Atalanta | Atalanta 0–3 Parma | $93.71 | $87.74 | −6.37% |
+| [$PRM Parma](https://tail.trade/analytics/seriea-parma) | Atalanta 0–3 Parma | $25.38 | $27.13 | +6.91% |
+| [$SUN Sunderland](https://tail.trade/analytics/epl-sunderland) | Sunderland 1–0 Chelsea | $77.11 | $81.20 | +5.31% |
+| [$OM Marseille](https://tail.trade/analytics/ligue1-marseille) | Lens 1–2 Marseille | $76.34 | $80.31 | +5.20% |
+| [$LIL Lille](https://tail.trade/analytics/ligue1-lille) | Rennes 1–2 Lille | $90.16 | $94.82 | +5.17% |
+| [$EVE Everton](https://tail.trade/analytics/epl-everton) | Newcastle 0–1 Everton | $73.45 | $77.11 | +4.98% |
+| [$LEN Lens](https://tail.trade/analytics/ligue1-lens) | Lens 1–2 Marseille | $86.90 | $82.70 | −4.84% |
+| [$CHE Chelsea](https://tail.trade/analytics/epl-chelsea) | Sunderland 1–0 Chelsea | $82.61 | $78.54 | −4.94% |
+| [$MCI Man City](https://tail.trade/analytics/epl-manchester-city) | Nottingham Forest 3–1 Man City | $217.85 | $205.43 | −5.70% |
+| [$LIV Liverpool](https://tail.trade/analytics/epl-liverpool) | Fenerbahçe 3–2 Liverpool | $139.34 | $130.94 | −6.03% |
+| [$ATA Atalanta](https://tail.trade/analytics/seriea-atalanta) | Atalanta 0–3 Parma | $93.71 | $87.74 | −6.37% |
 
 ## What that meant for a trade
 
@@ -1875,16 +1875,16 @@ Source: https://docs.tail.trade/matchday/2026-11-02 · Updated 9 November 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $BOL Bologna | AC Milan 2–4 Bologna | $58.66 | $62.42 | +6.40% |
-| $BHA Brighton | Man City 0–1 Brighton | $114.49 | $121.50 | +6.13% |
-| $VFB Stuttgart | Leverkusen 2–4 Stuttgart | $91.68 | $97.03 | +5.84% |
-| $ACM AC Milan | AC Milan 3–1 Inter | $100.55 | $105.84 | +5.26% |
-| $NIC Nice | Nice 5–2 Rennes | $26.36 | $27.59 | +4.67% |
-| $INT Inter | AC Milan 3–1 Inter | $194.72 | $185.01 | −4.99% |
-| $LEV Leverkusen | Leverkusen 2–4 Stuttgart | $113.61 | $107.34 | −5.52% |
-| $JUV Juventus | Genoa 2–0 Juventus | $102.05 | $95.95 | −5.98% |
-| $ACM AC Milan | AC Milan 2–4 Bologna | $106.97 | $100.55 | −6.00% |
-| $VIL Villarreal | Villarreal 0–1 Espanyol | $88.37 | $82.97 | −6.11% |
+| [$BOL Bologna](https://tail.trade/analytics/seriea-bologna) | AC Milan 2–4 Bologna | $58.66 | $62.42 | +6.40% |
+| [$BHA Brighton](https://tail.trade/analytics/epl-brighton) | Man City 0–1 Brighton | $114.49 | $121.50 | +6.13% |
+| [$VFB Stuttgart](https://tail.trade/analytics/bundesliga-vfb-stuttgart) | Leverkusen 2–4 Stuttgart | $91.68 | $97.03 | +5.84% |
+| [$ACM AC Milan](https://tail.trade/analytics/seriea-ac-milan) | AC Milan 3–1 Inter | $100.55 | $105.84 | +5.26% |
+| [$NIC Nice](https://tail.trade/analytics/ligue1-nice) | Nice 5–2 Rennes | $26.36 | $27.59 | +4.67% |
+| [$INT Inter](https://tail.trade/analytics/seriea-inter) | AC Milan 3–1 Inter | $194.72 | $185.01 | −4.99% |
+| [$LEV Leverkusen](https://tail.trade/analytics/bundesliga-bayer-leverkusen) | Leverkusen 2–4 Stuttgart | $113.61 | $107.34 | −5.52% |
+| [$JUV Juventus](https://tail.trade/analytics/seriea-juventus) | Genoa 2–0 Juventus | $102.05 | $95.95 | −5.98% |
+| [$ACM AC Milan](https://tail.trade/analytics/seriea-ac-milan) | AC Milan 2–4 Bologna | $106.97 | $100.55 | −6.00% |
+| [$VIL Villarreal](https://tail.trade/analytics/laliga-villarreal) | Villarreal 0–1 Espanyol | $88.37 | $82.97 | −6.11% |
 
 ## What that meant for a trade
 
@@ -1971,16 +1971,16 @@ Source: https://docs.tail.trade/matchday/2026-10-26 · Updated 2 November 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $BMG Gladbach | Stuttgart 2–3 Gladbach | $32.87 | $35.18 | +7.02% |
-| $BOU Bournemouth | Man United 0–3 Bournemouth | $129.63 | $137.03 | +5.71% |
-| $NIC Nice | Stade Brestois 29 1–2 Nice | $25.09 | $26.36 | +5.06% |
-| $NEW Newcastle | Crystal Palace 0–2 Newcastle | $97.77 | $101.77 | +4.08% |
-| $LEN Lens | Lens 2–1 Paris FC | $90.22 | $93.88 | +4.06% |
-| $VAL Valencia | Valencia 1–2 Villarreal | $53.04 | $51.13 | −3.59% |
-| $PRM Parma | Parma 0–3 Torino | $26.83 | $25.80 | −3.86% |
-| $CRY Crystal Palace | Crystal Palace 0–2 Newcastle | $83.03 | $79.77 | −3.92% |
-| $LEV Leverkusen | 1899 Hoffenheim 3–0 Leverkusen | $118.89 | $113.61 | −4.45% |
-| $CHE Chelsea | Chelsea 0–2 Tottenham | $84.69 | $79.93 | −5.62% |
+| [$BMG Gladbach](https://tail.trade/analytics/bundesliga-borussia-monchengladbach) | Stuttgart 2–3 Gladbach | $32.87 | $35.18 | +7.02% |
+| [$BOU Bournemouth](https://tail.trade/analytics/epl-bournemouth) | Man United 0–3 Bournemouth | $129.63 | $137.03 | +5.71% |
+| [$NIC Nice](https://tail.trade/analytics/ligue1-nice) | Stade Brestois 29 1–2 Nice | $25.09 | $26.36 | +5.06% |
+| [$NEW Newcastle](https://tail.trade/analytics/epl-newcastle) | Crystal Palace 0–2 Newcastle | $97.77 | $101.77 | +4.08% |
+| [$LEN Lens](https://tail.trade/analytics/ligue1-lens) | Lens 2–1 Paris FC | $90.22 | $93.88 | +4.06% |
+| [$VAL Valencia](https://tail.trade/analytics/laliga-valencia) | Valencia 1–2 Villarreal | $53.04 | $51.13 | −3.59% |
+| [$PRM Parma](https://tail.trade/analytics/seriea-parma) | Parma 0–3 Torino | $26.83 | $25.80 | −3.86% |
+| [$CRY Crystal Palace](https://tail.trade/analytics/epl-crystal-palace) | Crystal Palace 0–2 Newcastle | $83.03 | $79.77 | −3.92% |
+| [$LEV Leverkusen](https://tail.trade/analytics/bundesliga-bayer-leverkusen) | 1899 Hoffenheim 3–0 Leverkusen | $118.89 | $113.61 | −4.45% |
+| [$CHE Chelsea](https://tail.trade/analytics/epl-chelsea) | Chelsea 0–2 Tottenham | $84.69 | $79.93 | −5.62% |
 
 ## What that meant for a trade
 
@@ -2059,16 +2059,16 @@ Source: https://docs.tail.trade/matchday/2026-10-19 · Updated 26 October 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $CHE Chelsea | Everton 0–2 Chelsea | $81.41 | $84.69 | +4.03% |
-| $RSO Real Sociedad | Malaga 2–5 Real Sociedad | $58.25 | $60.44 | +3.76% |
-| $OM Marseille | Angers 2–5 Marseille | $69.68 | $72.29 | +3.74% |
-| $SGE Frankfurt | Frankfurt 1–0 1. FC Köln | $45.83 | $47.38 | +3.37% |
-| $BOU Bournemouth | Bournemouth 2–0 Sunderland | $125.41 | $129.63 | +3.36% |
-| $SCH Schalke | Schalke 0–1 FSV Mainz 05 | $22.34 | $21.47 | −3.92% |
-| $BRE Brentford | Brentford 1–2 Liverpool | $100.89 | $96.86 | −3.99% |
-| $NEW Newcastle | Newcastle 0–1 Aston Villa | $102.86 | $97.77 | −4.95% |
-| $ASM Monaco | Lorient 1–0 Monaco | $85.95 | $81.65 | −5.01% |
-| $JUV Juventus | Juventus 0–3 Lazio | $106.48 | $100.17 | −5.93% |
+| [$CHE Chelsea](https://tail.trade/analytics/epl-chelsea) | Everton 0–2 Chelsea | $81.41 | $84.69 | +4.03% |
+| [$RSO Real Sociedad](https://tail.trade/analytics/laliga-real-sociedad) | Malaga 2–5 Real Sociedad | $58.25 | $60.44 | +3.76% |
+| [$OM Marseille](https://tail.trade/analytics/ligue1-marseille) | Angers 2–5 Marseille | $69.68 | $72.29 | +3.74% |
+| [$SGE Frankfurt](https://tail.trade/analytics/bundesliga-eintracht-frankfurt) | Frankfurt 1–0 1. FC Köln | $45.83 | $47.38 | +3.37% |
+| [$BOU Bournemouth](https://tail.trade/analytics/epl-bournemouth) | Bournemouth 2–0 Sunderland | $125.41 | $129.63 | +3.36% |
+| [$SCH Schalke](https://tail.trade/analytics/bundesliga-schalke-04) | Schalke 0–1 FSV Mainz 05 | $22.34 | $21.47 | −3.92% |
+| [$BRE Brentford](https://tail.trade/analytics/epl-brentford) | Brentford 1–2 Liverpool | $100.89 | $96.86 | −3.99% |
+| [$NEW Newcastle](https://tail.trade/analytics/epl-newcastle) | Newcastle 0–1 Aston Villa | $102.86 | $97.77 | −4.95% |
+| [$ASM Monaco](https://tail.trade/analytics/ligue1-monaco) | Lorient 1–0 Monaco | $85.95 | $81.65 | −5.01% |
+| [$JUV Juventus](https://tail.trade/analytics/seriea-juventus) | Juventus 0–3 Lazio | $106.48 | $100.17 | −5.93% |
 
 ## What that meant for a trade
 
@@ -2144,16 +2144,16 @@ Source: https://docs.tail.trade/matchday/2026-10-12 · Updated 19 October 2026
 
 | Club | Match | Price before | Price after | Move |
 | --- | --- | --- | --- | --- |
-| $LEV Leverkusen | FSV Mainz 05 3–4 Leverkusen | $111.18 | $115.80 | +4.16% |
-| $NIC Nice | Nice 2–1 Strasbourg | $24.79 | $25.74 | +3.84% |
-| $OM Marseille | Estac Troyes 0–2 Marseille | $67.39 | $69.68 | +3.40% |
-| $VAL Valencia | Racing Santander 2–2 Valencia | $52.02 | $52.60 | +1.11% |
-| $CEL Celta Vigo | Elche 0–0 Celta Vigo | $58.41 | $58.28 | −0.22% |
-| $ASM Monaco | Monaco 2–2 Toulouse | $87.17 | $85.95 | −1.40% |
-| $SGE Frankfurt | RB Leipzig 6–0 Frankfurt | $46.91 | $45.83 | −2.31% |
-| $SCH Schalke | SC Freiburg 2–1 Schalke | $22.91 | $22.34 | −2.50% |
-| $BMG Gladbach | 1. FC Köln 2–1 Gladbach | $35.13 | $34.01 | −3.18% |
-| $OL Lyon | Lens 2–1 Lyon | $84.17 | $81.12 | −3.62% |
+| [$LEV Leverkusen](https://tail.trade/analytics/bundesliga-bayer-leverkusen) | FSV Mainz 05 3–4 Leverkusen | $111.18 | $115.80 | +4.16% |
+| [$NIC Nice](https://tail.trade/analytics/ligue1-nice) | Nice 2–1 Strasbourg | $24.79 | $25.74 | +3.84% |
+| [$OM Marseille](https://tail.trade/analytics/ligue1-marseille) | Estac Troyes 0–2 Marseille | $67.39 | $69.68 | +3.40% |
+| [$VAL Valencia](https://tail.trade/analytics/laliga-valencia) | Racing Santander 2–2 Valencia | $52.02 | $52.60 | +1.11% |
+| [$CEL Celta Vigo](https://tail.trade/analytics/laliga-celta-vigo) | Elche 0–0 Celta Vigo | $58.41 | $58.28 | −0.22% |
+| [$ASM Monaco](https://tail.trade/analytics/ligue1-monaco) | Monaco 2–2 Toulouse | $87.17 | $85.95 | −1.40% |
+| [$SGE Frankfurt](https://tail.trade/analytics/bundesliga-eintracht-frankfurt) | RB Leipzig 6–0 Frankfurt | $46.91 | $45.83 | −2.31% |
+| [$SCH Schalke](https://tail.trade/analytics/bundesliga-schalke-04) | SC Freiburg 2–1 Schalke | $22.91 | $22.34 | −2.50% |
+| [$BMG Gladbach](https://tail.trade/analytics/bundesliga-borussia-monchengladbach) | 1. FC Köln 2–1 Gladbach | $35.13 | $34.01 | −3.18% |
+| [$OL Lyon](https://tail.trade/analytics/ligue1-lyon) | Lens 2–1 Lyon | $84.17 | $81.12 | −3.62% |
 
 ## What that meant for a trade
 

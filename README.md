@@ -22,3 +22,6 @@ on are filled in from `reports/season.json`, so they stay current.
 `reports/season.json`. `build_pages.py` turns them into `/matchday` pages. The `matchday` GitHub Action runs both every
 day and commits when something changed. Clubs that are being wound down are listed in `NOT_OPEN` in `matchday.py`:
 keep it in step with the Markets page.
+
+`clubs.json` maps each club's ticker to its page on tail.trade (`/analytics/<id>`), so report tables link to it. Add a
+line when a club is listed.
